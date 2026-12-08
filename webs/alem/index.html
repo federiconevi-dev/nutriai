@@ -2,94 +2,157 @@
 <html lang="es-AR">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#1d1410">
 <title>Pizzería Alem · La de Manolo, desde 1961 · Castelar</title>
-<meta name="description" content="Pizza al molde con la receta original de Don Manolo desde 1961. Pizzas, 30 variedades de empanadas y fainá. Alem 2351, Castelar Norte.">
+<meta name="description" content="Pizza al molde con la receta original de Don Manolo desde 1961. 31 pizzas, 30 empanadas y fainá. Alem 2351, Castelar Norte.">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,700;9..144,900&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght,SOFT,WONK@0,9..144,500..900,0,0;1,9..144,400..700,100,1&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
 <style>
-:root{--r:#c8361f;--r2:#a52714;--cream:#fbf4e8;--ink:#1d1410;--muted:#6f625a;--gold:#e7a63a}
+:root{--r:#c8361f;--r2:#a52714;--cream:#fbf4e8;--paper:#fffaf1;--ink:#1d1410;--muted:#6f625a;--gold:#e7a63a}
 *{box-sizing:border-box;margin:0;padding:0}
 html{scroll-behavior:smooth}
-body{font-family:Inter,system-ui,sans-serif;background:var(--cream);color:var(--ink);line-height:1.6;-webkit-font-smoothing:antialiased}
+body{font-family:Inter,system-ui,sans-serif;background:var(--cream);color:var(--ink);line-height:1.6;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+body:before{content:"";position:fixed;inset:0;pointer-events:none;z-index:100;opacity:.07;mix-blend-mode:multiply;background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='n'%3E%3CfeTurbulence baseFrequency='.8' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E")}
 img{display:block;width:100%;height:100%;object-fit:cover}
 a{color:inherit;text-decoration:none}
+a:focus-visible,.btn:focus-visible{outline:3px solid var(--gold);outline-offset:3px}
 .wrap{max-width:1200px;margin:auto;padding:0 24px}
-h1,h2,h3{font-family:Fraunces,Georgia,serif;line-height:1.05;letter-spacing:-.02em}
+h1,h2,h3{font-family:Fraunces,Georgia,serif;line-height:1.05;letter-spacing:-.02em;font-variation-settings:"opsz" 144}
+em{font-style:italic;font-variation-settings:"opsz" 144,"SOFT" 100,"WONK" 1}
+section{padding:110px 0;scroll-margin-top:76px}
 .note{background:var(--ink);color:#d8cbbf;font-size:12px;text-align:center;padding:6px 12px}
-nav{position:sticky;top:0;z-index:20;background:rgba(251,244,232,.88);backdrop-filter:blur(14px);border-bottom:1px solid rgba(29,20,16,.08)}
+nav{position:sticky;top:0;z-index:20;background:rgba(251,244,232,.88);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);border-bottom:1px solid rgba(29,20,16,.08)}
 nav .wrap{display:flex;align-items:center;justify-content:space-between;height:68px}
-.logo{font-family:Fraunces,serif;font-weight:900;font-size:24px}.logo span{color:var(--r)}
+.logo{font-family:Fraunces,serif;font-weight:900;font-size:24px}.logo em{color:var(--r);font-weight:700}
 .links{display:flex;gap:28px;font-weight:500;font-size:15px}.links a:hover{color:var(--r)}
-.btn{display:inline-flex;align-items:center;gap:10px;background:var(--r);color:#fff;font-weight:700;padding:15px 26px;border-radius:999px;transition:.25s;box-shadow:0 10px 30px -10px rgba(200,54,31,.7)}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;background:var(--r);color:#fff;font-weight:700;padding:15px 26px;border-radius:999px;transition:.25s;box-shadow:0 10px 30px -10px rgba(200,54,31,.7)}
 .btn:hover{background:var(--r2);transform:translateY(-2px)}
+.btn svg{width:18px;height:18px;fill:currentColor}
 .btn.ghost{background:rgba(255,255,255,.12);box-shadow:none;border:1px solid rgba(255,255,255,.5);backdrop-filter:blur(6px)}
 nav .btn{padding:11px 20px;font-size:14px}
-.hero{position:relative;min-height:92vh;display:flex;align-items:flex-end;color:#fff;overflow:hidden}
-.hero img{position:absolute;inset:0;transform:scale(1.04);animation:z 18s ease-out forwards}
+/* HERO */
+.hero{position:relative;min-height:92vh;min-height:100svh;display:flex;align-items:flex-end;color:#fff;overflow:hidden}
+.hero>img{position:absolute;inset:0;object-position:center 35%;transform:scale(1.06);animation:z 18s ease-out forwards}
 @keyframes z{to{transform:scale(1)}}
-.hero:after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(20,10,6,.15) 0%,rgba(20,10,6,.35) 45%,rgba(20,10,6,.92) 100%)}
+.hero:after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(20,10,6,.25) 0%,rgba(20,10,6,.3) 35%,rgba(20,10,6,.93) 100%)}
 .hero .wrap{position:relative;z-index:2;padding-bottom:90px;width:100%}
-.tag{display:inline-block;background:var(--gold);color:var(--ink);font-weight:700;font-size:13px;letter-spacing:.08em;text-transform:uppercase;padding:7px 14px;border-radius:999px;margin-bottom:22px}
-.hero h1{font-size:clamp(48px,8.5vw,118px);font-weight:900;max-width:950px}
-.hero h1 em{font-style:italic;color:var(--gold)}
+.top{display:flex;align-items:center;flex-wrap:wrap;gap:10px 14px;margin-bottom:22px}
+.tag{background:var(--gold);color:var(--ink);font-weight:700;font-size:12px;letter-spacing:.1em;text-transform:uppercase;padding:7px 14px;border-radius:999px}
+.live{display:inline-flex;align-items:center;gap:8px;font-size:13px;font-weight:600}
+.live:before{content:"";width:8px;height:8px;border-radius:50%;background:#4ade80;box-shadow:0 0 0 4px rgba(74,222,128,.25);animation:p 2s infinite}
+.live.off:before{background:var(--gold);box-shadow:0 0 0 4px rgba(231,166,58,.25)}
+@keyframes p{50%{box-shadow:0 0 0 7px rgba(74,222,128,.08)}}
+.hero h1{font-size:clamp(44px,8.5vw,118px);font-weight:900;max-width:950px;line-height:.98;font-variation-settings:"opsz" 144,"SOFT" 30}
+.hero h1 em{font-weight:600;color:var(--gold)}
 .hero p{font-size:clamp(17px,2vw,21px);max-width:560px;margin:22px 0 34px;color:#f1e6da}
 .cta{display:flex;gap:14px;flex-wrap:wrap}
+.hero .seal{position:absolute;right:40px;top:110px;width:130px;z-index:3}
+/* SEAL */
+.seal{animation:spin 26s linear infinite}
+.seal .fix{animation:spin 26s linear infinite reverse;transform-origin:100px 100px}
+@keyframes spin{to{transform:rotate(360deg)}}
+/* STRIP */
 .strip{background:var(--r);color:#fff}
 .strip .wrap{display:grid;grid-template-columns:repeat(4,1fr);gap:20px;padding-top:28px;padding-bottom:28px}
-.strip b{display:block;font-family:Fraunces,serif;font-size:30px}.strip small{opacity:.85;font-size:14px}
-section{padding:110px 0}
-.kick{color:var(--r);font-weight:700;letter-spacing:.12em;text-transform:uppercase;font-size:13px;margin-bottom:14px}
+.strip b{display:block;font-family:Fraunces,serif;font-size:34px;line-height:1.1}.strip small{opacity:.88;font-size:14px}
+.kick{color:var(--r);font-weight:700;letter-spacing:.14em;text-transform:uppercase;font-size:12px;margin-bottom:14px}
 h2{font-size:clamp(38px,5vw,64px);font-weight:700;margin-bottom:22px}
 .lead{font-size:19px;color:var(--muted);max-width:620px}
+/* STORY */
 .story{display:grid;grid-template-columns:1.05fr 1fr;gap:70px;align-items:center}
 .stack{position:relative;height:600px}
 .stack .a{position:absolute;inset:0 22% 14% 0;border-radius:24px;overflow:hidden;box-shadow:0 30px 60px -25px rgba(0,0,0,.45)}
 .stack .b{position:absolute;right:0;bottom:0;width:48%;height:52%;border-radius:24px;overflow:hidden;border:8px solid var(--cream);box-shadow:0 30px 60px -25px rgba(0,0,0,.45)}
-.year{position:absolute;left:-14px;bottom:40px;background:var(--ink);color:#fff;padding:18px 24px;border-radius:18px;font-family:Fraunces,serif;z-index:3}.year b{font-size:40px;display:block;line-height:1}
-.story p+p{margin-top:16px}
-.quote{margin-top:28px;padding-left:20px;border-left:4px solid var(--r);font-family:Fraunces,serif;font-size:22px;font-style:italic}
-.dark{background:var(--ink);color:#fff}.dark .lead{color:#bfb1a6}
+.stack .seal{position:absolute;width:118px;right:8%;top:-28px;z-index:4;filter:drop-shadow(0 12px 20px rgba(0,0,0,.25))}
+.year{position:absolute;left:-14px;bottom:40px;background:var(--ink);color:#fff;padding:14px 20px;border-radius:16px;z-index:3;font-size:14px}.year b{font-family:Fraunces,serif;font-size:22px;display:block;line-height:1.1}
+.story .lead+.lead{margin-top:16px}
+.quote{margin-top:34px;font-family:Fraunces,serif;font-size:clamp(26px,3vw,38px);line-height:1.15;color:var(--ink)}
+.quote em{color:var(--r)}
+/* DARK */
+.dark{background:var(--ink);color:#fff;position:relative}
+.dark .lead{color:#bfb1a6}
 .grid{display:grid;grid-template-columns:repeat(3,1fr);gap:22px;margin-top:56px}
 .card{background:#2a1e18;border-radius:22px;overflow:hidden;transition:.3s}
 .card:hover{transform:translateY(-6px)}
-.card .ph{height:240px;overflow:hidden}.card .ph img{transition:.6s}.card:hover .ph img{transform:scale(1.06)}
-.card .in{padding:24px}.card h3{font-size:26px;margin-bottom:8px}.card p{color:#bfb1a6;font-size:15px}
-.chip{display:inline-block;font-size:12px;font-weight:700;color:var(--gold);letter-spacing:.08em;text-transform:uppercase;margin-bottom:10px}
-.menu{display:grid;grid-template-columns:1fr 1fr;gap:0 60px;margin-top:50px}
-.item{display:flex;justify-content:space-between;gap:16px;padding:18px 0;border-bottom:1px dashed rgba(29,20,16,.2)}
-.item b{font-family:Fraunces,serif;font-size:21px}.item span{color:var(--muted);font-size:15px;text-align:right}
-.pills{display:flex;flex-wrap:wrap;gap:10px;margin-top:34px}
+.card .ph{height:260px;overflow:hidden}.card .ph img{transition:.6s}.card:hover .ph img{transform:scale(1.06)}
+.card .in{padding:24px}.card h3{font-size:28px;margin-bottom:8px}.card p{color:#bfb1a6;font-size:15px}
+.chip{display:inline-block;font-size:12px;font-weight:700;color:var(--gold);letter-spacing:.1em;text-transform:uppercase;margin-bottom:10px}
+.swipe{display:none;color:#bfb1a6;font-size:13px;margin-top:14px}
+/* MENU */
+.menu{display:grid;grid-template-columns:1fr 1fr;gap:0 60px;margin-top:50px;background:var(--paper);border:1px solid rgba(29,20,16,.12);outline:1px solid rgba(29,20,16,.12);outline-offset:-9px;border-radius:6px;padding:36px 44px;counter-reset:n;box-shadow:0 30px 60px -40px rgba(0,0,0,.35)}
+.item{display:flex;justify-content:space-between;align-items:baseline;gap:16px;padding:18px 0;border-bottom:1px dashed rgba(29,20,16,.2)}
+.item b{font-family:Fraunces,serif;font-size:21px;font-weight:600}
+.item b:before{counter-increment:n;content:"N.º " counter(n,decimal-leading-zero) "\00a0\00a0";font:600 11px Inter;letter-spacing:.1em;color:var(--r);vertical-align:middle}
+.item span{color:var(--muted);font-size:15px;text-align:right}
+.pills{display:flex;flex-wrap:wrap;gap:10px;margin-top:30px}
 .pills span{background:#fff;border:1px solid rgba(29,20,16,.1);padding:10px 16px;border-radius:999px;font-weight:500;font-size:15px}
+.pills .hl{background:var(--ink);color:#fff;border-color:var(--ink)}
+/* EMPANADAS */
 .split{display:grid;grid-template-columns:1fr 1fr;gap:60px;align-items:center}
-.ph-r{height:520px;border-radius:24px;overflow:hidden}
-.band{position:relative;color:#fff;text-align:center;padding:140px 0;overflow:hidden}
-.band img{position:absolute;inset:0}.band:after{content:"";position:absolute;inset:0;background:rgba(20,10,6,.72)}
-.band .wrap{position:relative;z-index:2}.band h2{font-size:clamp(40px,6vw,78px)}.band .lead{margin:0 auto 34px;color:#e9dccf}
+.ph-r{height:540px;border-radius:24px;overflow:hidden;box-shadow:0 30px 60px -30px rgba(0,0,0,.4)}
+/* BAND */
+.band{position:relative;color:#fff;text-align:center;padding:150px 0;overflow:hidden}
+.band>img{position:absolute;inset:0}.band:after{content:"";position:absolute;inset:0;background:rgba(20,10,6,.66)}
+.band .wrap{position:relative;z-index:2}.band h2{font-size:clamp(40px,6vw,80px)}.band .lead{margin:0 auto 34px;color:#e9dccf}
+/* IG */
+.ig{display:block;text-align:center;padding:46px 24px;background:linear-gradient(135deg,#feda75,#d62976 55%,#4f5bd5);color:#fff;font-size:15px}
+.ig b{display:block;font:900 clamp(26px,6vw,46px) Fraunces,serif;margin-top:4px}
+/* PEDIDOS */
 .info{display:grid;grid-template-columns:repeat(3,1fr);gap:22px;margin-top:50px}
 .box{background:#fff;border-radius:22px;padding:32px;border:1px solid rgba(29,20,16,.08)}
-.box h3{font-size:24px;margin-bottom:10px}.box p{color:var(--muted)}.box a{color:var(--r);font-weight:700}
+.box .ic{width:44px;height:44px;border-radius:12px;background:rgba(200,54,31,.1);display:grid;place-items:center;margin-bottom:16px}
+.box .ic svg{width:22px;height:22px;stroke:var(--r);fill:none;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+.box h3{font-size:24px;margin-bottom:10px}.box p{color:var(--muted)}
+.box a.tel{display:block;color:var(--r);font-weight:700;font-size:22px;padding:6px 0;font-family:Fraunces,serif}
+.box a.map{color:var(--r);font-weight:700}
+.rules{margin-top:22px;display:flex;flex-wrap:wrap;gap:10px}
+.rules span{background:var(--ink);color:#fff;padding:10px 16px;border-radius:999px;font-size:14px;font-weight:600}
 footer{background:var(--ink);color:#bfb1a6;padding:50px 0;font-size:14px}
 footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:20px}
-.fab{position:fixed;right:22px;bottom:22px;z-index:30;width:62px;height:62px;border-radius:50%;background:#25d366;display:grid;place-items:center;box-shadow:0 12px 30px -8px rgba(0,0,0,.45)}
-.fab svg{width:32px;height:32px;fill:#fff}
+/* DOCK mobile */
+.dock{position:fixed;left:12px;right:12px;bottom:calc(12px + env(safe-area-inset-bottom));z-index:30;display:none;gap:8px;padding:8px;border-radius:999px;background:rgba(29,20,16,.92);backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px);box-shadow:0 18px 40px -12px rgba(0,0,0,.5)}
+.dock .btn{flex:1;padding:14px 10px;font-size:15px;box-shadow:none}
+.dock .gh{background:transparent;border:1px solid rgba(255,255,255,.35)}
 .rv{opacity:0;transform:translateY(30px);transition:1s cubic-bezier(.2,.7,.2,1)}.rv.on{opacity:1;transform:none}
-@media(max-width:900px){.links{display:none}.story,.split,.menu{grid-template-columns:1fr}.grid,.info{grid-template-columns:1fr}.strip .wrap{grid-template-columns:1fr 1fr}.stack{height:440px}section{padding:80px 0}.ph-r{height:380px}}
+@media(max-width:900px){
+ .links{display:none}nav .btn{display:none}
+ .dock{display:flex}body{padding-bottom:88px}
+ .hero .wrap{padding-bottom:56px}.hero .seal{width:92px;right:18px;top:24px}
+ .hero h1{font-size:clamp(44px,12.5vw,118px)}
+ .cta .btn{flex:1 1 100%}
+ .story,.split{grid-template-columns:1fr;gap:44px}
+ .stack{height:440px}.stack .seal{width:96px}
+ .strip .wrap{grid-template-columns:1fr 1fr;row-gap:22px}
+ section{padding:72px 0}.band{padding:100px 0}
+ h2{font-size:clamp(34px,9.5vw,64px)}.lead{font-size:17px}
+ .grid{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;gap:14px;margin:40px -24px 0;padding:0 24px 8px;scrollbar-width:none}
+ .grid::-webkit-scrollbar{display:none}
+ .grid .card{flex:0 0 84%;scroll-snap-align:start}.card .ph{height:300px}
+ .swipe{display:block}
+ .menu{grid-template-columns:1fr;padding:22px 24px}
+ .item{flex-direction:column;gap:2px}.item span{text-align:left}
+ .ph-r{height:400px}
+ .info{grid-template-columns:1fr;gap:0;background:#fff;border-radius:22px;border:1px solid rgba(29,20,16,.08)}
+ .box{border:0;border-radius:0;border-bottom:1px solid rgba(29,20,16,.08);background:transparent;padding:26px 24px}.box:last-child{border:0}
+}
+@media(prefers-reduced-motion:reduce){.rv{opacity:1;transform:none}.hero>img,.seal,.seal .fix,.live:before{animation:none}}
 </style>
 </head>
 <body>
-<div class="note">Propuesta de rediseño no oficial, hecha como ejemplo para Pizzería Alem.</div>
-<nav><div class="wrap"><a href="#" class="logo">Pizzería <span>Alem</span></a>
+<div class="note">Rediseño de ejemplo, no oficial</div>
+<nav><div class="wrap"><a href="#" class="logo">Pizzería <em>Alem</em></a>
 <div class="links"><a href="#historia">Historia</a><a href="#pizzas">Pizzas</a><a href="#empanadas">Empanadas</a><a href="#pedidos">Pedidos</a></div>
 <a class="btn" href="tel:+541144891650">Pedí ahora</a></div></nav>
 
 <header class="hero">
-<img src="https://images.unsplash.com/photo-1513104890138-7c749659a591?w=2400&q=85&auto=format&fit=crop" alt="Pizza recién salida del horno">
+<img src="https://images.unsplash.com/photo-1606066889831-35faf6fa6ff6?w=1600&q=85&auto=format&fit=crop" srcset="https://images.unsplash.com/photo-1606066889831-35faf6fa6ff6?w=900&q=80&auto=format&fit=crop 900w, https://images.unsplash.com/photo-1606066889831-35faf6fa6ff6?w=1600&q=85&auto=format&fit=crop 1600w, https://images.unsplash.com/photo-1606066889831-35faf6fa6ff6?w=2400&q=85&auto=format&fit=crop 2400w" sizes="100vw" fetchpriority="high" alt="Amigos compartiendo pizza">
+<svg class="seal" viewBox="0 0 200 200" aria-hidden="true"><defs><path id="c1" d="M100,100 m-76,0 a76,76 0 1,1 152,0 a76,76 0 1,1 -152,0"/></defs><circle cx="100" cy="100" r="98" fill="#e7a63a"/><circle cx="100" cy="100" r="58" fill="none" stroke="#1d1410" stroke-width="1.5"/><text font-family="Inter" font-size="14.5" font-weight="700" letter-spacing="3.6" fill="#1d1410"><textPath href="#c1">LA DE MANOLO · CASTELAR NORTE · DESDE 1961 · </textPath></text><g class="fix"><text x="100" y="98" text-anchor="middle" font-family="Fraunces" font-size="13" font-weight="700" fill="#1d1410">DESDE</text><text x="100" y="128" text-anchor="middle" font-family="Fraunces" font-size="34" font-weight="900" fill="#1d1410">1961</text></g></svg>
 <div class="wrap">
-<span class="tag">Castelar Norte · desde 1961</span>
+<div class="top"><span class="tag">Castelar Norte · desde 1961</span><span class="live" id="live"></span></div>
 <h1>La pizza de <em>Manolo</em>, como siempre.</h1>
 <p>Pizza argentina al molde con la receta original de Don Manolo. Sin sucursales, en la misma calle Alem de siempre.</p>
-<div class="cta"><a class="btn" href="tel:+541144891650">📞 Llamá y pedí: 4489-1650</a><a class="btn ghost" href="#pizzas">Ver la carta</a></div>
+<div class="cta"><a class="btn" href="tel:+541144891650"><svg viewBox="0 0 24 24"><path d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25 11.4 11.4 0 0 0 3.6.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.57a1 1 0 0 1-.25 1z"/></svg>Llamá y pedí: 4489-1650</a><a class="btn ghost" href="#pizzas">Ver la carta</a></div>
 </div></header>
 
 <div class="strip"><div class="wrap">
@@ -101,67 +164,80 @@ footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:20px}
 
 <section id="historia"><div class="wrap story">
 <div class="stack rv">
-<div class="a"><img src="https://images.unsplash.com/photo-1558138838-76294be30005?w=1600&q=85&auto=format&fit=crop" alt="Pizzero preparando la masa"></div>
-<div class="b"><img src="https://images.unsplash.com/photo-1579751626657-72bc17010498?w=1200&q=85&auto=format&fit=crop" alt="Horno de pizzería"></div>
-<div class="year"><b>1961</b>8 de septiembre</div>
+<div class="a"><img src="https://images.unsplash.com/photo-1558138838-76294be30005?w=1400&q=85&auto=format&fit=crop" alt="Pizzero preparando pizzas" loading="lazy"></div>
+<div class="b"><img src="https://images.unsplash.com/photo-1579751626657-72bc17010498?w=1000&q=85&auto=format&fit=crop" alt="Horno de pizzería" loading="lazy"></div>
+<svg class="seal" viewBox="0 0 200 200" aria-hidden="true"><defs><path id="c2" d="M100,100 m-76,0 a76,76 0 1,1 152,0 a76,76 0 1,1 -152,0"/></defs><circle cx="100" cy="100" r="98" fill="#c8361f"/><circle cx="100" cy="100" r="58" fill="none" stroke="#fff" stroke-width="1.5"/><text font-family="Inter" font-size="14.5" font-weight="700" letter-spacing="3.6" fill="#fff"><textPath href="#c2">RECETA ORIGINAL · PIZZA AL MOLDE · </textPath></text><g class="fix"><text x="100" y="114" text-anchor="middle" font-family="Fraunces" font-size="40" font-weight="900" fill="#fff">65</text><text x="100" y="134" text-anchor="middle" font-family="Inter" font-size="11" font-weight="700" letter-spacing="2" fill="#fff">AÑOS</text></g></svg>
+<div class="year"><b>8 de septiembre</b>de 1961</div>
 </div>
 <div class="rv">
 <p class="kick">Nuestra historia</p>
-<h2>Un sueño que salió del horno hace más de 60 años.</h2>
+<h2>Un sueño que salió del horno hace <em>65 años.</em></h2>
 <p class="lead">Manolo llegó de España en 1955 lleno de sueños. Seis años después abrió esta fábrica de pizzas y empanadas en Castelar Norte.</p>
-<p class="lead">Hoy seguimos igual que él nos enseñó: calidad y atención como pilares, todos los días, sin parar.</p>
-<div class="quote">“No somos Plaza. Somos Pizzería Alem, la de Manolo.”</div>
+<p class="lead">Hoy seguimos como él nos enseñó: la calidad y la atención como pilares de nuestra pequeña gran empresa.</p>
+<p class="quote">“No somos Plaza. Somos <em>Pizzería Alem</em>, la de Manolo.”</p>
 </div></div></section>
 
 <section id="pizzas" class="dark"><div class="wrap">
-<p class="kick">La carta</p>
-<h2>Pizzas al molde, receta original.</h2>
+<p class="kick" style="color:var(--gold)">La carta</p>
+<h2>Pizzas al molde, <em>receta original.</em></h2>
 <p class="lead">Elaboración propia y productos de primera. Para delivery van sin cortar, así llegan perfectas y calentitas.</p>
 <div class="grid">
-<div class="card rv"><div class="ph"><img src="https://images.unsplash.com/photo-1541745537411-b8046dc6d66c?w=1200&q=85&auto=format&fit=crop" alt="Pizza de muzzarella"></div><div class="in"><span class="chip">Clásica</span><h3>Muzzarella</h3><p>Simple, doble o triple. La que pide todo el barrio.</p></div></div>
-<div class="card rv"><div class="ph"><img src="https://images.unsplash.com/photo-1520201163981-8cc95007dd2a?w=1200&q=85&auto=format&fit=crop" alt="Pizza especial de la casa"></div><div class="in"><span class="chip">Súper especial</span><h3>Alem</h3><p>Salsa, muzzarella, jamón, tomate en rodajas, huevo picado y morrones.</p></div></div>
-<div class="card rv"><div class="ph"><img src="https://images.unsplash.com/photo-1572552635104-daf938e0aa1f?w=1200&q=85&auto=format&fit=crop" alt="Pizza picante"></div><div class="in"><span class="chip">La del dueño</span><h3>Manolos</h3><p>Salsa, muzzarella, longaniza, pimentón y ají molido.</p></div></div>
-</div></div></section>
+<div class="card rv"><div class="ph"><img src="https://images.unsplash.com/photo-1541745537411-b8046dc6d66c?w=1000&q=85&auto=format&fit=crop" alt="Pizza de muzzarella" loading="lazy"></div><div class="in"><span class="chip">Tradicional</span><h3>Muzzarella</h3><p>Simple, doble o triple. La que pide todo el barrio.</p></div></div>
+<div class="card rv"><div class="ph"><img src="https://images.unsplash.com/photo-1520201163981-8cc95007dd2a?w=1000&q=85&auto=format&fit=crop" alt="Pizza especial de la casa" loading="lazy"></div><div class="in"><span class="chip">Súper especial</span><h3>Alem</h3><p>Salsa, muzzarella, jamón, tomate en rodajas, huevo picado y morrones.</p></div></div>
+<div class="card rv"><div class="ph"><img src="https://images.unsplash.com/photo-1572552635104-daf938e0aa1f?w=1000&q=85&auto=format&fit=crop" alt="Pizza picante" loading="lazy"></div><div class="in"><span class="chip">La del dueño</span><h3>Manolos</h3><p>Salsa, muzzarella, longaniza, pimentón y ají molido.</p></div></div>
+</div>
+<p class="swipe">Deslizá → 31 variedades</p>
+</div></section>
 
 <section><div class="wrap">
 <p class="kick">Más de la carta</p>
-<h2>Tradicionales y súper especiales.</h2>
+<h2>Tradicionales y <em>súper especiales.</em></h2>
 <div class="menu">
-<div class="item"><b>Fugazzetta rellena</b><span>Cebolla y mucha muzzarella</span></div>
-<div class="item"><b>Napolitana provenzal</b><span>Tomate, ajo y perejil</span></div>
-<div class="item"><b>Calalone</b><span>Provolone y longaniza</span></div>
-<div class="item"><b>Provolone especial</b><span>Jamón y morrones</span></div>
+<div class="item"><b>Fugazzetta rellena</b><span>La de cebolla y muzza</span></div>
+<div class="item"><b>Napolitana provenzal</b><span>Tradicional</span></div>
+<div class="item"><b>Calalone</b><span>Muzzarella, provolone y longaniza</span></div>
+<div class="item"><b>Provolone especial</b><span>Provolone, jamón y morrones</span></div>
 <div class="item"><b>Triquesos</b><span>Muzza, provolone y roquefort</span></div>
-<div class="item"><b>Palmitos al roquefort</b><span>Jamón, huevo y palmitos</span></div>
-<div class="item"><b>Calabresa extra picante</b><span>Para valientes</span></div>
-<div class="item"><b>Verdura gratín</b><span>Lluvia de parmesano</span></div>
+<div class="item"><b>Palmitos al roquefort</b><span>Jamón, huevo, palmitos y roquefort</span></div>
+<div class="item"><b>Calabresa extra picante</b><span>Tradicional</span></div>
+<div class="item"><b>Verdura gratín</b><span>Lluvia de parmesano gratinado</span></div>
 </div>
-<div class="pills"><span>+ Fainá tradicional</span><span>Fainá con jamón y queso</span><span>Fainazzetta</span></div>
+<div class="pills"><span class="hl">Para acompañar:</span><span>Fainá tradicional</span><span>Fainá con jamón y queso</span><span>Fainazzetta</span></div>
 </div></section>
 
 <section id="empanadas" style="padding-top:0"><div class="wrap split">
-<div class="ph-r rv"><img src="https://images.unsplash.com/photo-1624128082323-beb6b8b508db?w=1600&q=85&auto=format&fit=crop" alt="Empanadas al horno"></div>
+<div class="ph-r rv"><img src="https://images.unsplash.com/photo-1624128082323-beb6b8b508db?w=1400&q=85&auto=format&fit=crop" alt="Empanadas al horno" loading="lazy"></div>
 <div class="rv">
 <p class="kick">Empanadas</p>
-<h2>30 gustos, armadas al momento.</h2>
-<p class="lead">Grandes, al horno y con la misma receta desde 1961. Se arman y se cocinan cuando hacés el pedido.</p>
-<div class="pills"><span>Carne suave</span><span>Carne picante</span><span>Pollo</span><span>Jamón y queso</span><span>Humita</span><span>Roquefort</span><span>Caprese</span><span>Verdura</span><span>Calabresa</span><span>Palmitos</span><span>+ 20 más</span></div>
+<h2>30 gustos, <em>armadas al momento.</em></h2>
+<p class="lead">Grandes, al horno, tamaño rotisería y con la misma receta desde 1961. Se arman y se cocinan cuando hacés el pedido.</p>
+<div class="pills"><span>Carne suave</span><span>Carne picante</span><span>Pollo</span><span>Jamón y queso</span><span>Humita</span><span>Roquefort</span><span>Caprese</span><span>Verdura</span><span>Calabresa</span><span>Palmitos</span><span class="hl">+ 20 más</span></div>
 </div></div></section>
 
 <div class="band">
-<img src="https://images.unsplash.com/photo-1606066889831-35faf6fa6ff6?w=2400&q=85&auto=format&fit=crop" alt="Amigos compartiendo pizza">
-<div class="wrap"><h2>La mesa del barrio, hace 3 generaciones.</h2><p class="lead">Pedí para la juntada, el cumple o el domingo en familia.</p><a class="btn" href="tel:+541144891650">Hacer mi pedido</a></div></div>
+<img src="https://images.unsplash.com/photo-1513104890138-7c749659a591?w=2000&q=85&auto=format&fit=crop" alt="Pizza recién salida del horno" loading="lazy">
+<div class="wrap"><h2>La mesa del barrio, <em>desde 1961.</em></h2><p class="lead">Pedí para la juntada, el cumple o el domingo en familia.</p><a class="btn" href="tel:+541144891650">Hacer mi pedido</a></div></div>
+
+<a class="ig" href="https://instagram.com/pizzeriaalemcastelar" target="_blank" rel="noopener">Seguí la pizzería en Instagram<b>@pizzeriaalemcastelar</b></a>
 
 <section id="pedidos"><div class="wrap">
 <p class="kick">Pedidos y delivery</p>
-<h2>Llamá, encargá y retirá sin esperar.</h2>
+<h2>Llamá, encargá y <em>retirá sin esperar.</em></h2>
 <div class="info">
-<div class="box rv"><h3>📞 Teléfonos</h3><p><a href="tel:+541144891650">4489-1650</a><br><a href="tel:+541177291209">7729-1209</a></p></div>
-<div class="box rv"><h3>🕖 Horarios</h3><p>Martes a domingos y feriados de 19 a 23 h.<br>Delivery de 20 a 23 h. Lunes cerrado.</p></div>
-<div class="box rv"><h3>📍 Dónde estamos</h3><p>Alem 2351, Castelar Norte.<br>Delivery en Castelar Norte. <a href="https://www.google.com/maps/search/?api=1&query=Alem+2351+Castelar" target="_blank" rel="noopener">Ver mapa</a></p></div>
-</div></div></section>
+<div class="box rv"><div class="ic"><svg viewBox="0 0 24 24"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.4 1.8.7 2.7a2 2 0 0 1-.5 2.1L8 9.8a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.7.7a2 2 0 0 1 1.7 2z"/></svg></div><h3>Teléfonos</h3><a class="tel" href="tel:+541144891650">4489-1650</a><a class="tel" href="tel:+541177291209">7729-1209</a></div>
+<div class="box rv"><div class="ic"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/></svg></div><h3>Horarios</h3><p>Martes a domingos y feriados de 19 a 23 h.<br>Delivery de 20 a 23 h.<br>Lunes cerrado, salvo feriados.</p></div>
+<div class="box rv"><div class="ic"><svg viewBox="0 0 24 24"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg></div><h3>Dónde estamos</h3><p>Alem 2351, Castelar Norte.</p><p style="margin-top:8px"><a class="map" href="https://www.google.com/maps/search/?api=1&query=Alem+2351+Castelar" target="_blank" rel="noopener">Ver en el mapa →</a></p></div>
+</div>
+<div class="rules"><span>Delivery solo en Castelar Norte</span><span>Las pizzas van sin cortar para que lleguen calentitas</span></div>
+</div></section>
 
-<footer><div class="wrap"><span>© Pizzería Alem · La de Manolo · Castelar, Buenos Aires</span><a href="https://instagram.com/pizzeriaalemcastelar" target="_blank" rel="noopener">Instagram @pizzeriaalemcastelar</a></div></footer>
-<a class="fab" href="tel:+541144891650" aria-label="Llamar"><svg viewBox="0 0 24 24"><path d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25 11.4 11.4 0 0 0 3.6.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.57a1 1 0 0 1-.25 1z"/></svg></a>
-<script>const io=new IntersectionObserver(e=>e.forEach(x=>x.isIntersecting&&x.target.classList.add('on')),{threshold:.15});document.querySelectorAll('.rv').forEach(el=>io.observe(el))</script>
+<footer><div class="wrap"><span>© Pizzería Alem · La de Manolo · Castelar, Buenos Aires</span><a href="https://instagram.com/pizzeriaalemcastelar" target="_blank" rel="noopener">@pizzeriaalemcastelar</a></div></footer>
+<div class="dock"><a class="btn" href="tel:+541144891650">Llamar · 4489-1650</a><a class="btn gh" href="https://instagram.com/pizzeriaalemcastelar" target="_blank" rel="noopener">Instagram</a></div>
+<script>
+const io=new IntersectionObserver(e=>e.forEach(x=>x.isIntersecting&&x.target.classList.add('on')),{threshold:.12});document.querySelectorAll('.rv').forEach(el=>io.observe(el));
+const d=new Date(new Date().toLocaleString('en-US',{timeZone:'America/Argentina/Buenos_Aires'})),h=d.getHours(),w=d.getDay(),L=document.getElementById('live');
+if(w===1){L.textContent='Hoy lunes cerrado · Abrimos el martes a las 19 h';L.classList.add('off')}
+else if(h>=19&&h<23){L.textContent=h>=20?'Abierto ahora · Delivery hasta las 23 h':'Abierto ahora · Delivery desde las 20 h'}
+else{L.textContent='Hoy abrimos a las 19 h';L.classList.add('off')}
+</script>
 </body></html>
