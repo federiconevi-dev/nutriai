@@ -88,12 +88,6 @@ h2{font-size:clamp(38px,5vw,64px);font-weight:700;margin-bottom:22px}
 .pills{display:flex;flex-wrap:wrap;gap:10px;margin-top:30px}
 .pills span{background:#fff;border:1px solid rgba(29,20,16,.1);padding:10px 16px;border-radius:999px;font-weight:500;font-size:15px}
 .pills .hl{background:var(--ink);color:#fff;border-color:var(--ink)}
-.sub{font-size:26px;margin:44px 0 0;display:flex;align-items:baseline;gap:12px}.sub small{font:600 12px Inter;letter-spacing:.1em;color:var(--r);text-transform:uppercase}
-.list{list-style:none;counter-reset:l;display:grid;grid-template-columns:repeat(3,1fr);gap:0 40px;margin-top:20px;background:var(--paper);border:1px solid rgba(29,20,16,.12);outline:1px solid rgba(29,20,16,.12);outline-offset:-9px;border-radius:6px;padding:30px 40px}
-.list li{counter-increment:l;padding:12px 0;border-bottom:1px dashed rgba(29,20,16,.18);font-family:Fraunces,serif;font-size:19px;font-weight:600}
-.list li:before{content:"N.º " counter(l,decimal-leading-zero) "\00a0\00a0";font:600 11px Inter;letter-spacing:.1em;color:var(--r)}
-.list.emp{grid-template-columns:1fr 1fr;padding:24px 30px}.list.emp li:before{content:"·\00a0\00a0";font-size:18px}
-.list i,i.vg{font:600 10px Inter;letter-spacing:.08em;text-transform:uppercase;color:#2f7d32;background:#e6f2e6;padding:2px 7px;border-radius:99px;vertical-align:middle;font-style:normal;margin-left:4px}
 /* EMPANADAS */
 .split{display:grid;grid-template-columns:1fr 1fr;gap:60px;align-items:center}
 .ph-r{height:540px;border-radius:24px;overflow:hidden;box-shadow:0 30px 60px -30px rgba(0,0,0,.4)}
@@ -138,7 +132,6 @@ footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:20px}
  .grid .card{flex:0 0 84%;scroll-snap-align:start}.card .ph{height:300px}
  .swipe{display:block}
  .menu{grid-template-columns:1fr;padding:22px 24px}
- .list{grid-template-columns:1fr 1fr;gap:0 18px;padding:18px 20px}.list li{font-size:16px}.list.emp{grid-template-columns:1fr 1fr;padding:18px 20px}.list.emp li{font-size:15px}
  .item{flex-direction:column;gap:2px}.item span{text-align:left}
  .ph-r{height:400px}
  .info{grid-template-columns:1fr;gap:0;background:#fff;border-radius:22px;border:1px solid rgba(29,20,16,.08)}
@@ -150,7 +143,7 @@ footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:20px}
 <body>
 <div class="note">Rediseño de ejemplo, no oficial</div>
 <nav><div class="wrap"><a href="#" class="logo">Pizzería <em>Alem</em></a>
-<div class="links"><a href="#historia">Historia</a><a href="#carta">Carta</a><a href="#empanadas">Empanadas</a><a href="#pedidos">Pedidos</a></div>
+<div class="links"><a href="#historia">Historia</a><a href="#pizzas">Pizzas</a><a href="#empanadas">Empanadas</a><a href="#pedidos">Pedidos</a></div>
 <a class="btn" href="tel:+541144891650">Pedí ahora</a></div></nav>
 
 <header class="hero">
@@ -194,18 +187,23 @@ footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:20px}
 <div class="card rv"><div class="ph"><img src="https://images.unsplash.com/photo-1520201163981-8cc95007dd2a?w=1000&q=85&auto=format&fit=crop" alt="Pizza especial de la casa" loading="lazy"></div><div class="in"><span class="chip">Súper especial</span><h3>Alem</h3><p>Salsa, muzzarella, jamón, tomate en rodajas, huevo picado y morrones.</p></div></div>
 <div class="card rv"><div class="ph"><img src="https://images.unsplash.com/photo-1572552635104-daf938e0aa1f?w=1000&q=85&auto=format&fit=crop" alt="Pizza picante" loading="lazy"></div><div class="in"><span class="chip">La del dueño</span><h3>Manolos</h3><p>Salsa, muzzarella, longaniza, pimentón y ají molido.</p></div></div>
 </div>
-<p class="swipe">Deslizá → y abajo están las 35</p>
+<p class="swipe">Deslizá → 35 variedades</p>
 </div></section>
 
-<section id="carta"><div class="wrap">
-<p class="kick">La carta completa</p>
-<h2>Las 35 pizzas, <em>todas a la vista.</em></h2>
-<h3 class="sub">Tradicionales <small>N.º 01 a 19</small></h3>
-<ol class="list"><li>Muzzarella</li><li>Doble muzzarella</li><li>Triple muzzarella</li><li>Fugazzetta</li><li>Fugazzetta con jamón</li><li>Fugazzetta rellena</li><li>Fugazza</li><li>Jamón</li><li>Jamón y morrones</li><li>Napolitana</li><li>Napolitana con jamón</li><li>Napolitana provenzal</li><li>Roquefort</li><li>Roquefort con jamón</li><li>Triquesos</li><li>Calabresa</li><li>Calabresa extra picante</li><li>Provolone</li><li>Provolone con jamón</li></ol>
-<h3 class="sub">Súper especiales <small>N.º 20 a 35</small></h3>
-<div class="menu" style="counter-reset:n 19"><div class="item"><b>Provolone especial</b><span>Salsa, muzzarella, provolone, jamón y morrones</span></div><div class="item"><b>Calalone</b><span>Salsa, muzzarella, provolone y longaniza</span></div><div class="item"><b>Caribe</b><span>La tradicional de ananá</span></div><div class="item"><b>Primavera</b><span>Salsa, muzzarella, jamón, huevo picado y morrones</span></div><div class="item"><b>Alem</b><span>Salsa, muzzarella, jamón, tomate en rodajas, huevo picado y morrones</span></div><div class="item"><b>Marinera</b><span>Cebolla y morrones</span></div><div class="item"><b>De la casa</b><span>Salsa, muzzarella, jamón, rodajas de tomate, morrones y ajo</span></div><div class="item"><b>Manolos</b><span>Salsa, muzzarella, longaniza, pimentón y ají molido</span></div><div class="item"><b>Triquesos especial</b><span>Salsa, muzzarella, provolone y roquefort</span></div><div class="item"><b>Palmitos</b><span>Salsa, muzzarella, jamón, huevo picado, palmitos y salsa golf</span></div><div class="item"><b>Palmitos al roquefort</b><span>Como la de palmitos, con roquefort y sin salsa golf</span></div><div class="item"><b>Verdura gratín</b><span>Salsa, muzzarella, verdura cocida y lluvia de parmesano gratinado</span></div><div class="item"><b>Bolognesa</b><span>Salsa, muzzarella, carne de ternera con salsa de tomate y parmesano</span></div><div class="item"><b>Especial de huevos fritos</b><span>Salsa, muzzarella, jamón, 4 huevos fritos y morrones</span></div><div class="item"><b>Caprese</b><span>Salsa, muzzarella, rodajas de tomate y albahaca</span></div><div class="item"><b>Margarita</b><span>La tradicional italiana: salsa, muzzarella y albahaca</span></div></div>
-<h3 class="sub">Fainá para acompañar</h3>
-<div class="pills"><span>Fainá tradicional</span><span>Fainá con jamón y queso</span><span>Fainazzetta (cebolla y muzzarella)</span></div>
+<section><div class="wrap">
+<p class="kick">Más de la carta</p>
+<h2>35 pizzas: tradicionales y <em>súper especiales.</em></h2>
+<div class="menu">
+<div class="item"><b>Fugazzetta rellena</b><span>La de cebolla y muzza</span></div>
+<div class="item"><b>Napolitana provenzal</b><span>Tradicional</span></div>
+<div class="item"><b>Calalone</b><span>Muzzarella, provolone y longaniza</span></div>
+<div class="item"><b>Provolone especial</b><span>Provolone, jamón y morrones</span></div>
+<div class="item"><b>Triquesos</b><span>Muzza, provolone y roquefort</span></div>
+<div class="item"><b>Palmitos al roquefort</b><span>Jamón, huevo, palmitos y roquefort</span></div>
+<div class="item"><b>Muzzarella</b><span>Simple, doble o triple</span></div>
+<div class="item"><b>Verdura gratín</b><span>Lluvia de parmesano gratinado</span></div>
+</div>
+<div class="pills"><span class="hl">+ 27 pizzas más</span><span class="hl">Para acompañar:</span><span>Fainá tradicional</span><span>Fainá con jamón y queso</span><span>Fainazzetta</span></div>
 </div></section>
 
 <section id="empanadas" style="padding-top:0"><div class="wrap split">
@@ -214,8 +212,7 @@ footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:20px}
 <p class="kick">Empanadas</p>
 <h2>30 gustos, <em>armadas al momento.</em></h2>
 <p class="lead">Grandes, al horno, tamaño rotisería y con la misma receta desde 1961. Se arman y se cocinan cuando hacés el pedido.</p>
-<ul class="list emp"><li>Carne suave</li><li>Carne picante</li><li>Carne con pasas de uva</li><li>Carne agridulce</li><li>Carne con queso</li><li>Pollo</li><li>Pollo picante</li><li>Pollo agridulce</li><li>Roquefort <i>veggie</i></li><li>Roquefort y cebolla <i>veggie</i></li><li>Roquefort y jamón</li><li>Triquesos</li><li>Cebolla y queso <i>veggie</i></li><li>Jamón y queso</li><li>Jamón, queso y tomate</li><li>Jamón, queso y ananá</li><li>Jamón, queso y huevo</li><li>Jamón, queso y morrón</li><li>Palmitos</li><li>Calabresa</li><li>Humita <i>veggie</i></li><li>Humita y queso</li><li>Verdura <i>veggie</i></li><li>Verdura y queso <i>veggie</i></li><li>Fosforitos de jamón y queso</li><li>Caprese <i>veggie</i></li><li>Tomate al ajo <i>veggie</i></li><li>Queso <i>veggie</i></li></ul>
-<p class="lead" style="margin-top:18px;font-size:15px">Las marcadas <i class="vg">veggie</i> son las que recomiendan para vegetarianos y veganos.</p>
+<div class="pills"><span>Carne suave</span><span>Carne picante</span><span>Pollo</span><span>Jamón y queso</span><span>Humita</span><span>Roquefort</span><span>Caprese</span><span>Verdura</span><span>Calabresa</span><span>Palmitos</span><span class="hl">+ 20 más</span></div>
 </div></div></section>
 
 <div class="band">
