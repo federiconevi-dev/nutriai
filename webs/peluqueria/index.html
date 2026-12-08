@@ -76,7 +76,7 @@ body::after{content:"";position:fixed;inset:0;pointer-events:none;z-index:90;opa
 .hero-foot{position:relative;z-index:4;display:grid;grid-template-columns:1fr;gap:18px;padding:84px 0 28px;align-items:end}
 .hero-lede{font-family:var(--serif);font-size:clamp(19px,2.2vw,26px);line-height:1.28;max-width:30ch;margin:0;letter-spacing:-.01em}
 .hero-lede em{color:var(--terra)}
-.cta{background:var(--bone);padding-inline:14px 6px;margin-left:-14px;display:inline-flex;align-items:center;gap:14px;font-size:11px;letter-spacing:.28em;text-transform:uppercase;font-weight:500;padding:16px 0;border-bottom:1px solid var(--ink);width:max-content;transition:gap .7s var(--ease),color .5s}
+.cta{background:var(--bone);margin-left:0;display:inline-flex;align-items:center;gap:14px;font-size:11px;letter-spacing:.28em;text-transform:uppercase;font-weight:500;padding:16px 0;border-bottom:1px solid var(--ink);width:max-content;transition:gap .7s var(--ease),color .5s}
 .cta:hover{gap:26px;color:var(--terra);border-color:var(--terra)}
 .cta svg{width:22px;height:10px}
 @media (min-width:900px){
@@ -86,7 +86,8 @@ body::after{content:"";position:fixed;inset:0;pointer-events:none;z-index:90;opa
   .hero-foot{grid-template-columns:1fr auto;padding-top:60px}
 }
 @media (max-width:520px){
-  .hero-fig{top:26%;width:62%}
+  .hero-title{font-size:21vw}
+  .hero-fig{top:26%;width:50%}
   .hero-title .l3{margin-top:2.2em}
 }
 
