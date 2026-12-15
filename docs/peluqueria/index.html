@@ -1,626 +1,676 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="es-AR">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>Estilista San Telmo — Salón de belleza desde 1982</title>
-<meta name="description" content="Estilista San Telmo, salón de belleza unisex en Estados Unidos 436, San Telmo. Cortes, color, ondulados, alisados y tratamientos desde 1982.">
-<meta name="theme-color" content="#F1ECE4">
+<title>Estilista San Telmo | Peluquería unisex en San Telmo desde 1982</title>
+<meta name="description" content="Peluquería unisex en Estados Unidos 436, San Telmo, CABA. Desde 1982. Cortes, coloración, ondulados y alisados permanentes, tratamientos. Turnos al 4362-1151.">
+<meta name="theme-color" content="#123D31">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="preconnect" href="https://images.unsplash.com">
-<link href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:ital,opsz,wght@0,6..96,400..900;1,6..96,400..900&family=Inter+Tight:wght@300;400;500&display=swap" rel="stylesheet">
+<link rel="preload" as="image" href="https://images.unsplash.com/photo-1605497788044-5a32c7078486?w=1600&q=85&auto=format&fit=crop" fetchpriority="high">
+<link href="https://fonts.googleapis.com/css2?family=Ultra&family=Instrument+Sans:wdth,wght@75..100,400..700&display=swap" rel="stylesheet">
+<script>document.documentElement.classList.add('js')</script>
 <style>
 :root{
-  --bone:#F1ECE4; --bone-2:#E8E1D6; --ink:#141110; --ink-2:#4A4441;
-  --terra:#A3482A; --rose:#D9B8A8; --line:rgba(20,17,16,.18);
-  --serif:"Bodoni Moda","Didot","Bodoni 72",Georgia,serif;
-  --sans:"Inter Tight",system-ui,-apple-system,"Segoe UI",sans-serif;
-  --ease:cubic-bezier(.22,.61,.12,1);
-  --slow:1.4s;
-  --pad:clamp(20px,5vw,72px);
+  --green:#123D31;
+  --green-deep:#0C2C23;
+  --green-soft:#1B4D3F;
+  --gold:#D9B45E;
+  --gold-hi:#EBCB7E;
+  --bone:#EEEFEA;
+  --bone-2:#E2E5DE;
+  --ink:#13201B;
+  --ink-2:#3D4A44;
+  --ox:#7C2621;
+  --ox-deep:#5E1A16;
+  --m:20px;
+  --ease:cubic-bezier(.2,.7,.2,1);
+  --disp:"Ultra","Rockwell Extra Bold","Rockwell",Georgia,serif;
+  --text:"Instrument Sans",system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;
 }
-*,*::before,*::after{box-sizing:border-box}
-html{-webkit-text-size-adjust:100%;scroll-behavior:smooth}
-body{margin:0;background:var(--bone);color:var(--ink);font-family:var(--sans);font-weight:300;line-height:1.55;overflow-x:hidden;-webkit-font-smoothing:antialiased;text-rendering:optimizeLegibility}
-img{display:block;max-width:100%}
-a{color:inherit;text-decoration:none}
-::selection{background:var(--terra);color:var(--bone)}
-:focus-visible{outline:2px solid var(--terra);outline-offset:4px;border-radius:2px}
-.skip{position:absolute;left:-9999px;top:0;background:var(--ink);color:var(--bone);padding:10px 14px;z-index:100}
-.skip:focus{left:10px;top:10px}
+@media (min-width:900px){:root{--m:40px}}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%;scroll-behavior:smooth;scroll-padding-top:70px}
+body{margin:0;background:var(--bone);color:var(--ink);font-family:var(--text);font-size:17px;line-height:1.55;overflow-x:clip;-webkit-font-smoothing:antialiased}
+img{max-width:100%;display:block}
+a{color:inherit}
+button,input,select,textarea{font:inherit;color:inherit}
+:focus-visible{outline:3px solid var(--gold);outline-offset:3px}
+.light :focus-visible,.bone :focus-visible{outline-color:var(--ox)}
+::selection{background:var(--gold);color:var(--green-deep)}
+.wrap{max-width:1360px;margin:0 auto;padding:0 var(--m)}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+h1,h2,h3{margin:0}
+.disp{font-family:var(--disp);font-weight:400;letter-spacing:-.01em;line-height:.95}
+.h2{font-family:var(--disp);font-weight:400;font-size:clamp(38px,10.5vw,96px);line-height:.95;letter-spacing:-.015em}
+.lead{font-size:clamp(18px,4.8vw,22px);line-height:1.45;max-width:40ch;margin:0}
 
-/* grain */
-body::after{content:"";position:fixed;inset:0;pointer-events:none;z-index:90;opacity:.07;mix-blend-mode:multiply;
-  background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.85' numOctaves='2' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E")}
+/* strip + bar */
+.demo{background:var(--ox);color:#fff;font-size:13px;text-align:center;padding:6px var(--m);line-height:1.3}
+.bar{position:sticky;top:0;z-index:40;background:var(--green);color:var(--bone);transition:background .3s}
+.bar.scrolled{background:var(--green-deep)}
+.bar .wrap{display:flex;align-items:center;justify-content:space-between;gap:14px;height:60px}
+.logo{font-family:var(--disp);font-size:21px;line-height:1;text-decoration:none;color:var(--gold);white-space:nowrap}
+.nav{display:none;gap:28px;font-size:16px;font-weight:500}
+.nav a{text-decoration:none;position:relative;padding:4px 0}
+.nav a::after{content:"";position:absolute;left:0;right:0;bottom:-2px;height:2px;background:var(--gold);transform:scaleX(0);transform-origin:left;transition:transform .25s var(--ease)}
+.nav a:hover::after{transform:scaleX(1)}
+@media (min-width:1000px){.nav{display:flex}}
 
-.eyebrow,.label{font-family:var(--sans);font-weight:400;text-transform:uppercase;letter-spacing:.28em;font-size:10.5px}
-.label{color:var(--ink-2)}
-.it{font-style:italic}
-.terra{color:var(--terra)}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;text-decoration:none;border:0;cursor:pointer;font-weight:650;font-size:17px;line-height:1.1;padding:16px 24px;border-radius:999px;transition:transform .15s var(--ease),background .2s,color .2s,box-shadow .2s;min-height:52px}
+.btn:active{transform:scale(.96)}
+.btn svg{width:20px;height:20px;flex:none}
+.btn-gold{background:var(--gold);color:var(--green-deep)}
+.btn-gold:hover{background:var(--gold-hi)}
+.btn-green{background:var(--green);color:var(--bone)}
+.btn-green:hover{background:var(--green-soft)}
+.btn-ox{background:var(--ox);color:#fff}
+.btn-ox:hover{background:var(--ox-deep)}
+.btn-line{background:transparent;color:inherit;box-shadow:inset 0 0 0 2px currentColor}
+.btn-line:hover{background:var(--bone);color:var(--green-deep);box-shadow:inset 0 0 0 2px var(--bone)}
+.light .btn-line:hover{background:var(--ink);color:var(--bone);box-shadow:inset 0 0 0 2px var(--ink)}
+.bar .btn{min-height:42px;padding:10px 16px;font-size:15px;white-space:nowrap}
+@media (max-width:420px){.logo{font-size:17px}.bar .btn{padding:10px 13px}}
+@media (max-width:899px){.logo{opacity:0;transform:translateY(6px);transition:opacity .3s,transform .3s var(--ease)}.bar.scrolled .logo{opacity:1;transform:none}.facts{display:none}.hero .lead{margin-bottom:24px}}
 
-/* demo strip */
-.demo{background:var(--ink);color:var(--bone);text-align:center;padding:7px 12px;font-size:10px;letter-spacing:.26em;text-transform:uppercase;font-weight:400}
-.demo span{color:var(--rose)}
-
-/* masthead */
-.top{position:sticky;top:0;z-index:50;display:flex;align-items:center;justify-content:space-between;gap:16px;padding:14px var(--pad);background:rgba(241,236,228,.82);backdrop-filter:blur(10px) saturate(1.2);-webkit-backdrop-filter:blur(10px) saturate(1.2);border-bottom:1px solid transparent;transition:border-color .6s var(--ease)}
-.top.scrolled{border-color:var(--line)}
-.brand{font-family:var(--serif);font-size:19px;letter-spacing:.02em;font-weight:500;white-space:nowrap}
-.brand i{font-weight:400}
-.nav{display:none;gap:34px}
-.nav a{position:relative;padding:4px 0}
-.nav a::after{content:"";position:absolute;left:0;right:0;bottom:0;height:1px;background:currentColor;transform:scaleX(0);transform-origin:right;transition:transform .7s var(--ease)}
-.nav a:hover::after{transform:scaleX(1);transform-origin:left}
-.issue{white-space:nowrap}
-@media (min-width:900px){.nav{display:flex}}
-
-/* hero */
-.hero{position:relative;padding:22px var(--pad) 0;min-height:calc(100svh - 90px);display:grid;grid-template-columns:1fr;grid-template-rows:auto 1fr auto;overflow:hidden}
-.hero-meta{display:flex;justify-content:space-between;border-top:1px solid var(--ink);border-bottom:1px solid var(--line);padding:9px 0;gap:10px}
-.hero-stage{position:relative;margin-top:26px}
-.hero-title{position:relative;z-index:3;margin:0;font-family:var(--serif);font-weight:400;line-height:.82;letter-spacing:-.045em;font-size:clamp(76px,min(24vw,30svh),330px);font-variation-settings:"opsz" 96;color:var(--ink);pointer-events:none}
-.hero-title .l{display:block;overflow:hidden;padding-bottom:.06em}
-.hero-title .l>span{display:inline-block;transform:translateY(105%);transition:transform var(--slow) var(--ease)}
-.loaded .hero-title .l>span{transform:none}
-.hero-title .l2{padding-bottom:.2em;margin-bottom:-.14em;text-align:right;font-style:italic;color:var(--terra);margin-top:-.04em}
-.hero-title .l2>span{transition-delay:.15s}
-.hero-title .l3{font-size:.34em;letter-spacing:-.02em;margin-top:.15em;padding-left:2%}
-.hero-title .l3>span{transition-delay:.3s}
-.hero-fig{position:absolute;z-index:2;right:0;top:12%;width:min(58%,540px);aspect-ratio:3/4.2;overflow:hidden;background:var(--bone-2);clip-path:inset(100% 0 0 0);transition:clip-path 1.8s var(--ease) .25s}
-.loaded .hero-fig{clip-path:inset(0 0 0 0)}
-.hero-fig img{width:100%;height:115%;object-fit:cover;transform:scale(1.15);transition:transform 2.6s var(--ease) .25s;will-change:transform}
-.loaded .hero-fig img{transform:scale(1)}
-.fig-cap{position:absolute;left:0;bottom:-26px;font-size:10px}
-.hero-title .l1{mix-blend-mode:normal}
-.hero-foot{position:relative;z-index:4;display:grid;grid-template-columns:1fr;gap:18px;padding:84px 0 28px;align-items:end}
-.hero-lede{font-family:var(--serif);font-size:clamp(19px,2.2vw,26px);line-height:1.28;max-width:30ch;margin:0;letter-spacing:-.01em}
-.hero-lede em{color:var(--terra)}
-.cta{background:var(--bone);margin-left:0;display:inline-flex;align-items:center;gap:14px;font-size:11px;letter-spacing:.28em;text-transform:uppercase;font-weight:500;padding:16px 0;border-bottom:1px solid var(--ink);width:max-content;transition:gap .7s var(--ease),color .5s}
-.cta:hover{gap:26px;color:var(--terra);border-color:var(--terra)}
-.cta svg{width:22px;height:10px}
+/* HERO */
+.hero{background:var(--green);color:var(--bone);padding:18px 0 0;overflow:hidden}
+.hero-grid{display:grid;gap:28px}
+.hero-grid>*{min-width:0}
+.sign{margin:0;color:var(--gold)}
+.sign .ln{display:block;white-space:nowrap;font-family:var(--disp);line-height:.9;letter-spacing:-.012em}
+.sign .l1{font-size:17.2vw}
+.sign .l2{font-size:16.4vw;margin-top:.04em}
+.sign .ln span{display:inline-block}
+.hero h1{font-family:var(--text);font-stretch:80%;font-weight:700;font-size:clamp(28px,7.6vw,48px);line-height:1.04;letter-spacing:-.02em;max-width:17ch;margin:0 0 14px;color:#fff}
+.hero .lead{color:var(--bone);margin-bottom:22px}
+.facts{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 24px;padding:0;list-style:none;font-size:15px;font-weight:600}
+.facts li{background:var(--green-soft);padding:7px 13px;border-radius:999px}
+.ctas{display:flex;flex-wrap:wrap;gap:12px}
+.ctas .btn{flex:1 1 220px}
+.arch{position:relative;margin:0 auto;width:100%;max-width:520px}
+.arch .frame{border-radius:999px 999px 0 0;overflow:hidden;background:var(--green-deep);aspect-ratio:4/5;position:relative}
+.arch img{width:100%;height:100%;object-fit:cover;transform:scale(1.04);transition:transform 1.6s var(--ease)}
+.ready .arch img{transform:scale(1)}
+.arch .plate{position:absolute;left:50%;bottom:22px;transform:translateX(-50%);background:var(--ox);color:#fff;padding:10px 18px;border-radius:999px;font-size:15px;font-weight:600;white-space:nowrap}
+.tiles{height:46px;background-color:var(--bone);background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 46 46'%3E%3Crect width='46' height='46' fill='%23EEEFEA'/%3E%3Cpath d='M0 0h11.5A11.5 11.5 0 0 1 0 11.5zM46 0v11.5A11.5 11.5 0 0 1 34.5 0zM46 46H34.5A11.5 11.5 0 0 1 46 34.5zM0 46V34.5A11.5 11.5 0 0 1 11.5 46z' fill='%237C2621'/%3E%3Cpath d='M23 7l16 16-16 16L7 23z' fill='%23123D31'/%3E%3Cpath d='M23 15l8 8-8 8-8-8z' fill='%23D9B45E'/%3E%3C/svg%3E");background-size:46px 46px}
 @media (min-width:900px){
-  .hero{padding-top:28px}
-  .hero-fig{right:7%;top:4%;width:min(34vw,520px)}
-  .hero-title .l3{padding-left:6%}
-  .hero-foot{grid-template-columns:1fr auto;padding-top:60px}
-}
-@media (max-width:520px){
-  .hero-title{font-size:21vw}
-  .hero-fig{top:26%;width:50%}
-  .hero-title .l3{margin-top:2.2em}
+  .hero{padding-top:36px}
+  .hero-grid{grid-template-columns:minmax(0,1.35fr) minmax(0,1fr);gap:56px;align-items:end}
+  .sign .l1{font-size:10.4vw}.sign .l2{font-size:9.9vw}
+  .arch{max-width:none;margin:0}
+  .arch .frame{aspect-ratio:3/4;max-height:calc(100vh - 140px)}
+  .hero-copy{padding-bottom:56px}
+  .tiles{height:56px;background-size:56px 56px}
 }
 
-/* marquee */
-.marquee{border-block:1px solid var(--ink);overflow:hidden;white-space:nowrap;padding:14px 0;margin-top:8px}
-.marquee-track{display:inline-flex;gap:0;animation:mq 46s linear infinite;font-family:var(--serif);font-style:italic;font-size:clamp(26px,4vw,48px);letter-spacing:-.02em}
-.marquee-track span{padding:0 .6em}
-.marquee-track b{font-weight:400;color:var(--terra);font-style:normal;font-family:var(--sans);font-size:.35em;vertical-align:middle;letter-spacing:.3em}
-@keyframes mq{to{transform:translateX(-50%)}}
+/* trust band */
+.trust{background:var(--ox);color:#fff}
+.trust ul{list-style:none;margin:0;padding:22px 0;display:grid;grid-template-columns:1fr 1fr;gap:18px 20px}
+.trust b{display:block;font-family:var(--disp);font-weight:400;font-size:clamp(26px,7vw,40px);line-height:1;color:var(--gold-hi)}
+.trust span{font-size:15px;line-height:1.35;display:block;margin-top:6px}
+.trust a{text-decoration:none}
+@media (min-width:900px){.trust ul{grid-template-columns:repeat(4,1fr);padding:36px 0}}
 
 /* sections */
-section{position:relative}
-.sec{padding:clamp(90px,14vw,190px) var(--pad)}
-.sec-head{display:flex;justify-content:space-between;align-items:baseline;border-top:1px solid var(--ink);padding-top:12px;margin-bottom:clamp(42px,7vw,90px);gap:12px}
-.sec-head .label{color:var(--ink)}
-.num{font-family:var(--serif);font-style:italic;font-size:14px;letter-spacing:0;text-transform:none}
+.sec{padding:96px 0}
+@media (min-width:900px){.sec{padding:160px 0}}
+.light{background:var(--bone);color:var(--ink)}
+.sec-head{display:grid;gap:18px;margin-bottom:48px}
+@media (min-width:900px){.sec-head{grid-template-columns:1.2fr 1fr;align-items:end;margin-bottom:72px}}
 
-/* since */
-.since{overflow:hidden;padding-bottom:clamp(60px,10vw,140px)}
-.since-big{font-family:var(--serif);font-weight:800;font-size:clamp(120px,34vw,520px);line-height:.78;letter-spacing:-.06em;color:transparent;-webkit-text-stroke:1px var(--ink);margin:0 0 0 -.04em;white-space:nowrap;will-change:transform}
-.since-big i{font-weight:400;-webkit-text-stroke:1px var(--terra)}
-.since-row{display:grid;grid-template-columns:1fr;gap:28px;margin-top:clamp(30px,5vw,60px)}
-.since-q{font-family:var(--serif);font-size:clamp(30px,5.4vw,72px);line-height:1.02;letter-spacing:-.03em;margin:0;max-width:16ch}
-.since-q em{color:var(--terra)}
-.since-p{max-width:38ch;font-size:15px;color:var(--ink-2);margin:0}
-.since-p strong{font-weight:500;color:var(--ink)}
-@media (min-width:900px){.since-row{grid-template-columns:1.6fr 1fr;align-items:end}}
-
-/* index (services) */
-.index{list-style:none;margin:0;padding:0;counter-reset:s}
-.index li{border-top:1px solid var(--line)}
-.index li:last-child{border-bottom:1px solid var(--line)}
-.row{position:relative;display:grid;grid-template-columns:42px 1fr;gap:6px 12px;padding:26px 0 24px;align-items:baseline;cursor:default}
-.row .n{font-family:var(--serif);font-style:italic;font-size:15px;color:var(--terra)}
-.row h3{margin:0;font-family:var(--serif);font-weight:400;font-size:clamp(34px,6.6vw,96px);line-height:.95;letter-spacing:-.035em;transition:transform .9s var(--ease),color .6s}
-.row h3 i{color:var(--ink-2)}
-.row p{grid-column:2;margin:6px 0 0;max-width:42ch;font-size:14px;color:var(--ink-2)}
-.row .pg{display:none}
+/* servicios */
+.svc{list-style:none;margin:0;padding:0;display:grid;gap:56px}
+.svc li{display:grid;gap:18px}
+.svc .ph{overflow:hidden;aspect-ratio:4/3;background:var(--bone-2)}
+.svc .ph img{width:100%;height:100%;object-fit:cover;transition:transform .8s var(--ease)}
+.svc li:hover .ph img{transform:scale(1.04)}
+.svc h3{font-family:var(--disp);font-weight:400;font-size:clamp(32px,8.6vw,60px);line-height:.98;letter-spacing:-.01em;color:var(--green)}
+.svc p{margin:0;max-width:44ch}
+.svc .txt{display:grid;gap:10px}
+.svc .go{align-self:start;justify-self:start;background:none;border:0;padding:8px 0;font-weight:700;color:var(--ox);cursor:pointer;text-decoration:underline;text-underline-offset:5px;text-decoration-thickness:2px;font-size:17px}
+.svc .go:hover{color:var(--green)}
 @media (min-width:900px){
-  .row{grid-template-columns:80px 1fr 320px 60px;padding:34px 0}
-  .row p{grid-column:auto;margin:0}
-  .row .pg{display:block;text-align:right;font-size:10.5px}
-  .row:hover h3{transform:translateX(24px);color:var(--terra)}
-}
-.peek{position:fixed;left:0;top:0;width:240px;aspect-ratio:3/4;pointer-events:none;z-index:40;overflow:hidden;clip-path:inset(50% 50% 50% 50%);transition:clip-path .8s var(--ease);background:var(--bone-2)}
-.peek.on{clip-path:inset(0 0 0 0)}
-.peek img{width:100%;height:100%;object-fit:cover;position:absolute;inset:0;opacity:0;transition:opacity .5s}
-.peek img.act{opacity:1}
-
-/* gallery */
-.gal{display:grid;grid-template-columns:repeat(12,1fr);gap:clamp(14px,2.4vw,34px);align-items:start}
-.ph{position:relative;margin:0}
-.ph .frame{overflow:hidden;aspect-ratio:3/4.3;background:var(--bone-2);clip-path:inset(18% 18% 18% 18%);transition:clip-path 1.9s var(--ease)}
-.ph.in .frame{clip-path:inset(0 0 0 0)}
-.ph img{width:100%;height:100%;object-fit:cover;transform:scale(1.25);transition:transform 2.6s var(--ease)}
-.ph.in img{transform:scale(1)}
-.ph figcaption{display:flex;justify-content:space-between;gap:10px;margin-top:12px;font-size:10px}
-.ph figcaption span:last-child{font-family:var(--serif);font-style:italic;font-size:13px;letter-spacing:0;text-transform:none;color:var(--ink)}
-.g1{grid-column:1/9}
-.g2{grid-column:6/13;margin-top:-30%}
-.g3{grid-column:1/7;margin-top:12%}
-.g4{grid-column:8/13;margin-top:34%}
-.g5{grid-column:2/12;margin-top:10%}
-.g5 .frame{aspect-ratio:4/3}
-.pull{grid-column:1/13;font-family:var(--serif);font-size:clamp(28px,5vw,64px);line-height:1.02;letter-spacing:-.03em;margin:10% 0 0;max-width:18ch}
-.pull em{color:var(--terra)}
-@media (min-width:900px){
-  .g1{grid-column:1/6}.g2{grid-column:7/11;margin-top:28%}.g3{grid-column:2/5;margin-top:-6%}
-  .g4{grid-column:9/12;margin-top:4%}.g5{grid-column:3/10;margin-top:8%}
-  .pull{grid-column:6/13;margin-top:-24%}
+  .svc{gap:0}
+  .svc li{grid-template-columns:1.15fr 1fr 300px;gap:40px;align-items:center;padding:36px 0}
+  .svc li:nth-child(even){background:var(--bone-2);margin:0 calc(var(--m)*-1);padding:36px var(--m)}
+  .svc .ph{grid-column:3;grid-row:1;aspect-ratio:1}
+  .svc .txt{display:grid;gap:12px}
 }
 
-/* manifesto */
-.mani{background:var(--ink);color:var(--bone)}
-.mani .sec-head{border-color:var(--bone)}
-.mani .sec-head .label,.mani .label{color:var(--bone)}
-.mani-q{font-family:var(--serif);font-weight:400;font-size:clamp(40px,8.4vw,128px);line-height:.96;letter-spacing:-.04em;margin:0;max-width:14ch}
-.mani-q .w{display:inline-block;opacity:.14;transition:opacity 1.2s var(--ease)}
-.mani-q .w.on{opacity:1}
-.mani-q em{color:var(--rose)}
-.notes{display:grid;grid-template-columns:1fr;gap:0;margin-top:clamp(60px,9vw,120px);border-top:1px solid rgba(241,236,228,.25)}
-.note{padding:26px 0;border-bottom:1px solid rgba(241,236,228,.25);display:grid;grid-template-columns:42px 1fr;gap:12px}
-.note .n{font-family:var(--serif);font-style:italic;color:var(--rose)}
-.note p{margin:0;font-family:var(--serif);font-size:clamp(21px,2.4vw,28px);line-height:1.2;letter-spacing:-.01em}
-@media (min-width:900px){.notes{grid-template-columns:repeat(3,1fr);border-bottom:1px solid rgba(241,236,228,.25)}.note{border-bottom:0;padding:30px 30px 34px 0;grid-template-columns:1fr}.note+.note{border-left:1px solid rgba(241,236,228,.25);padding-left:30px}}
+/* armá tu turno */
+.turno{background:var(--green);color:var(--bone)}
+.turno .h2{color:var(--gold)}
+.turno-grid{display:grid;gap:36px}
+@media (min-width:1000px){.turno-grid{grid-template-columns:1.1fr 1fr;gap:64px;align-items:start}}
+.q{border:0;margin:0 0 26px;padding:0;min-width:0}
+.q legend{font-weight:700;font-size:19px;margin-bottom:12px;padding:0;color:#fff}
+.opts{display:flex;flex-wrap:wrap;gap:10px}
+.opt{position:relative}
+.opt input{position:absolute;opacity:0;width:1px;height:1px}
+.opt span{display:inline-flex;align-items:center;min-height:46px;padding:10px 18px;border-radius:999px;background:var(--green-soft);font-weight:600;font-size:16px;cursor:pointer;transition:background .2s,color .2s,transform .15s var(--ease);user-select:none}
+.opt span:hover{background:#245a4a}
+.opt input:checked+span{background:var(--gold);color:var(--green-deep)}
+.opt input:focus-visible+span{outline:3px solid var(--gold-hi);outline-offset:3px}
+.opt span:active{transform:scale(.95)}
+.two{display:grid;gap:14px}
+@media (min-width:560px){.two{grid-template-columns:1fr 1fr}}
+.f label{display:block;font-weight:600;font-size:15px;margin-bottom:6px}
+.f input{width:100%;min-height:50px;padding:12px 14px;border-radius:10px;border:2px solid transparent;background:var(--bone);color:var(--ink);font-size:17px}
+.f input:focus{border-color:var(--gold);outline:none}
+.card{background:var(--bone);color:var(--ink);border-radius:28px 28px 6px 6px;padding:28px 24px 24px;position:relative}
+@media (min-width:1000px){.card{position:sticky;top:96px;padding:36px}}
+.card .name{font-family:var(--disp);font-size:22px;color:var(--green);line-height:1;margin:0}
+.card .sub{margin:6px 0 20px;color:var(--ink-2);font-size:15px}
+.card .tear{height:14px;margin:0 -24px 20px;background:radial-gradient(circle at 7px 7px,var(--green) 6px,transparent 6.5px) 0 0/22px 14px repeat-x}
+@media (min-width:1000px){.card .tear{margin:0 -36px 22px}}
+.summary{font-family:var(--disp);font-size:clamp(24px,6.6vw,34px);line-height:1.12;margin:0 0 8px;color:var(--ink);min-height:2.3em}
+.summary .empty{color:var(--ink-2)}
+.who{margin:0 0 22px;font-size:16px;color:var(--ink-2)}
+.card .acts{display:grid;gap:10px}
+.say{margin:16px 0 0;font-size:15px;color:var(--ink-2)}
+.card.pop{animation:pop .45s var(--ease)}
+@keyframes pop{0%{transform:scale(1)}40%{transform:scale(1.015)}100%{transform:scale(1)}}
 
-/* visit */
-.visit-grid{display:grid;grid-template-columns:1fr;gap:48px}
-.addr{font-family:var(--serif);font-size:clamp(54px,12vw,170px);line-height:.86;letter-spacing:-.05em;margin:0}
-.addr em{color:var(--terra)}
-.addr small{display:block;font-family:var(--sans);font-size:11px;letter-spacing:.28em;text-transform:uppercase;margin-top:22px;color:var(--ink-2);font-weight:400;line-height:1.6}
-.contact{list-style:none;padding:0;margin:0}
-.contact li{border-top:1px solid var(--line)}
-.contact li:last-child{border-bottom:1px solid var(--line)}
-.contact a{display:grid;grid-template-columns:90px 1fr 20px;align-items:baseline;gap:12px;padding:22px 0;transition:padding .7s var(--ease),color .5s}
-.contact a:hover{padding-left:14px;color:var(--terra)}
-.contact .v{font-family:var(--serif);font-size:clamp(20px,2.6vw,30px);letter-spacing:-.015em;word-break:break-word;line-height:1.15}
-.contact .ar{justify-self:end;font-family:var(--serif)}
-@media (min-width:900px){.visit-grid{grid-template-columns:1.3fr 1fr;align-items:end}}
+/* peek móvil */
+.peek{position:fixed;left:0;right:0;bottom:0;z-index:55;background:var(--gold);color:var(--green-deep);display:flex;align-items:center;gap:12px;padding:10px 12px calc(10px + env(safe-area-inset-bottom)) 18px;transform:translateY(110%);transition:transform .3s var(--ease)}
+.peek.show{transform:none}
+.peek p{margin:0;flex:1;min-width:0;font-weight:700;font-size:15px;line-height:1.3;overflow:hidden;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical}
+.peek a{flex:none;min-height:46px;padding:10px 16px;font-size:15px}
+.dock.hide{transform:translateY(110%)}
+@media (min-width:1000px){.peek{display:none}}
 
-/* footer */
-footer{padding:60px var(--pad) 130px;border-top:1px solid var(--ink);display:grid;gap:26px}
-.colophon{font-family:var(--serif);font-size:clamp(64px,19vw,300px);line-height:.8;letter-spacing:-.055em;margin:0;white-space:nowrap}
-.colophon i{color:var(--terra)}
-.fine{display:flex;flex-wrap:wrap;justify-content:space-between;gap:10px 30px;font-size:10px}
-@media (min-width:900px){footer{padding-bottom:60px}}
+/* historia */
+.hist{background:var(--bone-2)}
+.hist-grid{display:grid;gap:40px}
+.hist-grid>*{min-width:0}
+.year span{display:inline-block}
+.year{font-family:var(--disp);font-size:clamp(120px,40vw,360px);line-height:.8;letter-spacing:-.03em;color:var(--ox);margin:0}
+.hist p.big{font-size:clamp(21px,5.4vw,30px);line-height:1.3;max-width:28ch;margin:0 0 18px;font-weight:600}
+.hist p{max-width:52ch;margin:0 0 14px}
+.gal{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:56px}
+.gal figure{margin:0;overflow:hidden;background:var(--bone)}
+.gal img{width:100%;height:100%;object-fit:cover}
+.gal .a{grid-column:1/-1;aspect-ratio:16/10}
+.gal .b,.gal .c{aspect-ratio:3/4}
+.gal .a{border-radius:999px 999px 0 0}
+@media (min-width:900px){
+  .hist-grid{grid-template-columns:1fr 1fr;align-items:end;gap:64px}
+  .gal{grid-template-columns:2fr 1fr 1fr;gap:16px;margin-top:88px}
+  .gal .a{grid-column:auto;aspect-ratio:auto;height:520px}
+  .gal .b,.gal .c{height:520px;aspect-ratio:auto}
+  .gal .c{margin-top:80px;height:440px}
+}
 
-/* mobile bar */
-.bar{position:fixed;left:12px;right:12px;bottom:calc(12px + env(safe-area-inset-bottom));z-index:60;display:grid;grid-template-columns:1fr auto;background:var(--ink);color:var(--bone);transform:translateY(160%);transition:transform 1s var(--ease)}
-.bar.show{transform:none}
-.bar a{display:flex;align-items:center;justify-content:center;gap:10px;min-height:54px;padding:0 20px;font-size:10.5px;letter-spacing:.26em;text-transform:uppercase;font-weight:500}
-.bar a:first-child{justify-content:space-between}
-.bar a+a{border-left:1px solid rgba(241,236,228,.25);color:var(--rose)}
-.bar .dot{width:7px;height:7px;border-radius:50%;background:var(--terra);box-shadow:0 0 0 4px rgba(163,72,42,.25)}
-@media (min-width:900px){.bar{display:none}}
+/* cómo */
+.como ol{list-style:none;margin:0;padding:0;display:grid;gap:14px}
+.como li{background:var(--bone-2);border-radius:24px;padding:26px 24px;display:grid;gap:8px}
+.como li:nth-child(2){background:var(--green);color:var(--bone)}
+.como li:nth-child(3){background:var(--ox);color:#fff}
+.como h3{font-family:var(--disp);font-weight:400;font-size:clamp(28px,7vw,44px);line-height:1}
+.como li:nth-child(2) h3{color:var(--gold)}
+.como p{margin:0;max-width:40ch}
+.como a.inl{font-weight:700}
+@media (min-width:900px){.como ol{grid-template-columns:repeat(3,1fr);gap:16px}.como li{padding:36px 32px;min-height:300px;align-content:end}}
 
-/* reveal text */
-.rv{opacity:0;transform:translateY(26px);transition:opacity 1.3s var(--ease),transform 1.3s var(--ease)}
-.rv.in{opacity:1;transform:none}
+/* dónde */
+.donde{background:var(--green);color:var(--bone)}
+.donde .h2{color:var(--gold)}
+.donde-grid{display:grid;gap:32px}
+.addr{font-family:var(--disp);font-size:clamp(34px,9vw,72px);line-height:1;margin:18px 0 10px;color:#fff}
+.donde p{margin:0 0 10px}
+.donde .acts{display:flex;flex-wrap:wrap;gap:12px;margin-top:22px}
+.map{border-radius:999px 999px 0 0;overflow:hidden;background:var(--green-deep);aspect-ratio:4/5}
+.map iframe{width:100%;height:100%;border:0;display:block;filter:saturate(.85)}
+@media (min-width:900px){.donde-grid{grid-template-columns:1fr 1fr;gap:64px;align-items:center}.map{aspect-ratio:1}}
 
-/* cursor */
-.cur{position:fixed;left:0;top:0;width:10px;height:10px;margin:-5px 0 0 -5px;border-radius:50%;background:var(--terra);pointer-events:none;z-index:95;display:none;align-items:center;justify-content:center;color:var(--bone);font-size:0;letter-spacing:.2em;text-transform:uppercase;transition:width .6s var(--ease),height .6s var(--ease),margin .6s var(--ease),font-size .3s,background .5s;mix-blend-mode:normal}
-.cur:not(.live){opacity:0}
-.cur.big{width:84px;height:84px;margin:-42px 0 0 -42px;font-size:9.5px;background:var(--ink)}
-@media (hover:hover) and (pointer:fine){.cur{display:flex}body,a{cursor:none}}
-
-/* info bar */
-.info{display:flex;flex-wrap:wrap;justify-content:center;gap:4px 18px;padding:8px var(--pad);border-bottom:1px solid var(--line);font-size:10px;letter-spacing:.2em;text-transform:uppercase;font-weight:400;text-align:center}
-.info a{font-weight:500;border-bottom:1px solid var(--terra)}
-.top .call{display:none}
-@media (min-width:600px){.top .call{display:inline-block}}
-.hero-kicker{margin:0 0 14px;font-size:10.5px;letter-spacing:.24em;text-transform:uppercase;font-weight:500;color:var(--terra)}
-.ctas{display:flex;flex-wrap:wrap;gap:14px 22px;align-items:center}
-.btn{display:inline-flex;align-items:center;justify-content:center;gap:12px;min-height:56px;padding:0 28px;background:var(--ink);color:var(--bone);font-size:11px;letter-spacing:.26em;text-transform:uppercase;font-weight:500;transition:background .5s,gap .6s var(--ease)}
-.btn:hover{background:var(--terra);gap:20px}
-.btn svg{width:22px;height:10px}
-.btn.ghost{background:transparent;color:var(--ink);border:1px solid var(--ink)}
-.btn.ghost:hover{background:var(--ink);color:var(--bone)}
-@media (max-width:520px){.ctas .btn{width:100%}}
-
-/* trust */
-.trust{display:grid;grid-template-columns:1fr 1fr;border-bottom:1px solid var(--ink);margin:0;padding:0 var(--pad);list-style:none}
-.trust li{padding:22px 12px 22px 0;border-top:1px solid var(--line)}
-.trust b{display:block;font-family:var(--serif);font-weight:400;font-size:clamp(24px,3.4vw,40px);line-height:1;letter-spacing:-.02em}
-.trust span{display:block;margin-top:8px;font-size:10px;letter-spacing:.22em;text-transform:uppercase;color:var(--ink-2)}
-@media (min-width:900px){.trust{grid-template-columns:repeat(4,1fr)}.trust li{border-top:0;padding:30px 20px 30px 0}.trust li+li{border-left:1px solid var(--line);padding-left:24px}}
-
-/* steps */
-.steps{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:1fr;border-top:1px solid var(--line)}
-.steps li{display:grid;grid-template-columns:42px 1fr;gap:12px;padding:28px 0;border-bottom:1px solid var(--line)}
-.steps .n{font-family:var(--serif);font-style:italic;color:var(--terra)}
-.steps h3{margin:0 0 6px;font-family:var(--serif);font-weight:400;font-size:clamp(26px,3.4vw,42px);letter-spacing:-.025em;line-height:1}
-.steps p{margin:0;font-size:14px;color:var(--ink-2);max-width:36ch}
-.steps a{border-bottom:1px solid var(--terra)}
-@media (min-width:900px){.steps{grid-template-columns:repeat(3,1fr);border-bottom:1px solid var(--line)}.steps li{grid-template-columns:1fr;border-bottom:0;padding:34px 30px 34px 0}.steps li+li{border-left:1px solid var(--line);padding-left:30px}}
-
-/* map + reviews */
-.map{margin-top:48px;border:1px solid var(--ink);aspect-ratio:4/3;background:var(--bone-2)}
-.map iframe{width:100%;height:100%;border:0;display:block;filter:grayscale(.85) sepia(.15) contrast(1.05)}
-@media (min-width:900px){.map{aspect-ratio:21/8}}
-.reviews{display:flex;flex-wrap:wrap;gap:12px;margin-top:22px}
-.reviews .btn{min-height:50px;padding:0 20px}
-@media (max-width:520px){.reviews .btn{width:100%}}
+/* reseñas */
+.rev{background:var(--ox);color:#fff;padding:72px 0}
+.rev .wrap{display:grid;gap:24px}
+.rev h2{font-family:var(--disp);font-weight:400;font-size:clamp(32px,8.4vw,64px);line-height:1;color:var(--gold-hi)}
+.rev p{margin:14px 0 0;max-width:46ch}
+.rev .acts{display:flex;flex-wrap:wrap;gap:12px}
+@media (min-width:900px){.rev{padding:110px 0}.rev .wrap{grid-template-columns:1.2fr 1fr;align-items:center}}
 
 /* faq */
-.faq{border-top:1px solid var(--line);max-width:960px}
-.faq details{border-bottom:1px solid var(--line)}
-.faq summary{list-style:none;cursor:pointer;display:flex;justify-content:space-between;gap:16px;padding:24px 0;font-family:var(--serif);font-size:clamp(22px,2.8vw,32px);letter-spacing:-.02em;line-height:1.1}
+.faq-list{display:grid;gap:10px}
+.faq details{background:var(--bone-2);border-radius:20px;padding:0 22px;transition:background .2s}
+.faq details[open]{background:#fff}
+.faq summary{list-style:none;cursor:pointer;display:flex;justify-content:space-between;align-items:center;gap:16px;padding:20px 0;font-weight:700;font-size:19px;line-height:1.3}
 .faq summary::-webkit-details-marker{display:none}
-.faq summary::after{content:"+";font-family:var(--serif);color:var(--terra);transition:transform .5s var(--ease)}
-.faq details[open] summary::after{transform:rotate(45deg)}
-.faq details p{margin:0 0 24px;max-width:56ch;font-size:15px;color:var(--ink-2)}
-.faq details a{border-bottom:1px solid var(--terra);color:var(--ink)}
+.faq summary i{flex:none;width:34px;height:34px;border-radius:50%;background:var(--green);position:relative;transition:transform .3s var(--ease)}
+.faq summary i::before,.faq summary i::after{content:"";position:absolute;left:50%;top:50%;width:14px;height:2.5px;background:var(--gold);transform:translate(-50%,-50%)}
+.faq summary i::after{transform:translate(-50%,-50%) rotate(90deg)}
+.faq details[open] summary i{transform:rotate(45deg)}
+.faq .lead{margin:18px 0 28px}
+.faq details p{margin:0 0 22px;max-width:60ch}
+@media (min-width:900px){.faq-grid{display:grid;grid-template-columns:1fr 1.4fr;gap:64px;align-items:start}}
 
-/* form */
-.book{background:var(--bone-2)}
-.book-grid{display:grid;grid-template-columns:1fr;gap:40px}
-.book-t{font-family:var(--serif);font-weight:400;font-size:clamp(40px,7vw,96px);line-height:.95;letter-spacing:-.04em;margin:0}
-.book-t em{color:var(--terra)}
-.book-p{font-size:15px;color:var(--ink-2);max-width:36ch;margin:20px 0 0}
-.book-p a{border-bottom:1px solid var(--terra);color:var(--ink)}
-.form{display:grid;grid-template-columns:1fr;gap:20px}
-.form label{display:grid;gap:8px}
-.form input,.form select,.form textarea{width:100%;font:inherit;font-size:16px;color:var(--ink);background:transparent;border:0;border-bottom:1px solid var(--ink);border-radius:0;padding:10px 0;-webkit-appearance:none;appearance:none}
-.form select{background-image:linear-gradient(45deg,transparent 50%,var(--ink) 50%),linear-gradient(135deg,var(--ink) 50%,transparent 50%);background-position:calc(100% - 12px) 55%,calc(100% - 7px) 55%;background-size:5px 5px;background-repeat:no-repeat}
-.form input:focus,.form select:focus,.form textarea:focus{outline:none;border-color:var(--terra)}
-.form .btn{border:0;cursor:pointer;width:100%;font-family:var(--sans)}
-.form small{font-size:12px;color:var(--ink-2)}
-@media (min-width:700px){.form{grid-template-columns:1fr 1fr}.form .full{grid-column:1/-1}}
-@media (min-width:900px){.book-grid{grid-template-columns:1fr 1.2fr;align-items:start}}
+/* footer */
+.foot{background:var(--green-deep);color:var(--bone);padding:72px 0 120px}
+.foot .big{font-family:var(--disp);color:var(--gold);white-space:nowrap;line-height:.9;display:block;font-size:15.5vw}
+.foot .big span{display:inline-block}
+.foot-grid{display:grid;gap:28px;margin-top:40px}
+.foot h3{font-size:16px;font-weight:700;margin:0 0 8px;color:var(--gold-hi)}
+.foot p{margin:0 0 6px}
+.foot a{text-decoration-thickness:1px;text-underline-offset:3px}
+.foot small{display:block;margin-top:44px;font-size:14px;color:#B9C6BF}
+@media (min-width:900px){.foot{padding:120px 0 64px}.foot-grid{grid-template-columns:repeat(4,1fr)}}
+
+/* dock (móvil) */
+.dock{position:fixed;left:0;right:0;bottom:0;z-index:50;background:var(--green-deep);display:grid;grid-template-columns:1.25fr 1fr 64px;gap:8px;padding:10px 12px calc(10px + env(safe-area-inset-bottom));transform:translateY(110%);transition:transform .35s var(--ease)}
+.dock.show{transform:none}
+.dock .btn{min-height:50px;padding:10px 12px;font-size:16px}
+.dock .chatb{padding:0}
+@media (min-width:900px){.dock{display:none}}
+.fab{position:fixed;right:28px;bottom:28px;z-index:50;width:64px;height:64px;border-radius:50%;border:0;background:var(--gold);color:var(--green-deep);cursor:pointer;display:none;align-items:center;justify-content:center;box-shadow:0 10px 30px rgba(8,30,24,.35);transition:transform .2s var(--ease)}
+.fab:hover{transform:scale(1.06)}
+.fab svg{width:28px;height:28px}
+@media (min-width:900px){.fab{display:flex}}
 
 /* chat */
-.chat-btn{position:fixed;right:16px;bottom:calc(80px + env(safe-area-inset-bottom));z-index:70;display:flex;align-items:center;gap:10px;height:52px;padding:0 18px;border:1px solid var(--ink);background:var(--bone);color:var(--ink);font:500 10.5px/1 var(--sans);letter-spacing:.22em;text-transform:uppercase;cursor:pointer;box-shadow:0 10px 30px rgba(20,17,16,.15)}
-.chat-btn .dot{width:7px;height:7px;border-radius:50%;background:var(--terra)}
-@media (max-width:899px){.chat-btn{transform:translateY(240%);transition:transform 1s var(--ease)}.chat-btn.show{transform:none}}
-@media (min-width:900px){.chat-btn{bottom:24px;right:24px}}
-.chat{position:fixed;right:12px;left:12px;bottom:calc(144px + env(safe-area-inset-bottom));z-index:80;max-height:min(70svh,560px);display:none;flex-direction:column;background:var(--bone);border:1px solid var(--ink);box-shadow:0 24px 60px rgba(20,17,16,.25)}
-.chat.open{display:flex}
-@media (min-width:900px){.chat{left:auto;width:380px;right:24px;bottom:88px}}
-.chat-h{display:flex;justify-content:space-between;align-items:center;padding:14px 16px;background:var(--ink);color:var(--bone)}
-.chat-h b{font-family:var(--serif);font-weight:400;font-size:18px}
-.chat-h button{background:none;border:0;color:var(--bone);font-size:22px;cursor:pointer;line-height:1;padding:4px 8px}
-.chat-log{flex:1;overflow-y:auto;padding:16px;display:flex;flex-direction:column;gap:10px;font-size:14px}
-.msg{max-width:88%;padding:10px 13px;line-height:1.45}
-.msg.bot{background:var(--bone-2);align-self:flex-start}
-.msg.me{background:var(--ink);color:var(--bone);align-self:flex-end}
-.msg a{border-bottom:1px solid var(--terra)}
-.chips{display:flex;flex-wrap:wrap;gap:6px;padding:0 16px 10px}
-.chips button{font:400 12px var(--sans);background:transparent;border:1px solid var(--line);padding:7px 10px;cursor:pointer;color:var(--ink)}
-.chips button:hover{border-color:var(--terra);color:var(--terra)}
-.chat-f{display:flex;border-top:1px solid var(--line)}
-.chat-f input{flex:1;min-width:0;border:0;background:transparent;padding:14px 16px;font:16px var(--sans);color:var(--ink)}
-.chat-f input:focus{outline:none}
-.chat-f button{border:0;background:var(--ink);color:var(--bone);padding:0 16px;font:500 10px var(--sans);letter-spacing:.2em;text-transform:uppercase;cursor:pointer}
+.chat{position:fixed;z-index:60;left:10px;right:10px;bottom:10px;max-height:min(620px,calc(100dvh - 20px));background:var(--bone);color:var(--ink);border-radius:24px;display:flex;flex-direction:column;overflow:hidden;box-shadow:0 24px 60px rgba(8,30,24,.4);transform:translateY(24px) scale(.98);opacity:0;visibility:hidden;transition:transform .3s var(--ease),opacity .25s,visibility 0s .3s}
+.chat.open{transform:none;opacity:1;visibility:visible;transition:transform .3s var(--ease),opacity .25s}
+@media (min-width:900px){.chat{left:auto;right:28px;bottom:104px;width:390px}}
+.chat-h{flex:none;background:var(--green);color:var(--bone);padding:16px 16px 16px 20px;display:flex;justify-content:space-between;align-items:center;gap:12px}
+.chat-h b{font-family:var(--disp);font-weight:400;color:var(--gold);font-size:19px;display:block;line-height:1.1}
+.chat-h span{font-size:14px;color:#C9D6CF}
+.chat-x{width:44px;height:44px;border-radius:50%;border:0;background:var(--green-soft);color:#fff;cursor:pointer;display:flex;align-items:center;justify-content:center;flex:none}
+.chat-x svg{width:18px;height:18px}
+.log{flex:1;overflow-y:auto;padding:16px;display:flex;flex-direction:column;gap:10px;min-height:160px}
+.msg{max-width:88%;padding:11px 14px;border-radius:18px;font-size:16px;line-height:1.45}
+.msg.bot{background:#fff;align-self:flex-start;border-bottom-left-radius:6px}
+.msg.me{background:var(--green);color:var(--bone);align-self:flex-end;border-bottom-right-radius:6px}
+.msg .btn{margin-top:10px;min-height:44px;padding:10px 16px;font-size:15px}
+.msg a.inl{color:var(--ox);font-weight:700}
+.quick{flex:none;display:flex;gap:8px;overflow-x:auto;padding:0 16px 10px;scrollbar-width:none}
+.quick button{flex:none;border:0;background:var(--bone-2);border-radius:999px;padding:9px 14px;font-size:15px;font-weight:600;cursor:pointer;transition:background .2s}
+.quick button:hover{background:var(--gold)}
+.chat form{flex:none;display:flex;gap:8px;padding:10px 12px 12px;background:var(--bone-2)}
+.chat input{flex:1;min-width:0;min-height:48px;border-radius:999px;border:2px solid transparent;background:#fff;padding:0 16px;font-size:16px}
+.chat input:focus{outline:none;border-color:var(--green)}
+.chat form button{width:48px;height:48px;border-radius:50%;border:0;background:var(--green);color:var(--gold);cursor:pointer;display:flex;align-items:center;justify-content:center;flex:none}
+.chat form button svg{width:20px;height:20px}
 
+/* reveal */
+.js .rv{opacity:0;transform:translateY(24px);transition:opacity .7s var(--ease),transform .7s var(--ease);transition-delay:calc(var(--i,0)*80ms)}
+.js .rv.in{opacity:1;transform:none}
 @media (prefers-reduced-motion:reduce){
   html{scroll-behavior:auto}
-  *,*::before,*::after{animation:none!important;transition:none!important}
-  .hero-title .l>span,.hero-fig img,.ph img{transform:none!important}
-  .hero-fig,.ph .frame{clip-path:none!important}
-  .rv{opacity:1;transform:none}
-  .mani-q .w{opacity:1}
-  .cur{display:none!important}
-  body,a{cursor:auto!important}
+  *,*::before,*::after{animation:none!important;transition-duration:.01ms!important;transition-delay:0s!important}
+  .js .rv{opacity:1;transform:none}
+  .arch img{transform:none}
 }
-@media (max-width:760px){#turno{padding-bottom:140px}}
 </style>
 </head>
 <body>
-<a class="skip" href="#main">Saltar al contenido</a>
-<div class="demo" role="note">Rediseño de ejemplo, <span>no oficial</span></div>
-<div class="info"><span>Tel. <a href="tel:+541143621151">4362-1151</a></span><span>San Telmo, CABA</span><span>Consultá horario por teléfono</span></div>
+<div class="demo">Rediseño de ejemplo, no oficial</div>
 
-<header class="top" id="top">
-  <a class="brand" href="#main" aria-label="Estilista San Telmo, inicio">Estilista <i>San Telmo</i></a>
-  <nav class="nav label" aria-label="Secciones">
-    <a href="#historia">Historia</a>
-    <a href="#servicios">Servicios</a>
-    <a href="#salon">El salón</a>
-    <a href="#turno">Turnos</a>
-    <a href="#visita">Visitanos</a>
-  </nav>
-  <a class="label issue" href="tel:+541143621151" aria-label="Llamar al 4362-1151">Tel. 4362-1151</a>
+<header class="bar" id="bar">
+  <div class="wrap">
+    <a class="logo" href="#top" aria-label="Estilista San Telmo, inicio">Estilista San Telmo</a>
+    <nav class="nav" aria-label="Secciones">
+      <a href="#servicios">Servicios</a>
+      <a href="#turno">Armá tu turno</a>
+      <a href="#historia">Desde 1982</a>
+      <a href="#donde">Dónde estamos</a>
+      <a href="#preguntas">Preguntas</a>
+    </nav>
+    <a class="btn btn-gold" href="tel:+541143621151"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25 11.4 11.4 0 0 0 3.6.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.57a1 1 0 0 1-.25 1z"/></svg><span>4362-1151</span></a>
+  </div>
 </header>
 
-<main id="main">
-  <section class="hero" aria-labelledby="h1">
-    <div class="hero-meta label">
-      <span>Peluquería · San Telmo</span>
-      <span>Unisex</span>
-    </div>
-    <div class="hero-stage">
-      <h1 class="hero-title" id="h1">
-        <span class="l l1"><span>Estilo</span></span>
-        <span class="l l2"><span>&amp; oficio</span></span>
-        <span class="l l3"><span>desde <i>1982</i></span></span>
-      </h1>
-      <figure class="hero-fig" style="margin:0">
-        <img src="https://images.unsplash.com/photo-1605497788044-5a32c7078486?w=1400&q=85&auto=format&fit=crop" alt="Estilista peinando y secando el pelo de un cliente con barba en el salón" fetchpriority="high">
-      </figure>
-    </div>
-    <div class="hero-foot">
-      <div>
-        <p class="hero-kicker">Peluquería unisex en San Telmo, CABA</p>
-        <p class="hero-lede">Cortes, color, ondulados, alisados y tratamientos para ella y para él. <em>Profesionales del cabello</em> en Estados Unidos 436 desde 1982.</p>
-      </div>
+<main id="top">
+<section class="hero" aria-labelledby="h1">
+  <div class="wrap hero-grid">
+    <div class="hero-copy">
+      <p class="sign" aria-label="Estilista San Telmo">
+        <span class="ln l1 fit"><span>Estilista</span></span>
+        <span class="ln l2 fit"><span>San Telmo</span></span>
+      </p>
+      <div style="height:26px"></div>
+      <h1 id="h1">Peluquería unisex en San Telmo, desde 1982</h1>
+      <p class="lead">Cortes, coloración, ondulados y alisados permanentes y tratamientos. Para ella y para él, en Estados Unidos 436.</p>
+      <ul class="facts">
+        <li>Desde 1982</li><li>Unisex</li><li>Estados Unidos 436</li>
+      </ul>
       <div class="ctas">
-        <a class="btn" href="tel:+541143621151" data-cur="Llamar">Reservá tu turno · 4362-1151
-          <svg viewBox="0 0 22 10" fill="none" aria-hidden="true"><path d="M0 5h21M17 1l4 4-4 4" stroke="currentColor"/></svg></a>
-        <a class="btn ghost" href="#turno" data-cur="Turno">Pedir turno por mail</a>
+        <a class="btn btn-gold" href="tel:+541143621151"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25 11.4 11.4 0 0 0 3.6.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.57a1 1 0 0 1-.25 1z"/></svg>Llamar al 4362-1151</a>
+        <a class="btn btn-line" href="#turno">Armá tu turno</a>
       </div>
     </div>
-  </section>
+    <figure class="arch" style="margin-bottom:0">
+      <div class="frame">
+        <img src="https://images.unsplash.com/photo-1605497788044-5a32c7078486?w=1600&q=85&auto=format&fit=crop" alt="Estilista peinando y secando el pelo de un cliente con barba en el salón" fetchpriority="high" width="1600" height="2000">
+      </div>
+      <figcaption class="plate">Estados Unidos 436 · San Telmo</figcaption>
+    </figure>
+  </div>
+  <div class="tiles" aria-hidden="true"></div>
+</section>
 
-  <div class="marquee" aria-hidden="true">
-    <div class="marquee-track">
-      <span>Cortes</span><span><b>✦</b></span><span>Color</span><span><b>✦</b></span><span>Ondulados</span><span><b>✦</b></span><span>Alisados</span><span><b>✦</b></span><span>Nutrición</span><span><b>✦</b></span><span>Volumen</span><span><b>✦</b></span>
-      <span>Cortes</span><span><b>✦</b></span><span>Color</span><span><b>✦</b></span><span>Ondulados</span><span><b>✦</b></span><span>Alisados</span><span><b>✦</b></span><span>Nutrición</span><span><b>✦</b></span><span>Volumen</span><span><b>✦</b></span>
+<section class="trust" aria-label="Datos del salón">
+  <div class="wrap">
+    <ul>
+      <li><b>1982</b><span>Atendiendo en San Telmo desde ese año</span></li>
+      <li><b>Unisex</b><span>Cortes y color para ella y para él</span></li>
+      <li><b>EE.UU. 436</b><span>San Telmo, CABA (C1101)</span></li>
+      <li><a href="tel:+541143621151"><b>4362-1151</b><span>Turnos y horarios por teléfono</span></a></li>
+    </ul>
+  </div>
+</section>
+
+<section class="sec light" id="servicios" aria-labelledby="hsvc">
+  <div class="wrap">
+    <div class="sec-head">
+      <h2 class="h2 rv" id="hsvc">Lo que hacemos en el salón</h2>
+      <p class="lead rv" style="--i:1">Cinco trabajos de peluquería de siempre. Elegí uno y lo sumamos a tu pedido de turno.</p>
+    </div>
+    <ul class="svc">
+      <li class="rv">
+        <div class="ph"><img src="https://images.unsplash.com/photo-1647140655214-e4a2d914971f?w=1600&q=85&auto=format&fit=crop" alt="Estilista cortando el pelo a un hombre, primer plano" loading="lazy" width="1600" height="1200"></div>
+        <h3>Cortes</h3>
+        <div class="txt"><p>Corte para mujer, hombre y chicos. Contanos cómo lo usás y cuánto querés sacar.</p><button class="go" type="button" data-svc="Corte">Quiero un corte</button></div>
+      </li>
+      <li class="rv">
+        <div class="ph"><img src="https://images.unsplash.com/photo-1554519934-e32b1629d9ee?w=1600&q=85&auto=format&fit=crop" alt="Pelo largo rubio con coloración, de espaldas" loading="lazy" width="1600" height="1200"></div>
+        <h3>Coloración</h3>
+        <div class="txt"><p>Color, cubrir canas o cambiar de tono. Lo charlamos antes para que sepas qué esperar.</p><button class="go" type="button" data-svc="Coloración">Quiero color</button></div>
+      </li>
+      <li class="rv">
+        <div class="ph"><img src="https://images.unsplash.com/photo-1580618672591-eb180b1a973f?w=1600&q=85&auto=format&fit=crop" alt="Estilista secando el pelo de una clienta" loading="lazy" width="1600" height="1200"></div>
+        <h3>Ondulados y alisados</h3>
+        <div class="txt"><p>Ondulados permanentes y alisados permanentes. Llamá y te contamos cómo es el trabajo y cuánto lleva.</p><button class="go" type="button" data-svc="Alisado permanente">Quiero un alisado</button><button class="go" type="button" data-svc="Ondulado permanente">Quiero un ondulado</button></div>
+      </li>
+      <li class="rv">
+        <div class="ph"><img src="https://images.unsplash.com/photo-1634449571010-02389ed0f9b0?w=1600&q=85&auto=format&fit=crop" alt="Clienta en el lavacabezas del salón" loading="lazy" width="1600" height="1200"></div>
+        <h3>Tratamientos</h3>
+        <div class="txt"><p>Tratamientos para el pelo. Contanos cómo lo tenés y te decimos cuál te conviene.</p><button class="go" type="button" data-svc="Tratamiento">Quiero un tratamiento</button></div>
+      </li>
+    </ul>
+  </div>
+</section>
+
+<section class="sec turno" id="turno" aria-labelledby="hturno">
+  <div class="wrap">
+    <div class="sec-head">
+      <h2 class="h2 rv" id="hturno">Armá tu turno</h2>
+      <p class="lead rv" style="--i:1">Tocá lo que necesitás y se arma tu pedido. Después llamás o lo mandás por mail, y te confirmamos día y hora.</p>
+    </div>
+    <div class="turno-grid">
+      <form id="tf" action="mailto:estilistasantelmo@hotmail.com" method="post" enctype="text/plain">
+        <fieldset class="q">
+          <legend>¿Qué te querés hacer?</legend>
+          <div class="opts" id="o-svc">
+            <label class="opt"><input type="checkbox" name="svc" value="Corte"><span>Corte</span></label>
+            <label class="opt"><input type="checkbox" name="svc" value="Coloración"><span>Coloración</span></label>
+            <label class="opt"><input type="checkbox" name="svc" value="Ondulado permanente"><span>Ondulado permanente</span></label>
+            <label class="opt"><input type="checkbox" name="svc" value="Alisado permanente"><span>Alisado permanente</span></label>
+            <label class="opt"><input type="checkbox" name="svc" value="Tratamiento"><span>Tratamiento</span></label>
+          </div>
+        </fieldset>
+        <fieldset class="q">
+          <legend>¿Para quién es?</legend>
+          <div class="opts">
+            <label class="opt"><input type="radio" name="quien" value="ella" checked><span>Para ella</span></label>
+            <label class="opt"><input type="radio" name="quien" value="él"><span>Para él</span></label>
+            <label class="opt"><input type="radio" name="quien" value="un chico o chica"><span>Para un chico o chica</span></label>
+          </div>
+        </fieldset>
+        <fieldset class="q">
+          <legend>¿Cuándo te queda bien?</legend>
+          <div class="opts">
+            <label class="opt"><input type="radio" name="cuando" value="lo antes posible" checked><span>Lo antes posible</span></label>
+            <label class="opt"><input type="radio" name="cuando" value="esta semana"><span>Esta semana</span></label>
+            <label class="opt"><input type="radio" name="cuando" value="la semana que viene"><span>La semana que viene</span></label>
+          </div>
+        </fieldset>
+        <fieldset class="q">
+          <legend>¿En qué momento del día?</legend>
+          <div class="opts">
+            <label class="opt"><input type="radio" name="franja" value="me da igual el horario" checked><span>Me da igual</span></label>
+            <label class="opt"><input type="radio" name="franja" value="a la mañana"><span>A la mañana</span></label>
+            <label class="opt"><input type="radio" name="franja" value="al mediodía"><span>Al mediodía</span></label>
+            <label class="opt"><input type="radio" name="franja" value="a la tarde"><span>A la tarde</span></label>
+          </div>
+        </fieldset>
+        <div class="two">
+          <div class="f"><label for="fn">Tu nombre (opcional)</label><input id="fn" name="nombre" autocomplete="name"></div>
+          <div class="f"><label for="ft">Tu teléfono (opcional)</label><input id="ft" name="telefono" type="tel" inputmode="tel" autocomplete="tel"></div>
+        </div>
+        <noscript><p><button class="btn btn-gold" type="submit">Mandar por mail</button></p></noscript>
+      </form>
+
+      <aside class="card" id="card" aria-labelledby="cardT">
+        <p class="name" id="cardT">Estilista San Telmo</p>
+        <p class="sub">Tu pedido de turno · Estados Unidos 436</p>
+        <div class="tear" aria-hidden="true"></div>
+        <p class="summary" id="sum" aria-live="polite"><span class="empty">Elegí qué te querés hacer.</span></p>
+        <p class="who" id="who">Para ella, lo antes posible.</p>
+        <div class="acts">
+          <a class="btn btn-green" id="callT" href="tel:+541143621151"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25 11.4 11.4 0 0 0 3.6.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.57a1 1 0 0 1-.25 1z"/></svg>Llamar y pedirlo</a>
+          <a class="btn btn-ox" id="mailT" href="mailto:estilistasantelmo@hotmail.com">Mandarlo por mail</a>
+        </div>
+        <p class="say" id="say">Si llamás, leé este pedido tal cual. Día y hora te los confirma el salón.</p>
+      </aside>
     </div>
   </div>
+</section>
 
-  <ul class="trust" aria-label="Por qué elegirnos">
-    <li><b>Desde 1982</b><span>Más de 40 años en el barrio</span></li>
-    <li><b>Unisex</b><span>Para ella y para él</span></li>
-    <li><b>Estados Unidos 436</b><span>San Telmo, CABA</span></li>
-    <li><b>Marcas certificadas</b><span>Productos reconocidos</span></li>
-  </ul>
-
-  <section class="sec since" id="historia" aria-labelledby="h-hist">
-    <div class="sec-head label"><span><span class="num">N.º 01</span> — Historia</span><span>Desde 1982</span></div>
-    <p class="since-big" aria-hidden="true" data-drift>desde <i>1982</i></p>
-    <div class="since-row">
-      <h2 class="since-q rv" id="h-hist">Uno de los más antiguos <em>salones de belleza</em> de la zona.</h2>
-      <p class="since-p rv">Más de cuatro décadas en Estados Unidos 436. Trabajamos con <strong>productos de marcas reconocidas y certificadas</strong>, y con <strong>precios a la medida de tu bolsillo</strong>.</p>
-    </div>
-  </section>
-
-  <section class="sec" id="servicios" aria-labelledby="h-serv" style="padding-top:0">
-    <div class="sec-head label"><span><span class="num">N.º 02</span> — Índice</span><span id="h-serv">Servicios</span></div>
-    <ol class="index">
-      <li><div class="row" data-peek="0"><span class="n">01</span><h3>Cortes <i>modernos</i></h3><p>Cortes modernos y especiales, para ella y para él.</p><span class="pg label">p. 04</span></div></li>
-      <li><div class="row" data-peek="1"><span class="n">02</span><h3>Tintes <i>&amp; color</i></h3><p>Tintes y coloración con productos de marcas reconocidas y certificadas.</p><span class="pg label">p. 12</span></div></li>
-      <li><div class="row" data-peek="2"><span class="n">03</span><h3>Ondas <i>&amp; lacios</i></h3><p>Ondulados y alisados permanentes.</p><span class="pg label">p. 18</span></div></li>
-      <li><div class="row" data-peek="3"><span class="n">04</span><h3>Cuidado</h3><p>Tratamientos de cuidado, nutrición y volumen.</p><span class="pg label">p. 26</span></div></li>
-    </ol>
-    <div class="ctas" style="margin-top:40px">
-      <a class="btn" href="tel:+541143621151" data-cur="Llamar">Reservá tu turno</a>
-      <a class="btn ghost" href="#turno" data-cur="Turno">Pedir turno por mail</a>
-    </div>
-  </section>
-
-  <section class="sec" id="salon" aria-labelledby="h-salon" style="padding-top:0">
-    <div class="sec-head label"><span><span class="num">N.º 03</span> — El salón</span><span id="h-salon">Portfolio</span></div>
-    <div class="gal">
-      <figure class="ph g1"><div class="frame"><img loading="lazy" src="https://images.unsplash.com/photo-1647140655214-e4a2d914971f?w=1400&q=85&auto=format&fit=crop" alt="Estilista cortando el pelo a un hombre, primer plano"></div><figcaption class="label"><span>Fig. 02</span><span>El corte</span></figcaption></figure>
-      <figure class="ph g2"><div class="frame"><img loading="lazy" src="https://images.unsplash.com/photo-1554519934-e32b1629d9ee?w=1400&q=85&auto=format&fit=crop" alt="Pelo largo rubio con coloración, de espaldas"></div><figcaption class="label"><span>Fig. 03</span><span>Color</span></figcaption></figure>
-      <figure class="ph g3"><div class="frame"><img loading="lazy" src="https://images.unsplash.com/photo-1580618672591-eb180b1a973f?w=1400&q=85&auto=format&fit=crop" alt="Estilista secando el pelo de una clienta"></div><figcaption class="label"><span>Fig. 04</span><span>Brushing</span></figcaption></figure>
-      <figure class="ph g4"><div class="frame"><img loading="lazy" src="https://images.unsplash.com/photo-1593702275687-f8b402bf1fb5?w=1400&q=85&auto=format&fit=crop" alt="Detalle de un corte de pelo masculino"></div><figcaption class="label"><span>Fig. 05</span><span>Detalle</span></figcaption></figure>
-      <p class="pull rv">Una apariencia que <em>resalte y enriquezca</em> tu estilo personal.</p>
-      <figure class="ph g5"><div class="frame"><img loading="lazy" src="https://images.unsplash.com/photo-1634449571010-02389ed0f9b0?w=1400&q=85&auto=format&fit=crop" alt="Clienta en el lavacabezas del salón"></div><figcaption class="label"><span>Fig. 06</span><span>El ritual</span></figcaption></figure>
-    </div>
-  </section>
-
-  <section class="sec" id="como" aria-labelledby="h-como" style="padding-top:0">
-    <div class="sec-head label"><span><span class="num">N.º 04</span> — Cómo sacar turno</span><span id="h-como">En 3 pasos</span></div>
-    <ol class="steps">
-      <li class="rv"><span class="n">01</span><div><h3>Llamanos o escribinos</h3><p>Al <a href="tel:+541143621151">4362-1151</a> o completando el <a href="#turno">formulario de turno</a>, que te arma el mail listo para enviar.</p></div></li>
-      <li class="rv"><span class="n">02</span><div><h3>Coordinamos día y horario</h3><p>Contanos qué servicio querés y cuándo te queda cómodo. Te confirmamos el turno.</p></div></li>
-      <li class="rv"><span class="n">03</span><div><h3>Vení al salón</h3><p>Estados Unidos 436, San Telmo. Te esperamos.</p></div></li>
-    </ol>
-  </section>
-
-  <section class="sec mani" aria-labelledby="h-mani">
-    <div class="sec-head label"><span><span class="num">N.º 05</span> — Manifiesto</span><span>Estilista San Telmo</span></div>
-    <h2 class="mani-q" id="h-mani" data-words>Tu pelo, en manos de <em>profesionales</em> desde hace más de cuarenta años.</h2>
-    <div class="notes">
-      <div class="note rv"><span class="n label" style="color:var(--rose)">I.</span><p>Profesionales en el cuidado del cabello y en la creación de imagen.</p></div>
-      <div class="note rv"><span class="n label" style="color:var(--rose)">II.</span><p>Productos de marcas reconocidas y certificadas.</p></div>
-      <div class="note rv"><span class="n label" style="color:var(--rose)">III.</span><p>Precios a la medida de tu bolsillo.</p></div>
-    </div>
-  </section>
-
-  <section class="sec" id="visita" aria-labelledby="h-vis">
-    <div class="sec-head label"><span><span class="num">N.º 06</span> — Visitanos</span><span>C1101 — CABA</span></div>
-    <div class="visit-grid">
-      <h2 class="addr rv" id="h-vis">Estados Unidos <em>436</em><small>San Telmo, Ciudad de Buenos Aires</small></h2>
-      <ul class="contact rv">
-        <li><a href="tel:+541143621151" data-cur="Llamar"><span class="label">Teléfono</span><span class="v">4362-1151</span><span class="ar" aria-hidden="true">↗</span></a></li>
-        <li><a href="mailto:estilistasantelmo@hotmail.com" data-cur="Escribir"><span class="label">Mail</span><span class="v">estilistasantelmo<wbr>@hotmail.com</span><span class="ar" aria-hidden="true">↗</span></a></li>
-        <li><a href="https://www.google.com/maps/search/?api=1&query=Estados+Unidos+436+CABA" target="_blank" rel="noopener" data-cur="Mapa"><span class="label">Cómo llegar</span><span class="v">Abrir en Google Maps</span><span class="ar" aria-hidden="true">↗</span></a></li>
-      </ul>
-    </div>
-    <div class="map"><iframe title="Mapa: Estados Unidos 436, San Telmo, CABA" src="https://www.google.com/maps?q=Estados+Unidos+436,+San+Telmo,+CABA&output=embed" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe></div>
-    <div class="reviews">
-      <a class="btn ghost" href="https://www.google.com/maps/search/?api=1&query=Estilista+San+Telmo+Estados+Unidos+436+CABA" target="_blank" rel="noopener">Ver reseñas en Google</a>
-      <a class="btn ghost" href="https://www.google.com/maps/search/?api=1&query=Estilista+San+Telmo+Estados+Unidos+436+CABA" target="_blank" rel="noopener">Dejanos tu reseña</a>
-    </div>
-  </section>
-
-  <section class="sec" id="faq" aria-labelledby="h-faq" style="padding-top:0">
-    <div class="sec-head label"><span><span class="num">N.º 07</span> — Preguntas</span><span id="h-faq">Frecuentes</span></div>
-    <div class="faq">
-      <details><summary>¿Atienden hombres y mujeres?</summary><p>Sí. Somos un salón unisex: cortes modernos y especiales para ella y para él.</p></details>
-      <details><summary>¿Qué servicios hacen?</summary><p>Cortes, tintes y coloración, ondulados y alisados permanentes, y tratamientos de cuidado del cabello.</p></details>
-      <details><summary>¿Cómo saco turno?</summary><p>Llamanos al <a href="tel:+541143621151">4362-1151</a> o completá el <a href="#turno">formulario</a> y te arma un mail a estilistasantelmo@hotmail.com con tus datos.</p></details>
-      <details><summary>¿Qué horario tienen?</summary><p>Consultá el horario por teléfono al <a href="tel:+541143621151">4362-1151</a>.</p></details>
-      <details><summary>¿Dónde están?</summary><p>En Estados Unidos 436, San Telmo, Ciudad de Buenos Aires (C1101). <a href="https://www.google.com/maps/search/?api=1&query=Estados+Unidos+436+CABA" target="_blank" rel="noopener">Ver en Google Maps</a>.</p></details>
-      <details><summary>¿Cuánto cuesta?</summary><p>Consultá los precios por teléfono al <a href="tel:+541143621151">4362-1151</a> o por mail.</p></details>
-    </div>
-  </section>
-
-  <section class="sec book" id="turno" aria-labelledby="h-turno">
-    <div class="sec-head label"><span><span class="num">N.º 08</span> — Turnos</span><span>Respuesta por mail o teléfono</span></div>
-    <div class="book-grid">
+<section class="sec hist" id="historia" aria-labelledby="hhist">
+  <div class="wrap">
+    <div class="hist-grid">
+      <div><p class="year rv fit" aria-hidden="true"><span>1982</span></p></div>
       <div>
-        <h2 class="book-t" id="h-turno">Reservá tu <em>turno</em></h2>
-        <p class="book-p">Completá tus datos y se abre tu mail con la solicitud lista para enviar. ¿Preferís hablar? Llamanos al <a href="tel:+541143621151">4362-1151</a>.</p>
+        <h2 class="h2 rv" id="hhist" style="font-size:clamp(34px,9vw,60px);margin-bottom:22px">Más de 40 años en el barrio</h2>
+        <p class="big rv" style="--i:1">Desde 1982 cortamos, teñimos y peinamos en San Telmo.</p>
+        <p class="rv" style="--i:2">Somos una peluquería unisex: viene la señora de toda la vida, viene el vecino a cortarse y vienen los chicos. Cada uno con lo suyo, en Estados Unidos 436.</p>
       </div>
-      <form class="form" id="form-turno" novalidate>
-        <label class="full"><span class="label">Nombre</span><input name="nombre" autocomplete="name" required></label>
-        <label class="full"><span class="label">Servicio</span>
-          <select name="servicio" required>
-            <option value="">Elegí un servicio</option>
-            <option>Corte</option><option>Tintura / coloración</option><option>Ondulado permanente</option><option>Alisado permanente</option><option>Tratamiento</option><option>Otro / no sé, quiero consultar</option>
-          </select></label>
-        <label><span class="label">Día preferido</span><input name="dia" type="date"></label>
-        <label><span class="label">Horario preferido</span>
-          <select name="horario"><option value="">Indistinto</option><option>Por la mañana</option><option>Al mediodía</option><option>Por la tarde</option></select></label>
-        <button class="btn full" type="submit">Enviar solicitud por mail</button>
-        <small class="full" id="form-msg" role="status">El turno queda confirmado cuando te respondemos.</small>
-      </form>
     </div>
-  </section>
+    <div class="gal">
+      <figure class="a rv"><img src="https://images.unsplash.com/photo-1593702275687-f8b402bf1fb5?w=1600&q=85&auto=format&fit=crop" alt="Detalle de un corte de pelo masculino" loading="lazy"></figure>
+      <figure class="b rv" style="--i:1"><img src="https://images.unsplash.com/photo-1580618672591-eb180b1a973f?w=1000&q=85&auto=format&fit=crop" alt="Estilista secando el pelo de una clienta" loading="lazy"></figure>
+      <figure class="c rv" style="--i:2"><img src="https://images.unsplash.com/photo-1647140655214-e4a2d914971f?w=1000&q=85&auto=format&fit=crop" alt="Corte de pelo con tijera y peine" loading="lazy"></figure>
+    </div>
+  </div>
+</section>
+
+<section class="sec light como" aria-labelledby="hcomo">
+  <div class="wrap">
+    <div class="sec-head">
+      <h2 class="h2 rv" id="hcomo">Cómo pedir turno</h2>
+      <p class="lead rv" style="--i:1">Sin vueltas y sin aplicaciones. Como se pidió turno siempre.</p>
+    </div>
+    <ol>
+      <li class="rv"><h3>Llamá</h3><p>Al <a class="inl" href="tel:+541143621151">4362-1151</a>. Si preferís escribir, mandá un mail a <a class="inl" href="mailto:estilistasantelmo@hotmail.com">estilistasantelmo@hotmail.com</a>.</p></li>
+      <li class="rv" style="--i:1"><h3>Contá qué querés</h3><p>Corte, color, alisado, ondulado o tratamiento. Si no sabés qué te conviene, lo vemos juntos.</p></li>
+      <li class="rv" style="--i:2"><h3>Vení al salón</h3><p>Estados Unidos 436, San Telmo. Te esperamos el día y la hora que acordamos.</p></li>
+    </ol>
+  </div>
+</section>
+
+<section class="sec donde" id="donde" aria-labelledby="hdonde">
+  <div class="wrap donde-grid">
+    <div>
+      <h2 class="sr" id="hdonde">Dónde estamos</h2>
+      <p class="h2 rv" style="color:var(--gold);margin-bottom:16px;font-size:clamp(38px,10.5vw,76px)">Estados Unidos 436</p>
+      <p class="rv" style="--i:2">San Telmo, Ciudad de Buenos Aires (C1101).</p>
+      <p class="rv" style="--i:2">Horario: consultá por teléfono al <a href="tel:+541143621151">4362-1151</a>.</p>
+      <div class="acts rv" style="--i:3">
+        <a class="btn btn-gold" href="https://www.google.com/maps/dir/?api=1&destination=Estados+Unidos+436,+San+Telmo,+CABA" target="_blank" rel="noopener">Cómo llegar</a>
+        <a class="btn btn-line" href="tel:+541143621151">Llamar</a>
+      </div>
+    </div>
+    <div class="map rv" style="--i:1">
+      <iframe title="Mapa: Estados Unidos 436, San Telmo" src="https://maps.google.com/maps?q=Estados%20Unidos%20436%2C%20San%20Telmo%2C%20CABA&z=16&output=embed" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+    </div>
+  </div>
+</section>
+
+<section class="rev" aria-labelledby="hrev">
+  <div class="wrap">
+    <div>
+      <h2 id="hrev" class="rv">¿Ya viniste al salón?</h2>
+      <p class="rv" style="--i:1">Mirá lo que dicen los vecinos en Google, o contá cómo te fue. A otros les sirve para animarse.</p>
+    </div>
+    <div class="acts rv" style="--i:2">
+      <a class="btn btn-gold" href="https://www.google.com/maps/search/?api=1&query=Estilista+San+Telmo+Estados+Unidos+436" target="_blank" rel="noopener">Ver reseñas en Google</a>
+      <a class="btn btn-line" href="https://www.google.com/maps/search/?api=1&query=Estilista+San+Telmo+Estados+Unidos+436" target="_blank" rel="noopener">Dejanos tu reseña</a>
+    </div>
+  </div>
+</section>
+
+<section class="sec light faq" id="preguntas" aria-labelledby="hfaq">
+  <div class="wrap faq-grid">
+    <div>
+      <h2 class="h2 rv" id="hfaq" style="font-size:clamp(38px,10.5vw,68px)">Preguntas de siempre</h2>
+      <p class="lead rv" style="--i:1;margin-top:18px">¿No está la tuya? Llamá al <a href="tel:+541143621151">4362-1151</a>.</p>
+    </div>
+    <div class="faq-list">
+      <details class="rv"><summary>¿Atienden hombres y chicos?<i aria-hidden="true"></i></summary><p>Sí. Somos una peluquería unisex: cortes y color para mujeres, hombres y chicos.</p></details>
+      <details class="rv"><summary>¿Qué servicios hacen?<i aria-hidden="true"></i></summary><p>Cortes, coloración, ondulados permanentes, alisados permanentes y tratamientos para el pelo.</p></details>
+      <details class="rv"><summary>¿Cuál es el horario?<i aria-hidden="true"></i></summary><p>Consultalo por teléfono al 4362-1151. Así de paso coordinás el turno.</p></details>
+      <details class="rv"><summary>¿Cuánto sale?<i aria-hidden="true"></i></summary><p>Depende del trabajo y del largo del pelo. Llamá al 4362-1151 y te pasamos el precio de lo que necesitás.</p></details>
+      <details class="rv"><summary>¿Puedo ir sin turno?<i aria-hidden="true"></i></summary><p>Te conviene llamar antes al 4362-1151 para ver si hay lugar y no esperar de más.</p></details>
+      <details class="rv"><summary>¿Dónde queda el salón?<i aria-hidden="true"></i></summary><p>En Estados Unidos 436, San Telmo, Ciudad de Buenos Aires (C1101).</p></details>
+    </div>
+  </div>
+</section>
 </main>
 
-<footer>
-  <p class="colophon" aria-hidden="true">Estilista <i>ST</i></p>
-  <div class="fine label">
-    <span>Estilista San Telmo — Desde 1982</span>
-    <span>Estados Unidos 436, San Telmo, CABA (C1101)</span>
-    <a href="tel:+541143621151">Tel. 4362-1151</a>
-    <a href="mailto:estilistasantelmo@hotmail.com">estilistasantelmo@hotmail.com</a>
-    <span>Rediseño de ejemplo, no oficial</span>
-    <a href="#top">Volver arriba ↑</a>
+<div class="tiles" aria-hidden="true"></div>
+<footer class="foot">
+  <div class="wrap">
+    <div aria-hidden="true"><span class="big fit"><span>Estilista</span></span><span class="big fit" style="margin-top:.05em"><span>San Telmo</span></span></div>
+    <div class="foot-grid">
+      <div><h3>Dirección</h3><p>Estados Unidos 436<br>San Telmo, CABA (C1101)</p></div>
+      <div><h3>Teléfono</h3><p><a href="tel:+541143621151">4362-1151</a></p><p>Horario: consultá por teléfono</p></div>
+      <div><h3>Mail</h3><p><a href="mailto:estilistasantelmo@hotmail.com">estilistasantelmo@hotmail.com</a></p></div>
+      <div><h3>Desde 1982</h3><p>Peluquería unisex. Cortes, coloración, ondulados y alisados permanentes, tratamientos.</p></div>
+    </div>
+    <small>Rediseño de ejemplo, no oficial. Fotos ilustrativas de Unsplash.</small>
   </div>
 </footer>
 
-<nav class="bar" aria-label="Contacto rápido">
-  <a href="tel:+541143621151"><span>Reservá tu turno</span><span class="dot" aria-hidden="true"></span></a>
-  <a href="#turno">Mail</a>
-</nav>
-
-<button class="chat-btn" type="button" aria-controls="chat" aria-expanded="false"><span class="dot" aria-hidden="true"></span>Consultas</button>
-<div class="chat" id="chat" role="dialog" aria-label="Asistente de Estilista San Telmo">
-  <div class="chat-h"><b>Estilista <i>San Telmo</i></b><button type="button" class="chat-x" aria-label="Cerrar">×</button></div>
-  <div class="chat-log" aria-live="polite"></div>
-  <div class="chips"></div>
-  <form class="chat-f"><input aria-label="Escribí tu consulta" placeholder="Escribí tu consulta…" autocomplete="off"><button type="submit">Enviar</button></form>
+<div class="peek" id="peek" aria-hidden="true"><p id="peekT">Elegí qué te querés hacer.</p><a class="btn btn-green" href="#card" tabindex="-1">Ver pedido</a></div>
+<div class="dock" id="dock">
+  <a class="btn btn-gold" href="tel:+541143621151"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25 11.4 11.4 0 0 0 3.6.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.57a1 1 0 0 1-.25 1z"/></svg>Llamar</a>
+  <a class="btn btn-line" style="color:var(--bone)" href="#turno">Turno</a>
+  <button class="btn btn-line chatb" style="color:var(--bone)" type="button" data-chat aria-label="Abrir asistente de consultas"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><path d="M21 12a8 8 0 0 1-11.6 7.1L4 20l1-4.6A8 8 0 1 1 21 12z"/></svg></button>
 </div>
+<button class="fab" type="button" data-chat aria-label="Abrir asistente de consultas"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><path d="M21 12a8 8 0 0 1-11.6 7.1L4 20l1-4.6A8 8 0 1 1 21 12z"/></svg></button>
 
-<div class="peek" aria-hidden="true">
-  <img alt="" src="https://images.unsplash.com/photo-1647140655214-e4a2d914971f?w=600&q=80&auto=format&fit=crop">
-  <img alt="" src="https://images.unsplash.com/photo-1554519934-e32b1629d9ee?w=600&q=80&auto=format&fit=crop">
-  <img alt="" src="https://images.unsplash.com/photo-1580618672591-eb180b1a973f?w=600&q=80&auto=format&fit=crop">
-  <img alt="" src="https://images.unsplash.com/photo-1634449571010-02389ed0f9b0?w=600&q=80&auto=format&fit=crop">
+<div class="chat" id="chat" role="dialog" aria-modal="false" aria-labelledby="chatT">
+  <div class="chat-h"><div><b id="chatT">Consultas del salón</b><span>Respuestas al instante sobre Estilista San Telmo</span></div>
+    <button class="chat-x" type="button" id="chatX" aria-label="Cerrar asistente"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg></button></div>
+  <div class="log" id="log" aria-live="polite"></div>
+  <div class="quick" id="quick"></div>
+  <form id="chatForm" autocomplete="off"><label class="sr" for="chatIn">Escribí tu consulta</label><input id="chatIn" placeholder="Escribí tu consulta..." enterkeyhint="send"><button type="submit" aria-label="Enviar"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true"><path d="M4 12h15M13 6l6 6-6 6"/></svg></button></form>
 </div>
-<div class="cur" aria-hidden="true"></div>
 
 <script>
-(()=>{
-  const reduce = matchMedia('(prefers-reduced-motion: reduce)').matches;
-  const fine = matchMedia('(hover:hover) and (pointer:fine)').matches;
-  requestAnimationFrame(()=>requestAnimationFrame(()=>document.documentElement.classList.add('loaded')));
-  document.body.classList.add('loaded');
+(function(){
+  var d=document,TEL='tel:+541143621151',MAIL='estilistasantelmo@hotmail.com';
+  d.documentElement.classList.add('js');
+  var reduce=window.matchMedia('(prefers-reduced-motion: reduce)').matches;
 
-  // split manifesto words
-  document.querySelectorAll('[data-words]').forEach(el=>{
-    const walk=(node)=>{[...node.childNodes].forEach(n=>{
-      if(n.nodeType===3){const f=document.createDocumentFragment();
-        n.textContent.split(/(\s+)/).forEach(t=>{if(!t)return; if(/^\s+$/.test(t)){f.appendChild(document.createTextNode(t))}else{const s=document.createElement('span');s.className='w';s.textContent=t;f.appendChild(s)}});
-        n.replaceWith(f)} else walk(n)})};
-    walk(el);
-  });
+  /* nombre ajustado al ancho */
+  function fit(){d.querySelectorAll('.fit').forEach(function(el){
+    var inner=el.firstElementChild,box=el.parentNode,cs=getComputedStyle(box);
+    var avail=box.clientWidth-parseFloat(cs.paddingLeft)-parseFloat(cs.paddingRight);
+    el.style.fontSize='100px';var w=inner.getBoundingClientRect().width;
+    if(w>0)el.style.fontSize=Math.min(100*avail/w*0.99,420)+'px';});}
+  fit();if(d.fonts&&d.fonts.ready)d.fonts.ready.then(fit);
+  var rt;window.addEventListener('resize',function(){clearTimeout(rt);rt=setTimeout(fit,120)});
+  requestAnimationFrame(function(){d.body.classList.add('ready')});
 
-  // reveals
-  const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}}),{threshold:.18,rootMargin:'0px 0px -6% 0px'});
-  document.querySelectorAll('.rv,.ph').forEach(el=>io.observe(el));
+  /* barra + dock */
+  var bar=d.getElementById('bar'),dock=d.getElementById('dock'),turnoSec=d.getElementById('turno');
+  function onScroll(){var y=window.scrollY;bar.classList.toggle('scrolled',y>120);dock.classList.toggle('show',y>420)}
+  window.addEventListener('scroll',onScroll,{passive:true});onScroll();
 
-  const words=[...document.querySelectorAll('.mani-q .w')];
-  const top=document.getElementById('top'), bar=document.querySelector('.bar');
-  const drift=document.querySelector('[data-drift]');
-  const heroImg=document.querySelector('.hero-fig img');
-  let ticking=false;
-  const onScroll=()=>{
-    const y=scrollY, vh=innerHeight;
-    top.classList.toggle('scrolled',y>10);
-    bar.classList.toggle('show',y>vh*.35);
-    if(!reduce){
-      if(drift){const r=drift.getBoundingClientRect();const p=(vh-r.top)/(vh+r.height);drift.style.transform=`translateX(${(0.5-p)*28}%)`}
-      if(heroImg&&y<vh*1.5) heroImg.style.translate=`0 ${-y*0.08}px`;
-      if(words.length){const r=words[0].parentElement.getBoundingClientRect();const p=Math.min(1,Math.max(0,(vh*.85-r.top)/(r.height+vh*.35)));const k=Math.round(p*words.length);words.forEach((w,i)=>w.classList.toggle('on',i<k))}
-    }
-    ticking=false;
-  };
-  addEventListener('scroll',()=>{if(!ticking){ticking=true;requestAnimationFrame(onScroll)}},{passive:true});
-  onScroll();
+  /* aparición */
+  var els=d.querySelectorAll('.rv');
+  if('IntersectionObserver' in window&&!reduce){
+    var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}})},{rootMargin:'0px 0px -6% 0px',threshold:.06});
+    els.forEach(function(el){io.observe(el)});
+  }else els.forEach(function(el){el.classList.add('in')});
 
-  if(fine && !reduce){
-    const cur=document.querySelector('.cur'), peek=document.querySelector('.peek'), pimgs=[...peek.querySelectorAll('img')];
-    let mx=innerWidth/2,my=innerHeight/2,cx=mx,cy=my,px=mx,py=my;
-    addEventListener('mousemove',e=>{mx=e.clientX;my=e.clientY;cur.classList.add('live')},{passive:true});
-    const loop=()=>{cx+=(mx-cx)*.2;cy+=(my-cy)*.2;px+=(mx-px)*.08;py+=(my-py)*.08;
-      cur.style.transform=`translate3d(${cx}px,${cy}px,0)`;
-      peek.style.transform=`translate3d(${px+40}px,${py-160}px,0) rotate(${(mx-px)*.03}deg)`;
-      requestAnimationFrame(loop)};loop();
-    document.querySelectorAll('a,[data-peek]').forEach(el=>{
-      el.addEventListener('mouseenter',()=>{const t=el.dataset.cur||(el.dataset.peek!=null?'Ver':'');if(t){cur.textContent=t;cur.classList.add('big')}
-        if(el.dataset.peek!=null){pimgs.forEach((im,i)=>im.classList.toggle('act',i==el.dataset.peek));peek.classList.add('on')}});
-      el.addEventListener('mouseleave',()=>{cur.classList.remove('big');cur.textContent='';peek.classList.remove('on')});
-    });
+  /* armá tu turno */
+  var tf=d.getElementById('tf'),sum=d.getElementById('sum'),who=d.getElementById('who'),mailT=d.getElementById('mailT'),card=d.getElementById('card');
+  function val(n){var x=tf.querySelector('input[name="'+n+'"]:checked');return x?x.value:''}
+  function list(a){if(a.length<2)return a.join('');return a.slice(0,-1).join(', ')+' y '+a[a.length-1]}
+  function build(){
+    var s=[].slice.call(tf.querySelectorAll('input[name="svc"]:checked')).map(function(i){return i.value});
+    var q=val('quien'),c=val('cuando'),f=val('franja'),n=tf.nombre.value.trim(),t=tf.telefono.value.trim();
+    if(s.length){var txt=list(s.map(function(x,i){return i?x.toLowerCase():x}));sum.textContent=txt+'.'}
+    else sum.innerHTML='<span class="empty">Elegí qué te querés hacer.</span>';
+    var w='Para '+q+', '+c+(f==='me da igual el horario'?'':', '+f)+'.';
+    who.textContent=w;
+    d.getElementById('peekT').textContent=(s.length?list(s.map(function(x,i){return i?x.toLowerCase():x}))+'. ':'Elegí qué te querés hacer. ')+w;
+    var body='Hola, quiero pedir un turno en Estilista San Telmo.\n\n'+
+      'Servicio: '+(s.length?s.join(', '):'quiero consultar')+'\n'+
+      'Para: '+q+'\n'+'Cuándo: '+c+', '+f+'\n'+
+      (n?'Nombre: '+n+'\n':'')+(t?'Teléfono: '+t+'\n':'')+
+      '\n¿Me confirman día y horario? Gracias.';
+    mailT.href='mailto:'+MAIL+'?subject='+encodeURIComponent('Pedido de turno'+(s.length?' - '+s.join(', '):''))+'&body='+encodeURIComponent(body);
+    if(!reduce){card.classList.remove('pop');void card.offsetWidth;card.classList.add('pop')}
   }
-})();
-// formulario de turno -> mail
-(()=>{
-  const f=document.getElementById('form-turno'), msg=document.getElementById('form-msg');
-  f.addEventListener('submit',e=>{
-    e.preventDefault();
-    const d=new FormData(f), nombre=(d.get('nombre')||'').trim(), serv=d.get('servicio')||'';
-    if(!nombre||!serv){msg.textContent='Completá tu nombre y el servicio, por favor.';(nombre?f.servicio:f.nombre).focus();return}
-    let dia=d.get('dia')||'';
-    if(dia){const [y,m,dd]=dia.split('-');dia=`${dd}/${m}/${y}`}
-    const body=`Hola, quiero pedir un turno.\n\nNombre: ${nombre}\nServicio: ${serv}\nDía preferido: ${dia||'A coordinar'}\nHorario preferido: ${d.get('horario')||'Indistinto'}\n\nGracias.`;
-    location.href='mailto:estilistasantelmo@hotmail.com?subject='+encodeURIComponent('Pedido de turno - '+nombre)+'&body='+encodeURIComponent(body);
-    msg.textContent='Se abrió tu mail con la solicitud. Si no se abrió, llamanos al 4362-1151.';
-  });
-})();
+  tf.addEventListener('change',build);tf.addEventListener('input',function(e){if(e.target.tagName==='INPUT'&&e.target.type!=='checkbox'&&e.target.type!=='radio')build()});
+  tf.addEventListener('submit',function(e){e.preventDefault();location.href=mailT.href});
+  build();
+  d.querySelectorAll('.go').forEach(function(b){b.addEventListener('click',function(){
+    var i=tf.querySelector('input[name="svc"][value="'+b.dataset.svc+'"]');if(i){i.checked=true;build()}
+    turnoSec.scrollIntoView({behavior:reduce?'auto':'smooth'});
+  })});
 
-// asistente de chat (offline)
-(()=>{
-  const btn=document.querySelector('.chat-btn'), box=document.getElementById('chat'), log=box.querySelector('.chat-log'),
-        chips=box.querySelector('.chips'), form=box.querySelector('.chat-f'), inp=form.querySelector('input');
-  const TEL='<a href="tel:+541143621151">llamar al 4362-1151</a>', MAIL='<a href="mailto:estilistasantelmo@hotmail.com">escribir a estilistasantelmo@hotmail.com</a>';
-  const cierre=`<br><br>¿Querés sacar turno? Podés ${TEL}, ${MAIL} o usar el <a href="#turno" data-close>formulario de turno</a>.`;
-  const R=[
-    {k:/servic|hacen|ofrec|corte|cortar|tint|color|ondul|alis|lacio|permanent|tratamient|nutric|volumen|brushing/,a:'Hacemos <b>cortes</b> modernos y especiales, <b>tintes y coloración</b>, <b>ondulados y alisados permanentes</b> y <b>tratamientos</b> de cuidado del cabello. Trabajamos con productos de marcas reconocidas y certificadas.'},
-    {k:/hombre|mujer|varon|unisex|chico|chica|barba|el y|ella/,a:'Sí, somos un salón <b>unisex</b>: atendemos a hombres y mujeres, con cortes para ella y para él.'},
-    {k:/turno|reserv|cita|agend|sacar/,a:'Para sacar turno podés <a href="tel:+541143621151">llamarnos al 4362-1151</a> o completar el <a href="#turno" data-close>formulario</a>: te arma un mail con tu nombre, servicio, día y horario preferido.'},
-    {k:/donde|direcc|ubica|queda|llegar|mapa|calle|barrio/,a:'Estamos en <b>Estados Unidos 436, San Telmo</b>, Ciudad de Buenos Aires (C1101). <a href="https://www.google.com/maps/search/?api=1&query=Estados+Unidos+436+CABA" target="_blank" rel="noopener">Ver en Google Maps</a>.'},
-    {k:/horar|hora|abren|abierto|cierran|dias|sabado|domingo|lunes/,a:'El horario consultalo por teléfono al <a href="tel:+541143621151">4362-1151</a>.'},
-    {k:/precio|cuesta|cuanto|valor|sale|tarifa/,a:'Los precios consultalos por teléfono al <a href="tel:+541143621151">4362-1151</a> o por mail.'},
-    {k:/telefono|llamar|numero|mail|correo|contact|whats/,a:'Teléfono: <a href="tel:+541143621151">4362-1151</a>. Mail: <a href="mailto:estilistasantelmo@hotmail.com">estilistasantelmo@hotmail.com</a>.'},
-    {k:/desde|anos|histori|antig|1982/,a:'Estamos en San Telmo desde <b>1982</b>: uno de los salones de belleza más antiguos de la zona.'},
-    {k:/hola|buen|que tal/,a:'¡Hola! ¿En qué te ayudo? Preguntame por servicios, dirección o cómo sacar turno.'}
+  /* peek: muestra el pedido mientras elegís en el celu */
+  if('IntersectionObserver' in window){
+    var peek=d.getElementById('peek'),inForm=false,cardVis=false;
+    function upd(){var on=inForm&&!cardVis&&window.innerWidth<1000;peek.classList.toggle('show',on);dock.classList.toggle('hide',on)}
+    new IntersectionObserver(function(es){inForm=es[0].isIntersecting;upd()},{rootMargin:'-30% 0px -10% 0px'}).observe(tf);
+    new IntersectionObserver(function(es){cardVis=es[0].isIntersecting;upd()},{threshold:.35}).observe(card);
+  }
+
+  /* chat offline */
+  var chat=d.getElementById('chat'),log=d.getElementById('log'),quick=d.getElementById('quick'),inp=d.getElementById('chatIn'),started=false,lastFocus=null;
+  var call='<br><a class="btn btn-gold" href="'+TEL+'">Llamar al 4362-1151</a>';
+  var KB=[
+    {k:['horario','hora','abren','abierto','cierran','sabado','sábado','domingo','feriado','cuando','cuándo','dias','días'],a:'El horario lo confirmamos por teléfono, así de paso te damos el turno.'},
+    {k:['donde','dónde','direccion','dirección','queda','ubicacion','ubicación','llegar','mapa','calle'],a:'Estamos en Estados Unidos 436, San Telmo, CABA. <a class="inl" target="_blank" rel="noopener" href="https://www.google.com/maps/dir/?api=1&destination=Estados+Unidos+436,+San+Telmo,+CABA">Ver cómo llegar</a>.'},
+    {k:['precio','cuanto','cuánto','sale','cuesta','valor','tarifa','costo'],a:'El precio depende del trabajo y del largo del pelo. Llamá y te lo pasamos para lo que necesitás.'},
+    {k:['turno','reservar','reserva','cita','agendar','sacar'],a:'Podés llamar, o armar tu pedido en <a class="inl" href="#turno" data-close>Armá tu turno</a> y mandarlo por mail. Día y hora te los confirmamos.'},
+    {k:['color','tintura','teñir','teñ','canas','mechas','reflejos','coloracion','coloración','rubio'],a:'Sí, hacemos coloración. Para saber qué te conviene, mejor lo charlamos por teléfono o en el salón.'},
+    {k:['alisado','alisar','lacio','planchita'],a:'Sí, hacemos alisados permanentes. Llamá y te contamos cómo es el trabajo y cuánto lleva.'},
+    {k:['ondulado','permanente','rulos','ondas','enrul'],a:'Sí, hacemos ondulados permanentes. Te contamos los detalles por teléfono.'},
+    {k:['tratamiento','hidrat','nutri','reparar','dañado','seco','quebradizo'],a:'Sí, hacemos tratamientos para el pelo. Contanos cómo lo tenés y te decimos cuál te conviene.'},
+    {k:['corte','cortar','cortarme','flequillo','puntas','pelo corto','rapado'],a:'Sí, cortamos para mujer, hombre y chicos.'},
+    {k:['hombre','hombres','varon','varón','barba','chico','chicos','nene','nena','niño','unisex','mujer'],a:'Somos una peluquería unisex: atendemos a mujeres, hombres y chicos.'},
+    {k:['telefono','teléfono','llamar','numero','número','whatsapp','wsp','celular'],a:'El teléfono del salón es 4362-1151. No tenemos WhatsApp publicado: llamá o escribí a <a class="inl" href="mailto:'+MAIL+'">'+MAIL+'</a>.'},
+    {k:['mail','email','correo','escribir'],a:'Escribinos a <a class="inl" href="mailto:'+MAIL+'">'+MAIL+'</a>.'},
+    {k:['años','desde','historia','antiguedad','antigüedad','1982'],a:'Estamos en San Telmo desde 1982.'},
+    {k:['servicio','servicios','hacen','ofrecen'],a:'Hacemos cortes, coloración, ondulados y alisados permanentes, y tratamientos.'},
+    {k:['hola','buenas','buen dia','buen día','buenas tardes'],a:'¡Hola! Preguntame por servicios, dirección, horario o cómo pedir turno.'}
   ];
-  const norm=t=>t.toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g,'');
-  const add=(html,who)=>{const m=document.createElement('div');m.className='msg '+who;if(who==='me')m.textContent=html;else m.innerHTML=html;log.appendChild(m);log.scrollTop=log.scrollHeight};
-  const answer=q=>{const n=norm(q);const hit=R.filter(r=>r.k.test(n));
-    if(!hit.length)return 'No tengo esa respuesta acá, pero en el salón te ayudan.'+cierre;
-    return hit.slice(0,2).map(r=>r.a).join('<br><br>')+cierre};
-  const ask=q=>{add(q,'me');setTimeout(()=>add(answer(q),'bot'),350)};
-  ['¿Qué servicios hacen?','¿Dónde están?','¿Cómo saco turno?','¿Atienden hombres y mujeres?','¿Qué horario tienen?'].forEach(t=>{
-    const b=document.createElement('button');b.type='button';b.textContent=t;b.onclick=()=>ask(t);chips.appendChild(b)});
-  let started=false;
-  const toggle=open=>{box.classList.toggle('open',open);btn.setAttribute('aria-expanded',open);
-    if(open&&!started){started=true;add('¡Hola! Soy el asistente de Estilista San Telmo. Te respondo sobre servicios, dirección y turnos.','bot')}
-    if(open)inp.focus()};
-  btn.addEventListener('click',()=>toggle(!box.classList.contains('open')));
-  const vis=()=>btn.classList.toggle('show',scrollY>innerHeight*.35||box.classList.contains('open'));
-  addEventListener('scroll',vis,{passive:true});vis();
-  box.querySelector('.chat-x').addEventListener('click',()=>{toggle(false);btn.focus()});
-  addEventListener('keydown',e=>{if(e.key==='Escape'&&box.classList.contains('open')){toggle(false);btn.focus()}});
-  log.addEventListener('click',e=>{if(e.target.closest('[data-close]'))toggle(false)});
-  form.addEventListener('submit',e=>{e.preventDefault();const q=inp.value.trim();if(!q)return;inp.value='';ask(q)});
+  var Q=['¿Qué horario tienen?','¿Dónde quedan?','¿Atienden hombres?','¿Hacen alisado?','¿Cuánto sale?','¿Cómo pido turno?'];
+  function norm(s){return s.toLowerCase().normalize('NFD').replace(/[̀-ͯ]/g,'')}
+  function add(html,who){var m=d.createElement('div');m.className='msg '+who;m.innerHTML=html;log.appendChild(m);log.scrollTop=log.scrollHeight}
+  function esc(s){return s.replace(/[&<>"]/g,function(c){return{'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]})}
+  function answer(q){var n=norm(q);for(var i=0;i<KB.length;i++){for(var j=0;j<KB[i].k.length;j++){if(n.indexOf(norm(KB[i].k[j]))>-1)return KB[i].a+call}}
+    return 'Eso no lo tengo a mano. Lo más rápido es preguntarlo por teléfono.'+call}
+  function ask(q){add(esc(q),'me');setTimeout(function(){add(answer(q),'bot')},reduce?0:380)}
+  function open(){lastFocus=d.activeElement;chat.classList.add('open');
+    if(!started){started=true;add('¡Hola! Soy el asistente de Estilista San Telmo. Te respondo lo básico al toque; para el turno, siempre podés llamar.'+call,'bot');
+      Q.forEach(function(t){var b=d.createElement('button');b.type='button';b.textContent=t;b.addEventListener('click',function(){ask(t)});quick.appendChild(b)})}
+    setTimeout(function(){inp.focus({preventScroll:true})},50)}
+  function close(){chat.classList.remove('open');if(lastFocus)lastFocus.focus({preventScroll:true})}
+  d.querySelectorAll('[data-chat]').forEach(function(b){b.addEventListener('click',open)});
+  d.getElementById('chatX').addEventListener('click',close);
+  d.addEventListener('keydown',function(e){if(e.key==='Escape'&&chat.classList.contains('open'))close()});
+  log.addEventListener('click',function(e){if(e.target.hasAttribute('data-close'))close()});
+  d.getElementById('chatForm').addEventListener('submit',function(e){e.preventDefault();var v=inp.value.trim();if(!v)return;inp.value='';ask(v)});
 })();
 </script>
 </body>
