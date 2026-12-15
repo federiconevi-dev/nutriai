@@ -214,6 +214,95 @@ footer{padding:60px var(--pad) 130px;border-top:1px solid var(--ink);display:gri
 .cur.big{width:84px;height:84px;margin:-42px 0 0 -42px;font-size:9.5px;background:var(--ink)}
 @media (hover:hover) and (pointer:fine){.cur{display:flex}body,a{cursor:none}}
 
+/* info bar */
+.info{display:flex;flex-wrap:wrap;justify-content:center;gap:4px 18px;padding:8px var(--pad);border-bottom:1px solid var(--line);font-size:10px;letter-spacing:.2em;text-transform:uppercase;font-weight:400;text-align:center}
+.info a{font-weight:500;border-bottom:1px solid var(--terra)}
+.top .call{display:none}
+@media (min-width:600px){.top .call{display:inline-block}}
+.hero-kicker{margin:0 0 14px;font-size:10.5px;letter-spacing:.24em;text-transform:uppercase;font-weight:500;color:var(--terra)}
+.ctas{display:flex;flex-wrap:wrap;gap:14px 22px;align-items:center}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:12px;min-height:56px;padding:0 28px;background:var(--ink);color:var(--bone);font-size:11px;letter-spacing:.26em;text-transform:uppercase;font-weight:500;transition:background .5s,gap .6s var(--ease)}
+.btn:hover{background:var(--terra);gap:20px}
+.btn svg{width:22px;height:10px}
+.btn.ghost{background:transparent;color:var(--ink);border:1px solid var(--ink)}
+.btn.ghost:hover{background:var(--ink);color:var(--bone)}
+@media (max-width:520px){.ctas .btn{width:100%}}
+
+/* trust */
+.trust{display:grid;grid-template-columns:1fr 1fr;border-bottom:1px solid var(--ink);margin:0;padding:0 var(--pad);list-style:none}
+.trust li{padding:22px 12px 22px 0;border-top:1px solid var(--line)}
+.trust b{display:block;font-family:var(--serif);font-weight:400;font-size:clamp(24px,3.4vw,40px);line-height:1;letter-spacing:-.02em}
+.trust span{display:block;margin-top:8px;font-size:10px;letter-spacing:.22em;text-transform:uppercase;color:var(--ink-2)}
+@media (min-width:900px){.trust{grid-template-columns:repeat(4,1fr)}.trust li{border-top:0;padding:30px 20px 30px 0}.trust li+li{border-left:1px solid var(--line);padding-left:24px}}
+
+/* steps */
+.steps{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:1fr;border-top:1px solid var(--line)}
+.steps li{display:grid;grid-template-columns:42px 1fr;gap:12px;padding:28px 0;border-bottom:1px solid var(--line)}
+.steps .n{font-family:var(--serif);font-style:italic;color:var(--terra)}
+.steps h3{margin:0 0 6px;font-family:var(--serif);font-weight:400;font-size:clamp(26px,3.4vw,42px);letter-spacing:-.025em;line-height:1}
+.steps p{margin:0;font-size:14px;color:var(--ink-2);max-width:36ch}
+.steps a{border-bottom:1px solid var(--terra)}
+@media (min-width:900px){.steps{grid-template-columns:repeat(3,1fr);border-bottom:1px solid var(--line)}.steps li{grid-template-columns:1fr;border-bottom:0;padding:34px 30px 34px 0}.steps li+li{border-left:1px solid var(--line);padding-left:30px}}
+
+/* map + reviews */
+.map{margin-top:48px;border:1px solid var(--ink);aspect-ratio:4/3;background:var(--bone-2)}
+.map iframe{width:100%;height:100%;border:0;display:block;filter:grayscale(.85) sepia(.15) contrast(1.05)}
+@media (min-width:900px){.map{aspect-ratio:21/8}}
+.reviews{display:flex;flex-wrap:wrap;gap:12px;margin-top:22px}
+.reviews .btn{min-height:50px;padding:0 20px}
+@media (max-width:520px){.reviews .btn{width:100%}}
+
+/* faq */
+.faq{border-top:1px solid var(--line);max-width:960px}
+.faq details{border-bottom:1px solid var(--line)}
+.faq summary{list-style:none;cursor:pointer;display:flex;justify-content:space-between;gap:16px;padding:24px 0;font-family:var(--serif);font-size:clamp(22px,2.8vw,32px);letter-spacing:-.02em;line-height:1.1}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary::after{content:"+";font-family:var(--serif);color:var(--terra);transition:transform .5s var(--ease)}
+.faq details[open] summary::after{transform:rotate(45deg)}
+.faq details p{margin:0 0 24px;max-width:56ch;font-size:15px;color:var(--ink-2)}
+.faq details a{border-bottom:1px solid var(--terra);color:var(--ink)}
+
+/* form */
+.book{background:var(--bone-2)}
+.book-grid{display:grid;grid-template-columns:1fr;gap:40px}
+.book-t{font-family:var(--serif);font-weight:400;font-size:clamp(40px,7vw,96px);line-height:.95;letter-spacing:-.04em;margin:0}
+.book-t em{color:var(--terra)}
+.book-p{font-size:15px;color:var(--ink-2);max-width:36ch;margin:20px 0 0}
+.book-p a{border-bottom:1px solid var(--terra);color:var(--ink)}
+.form{display:grid;grid-template-columns:1fr;gap:20px}
+.form label{display:grid;gap:8px}
+.form input,.form select,.form textarea{width:100%;font:inherit;font-size:16px;color:var(--ink);background:transparent;border:0;border-bottom:1px solid var(--ink);border-radius:0;padding:10px 0;-webkit-appearance:none;appearance:none}
+.form select{background-image:linear-gradient(45deg,transparent 50%,var(--ink) 50%),linear-gradient(135deg,var(--ink) 50%,transparent 50%);background-position:calc(100% - 12px) 55%,calc(100% - 7px) 55%;background-size:5px 5px;background-repeat:no-repeat}
+.form input:focus,.form select:focus,.form textarea:focus{outline:none;border-color:var(--terra)}
+.form .btn{border:0;cursor:pointer;width:100%;font-family:var(--sans)}
+.form small{font-size:12px;color:var(--ink-2)}
+@media (min-width:700px){.form{grid-template-columns:1fr 1fr}.form .full{grid-column:1/-1}}
+@media (min-width:900px){.book-grid{grid-template-columns:1fr 1.2fr;align-items:start}}
+
+/* chat */
+.chat-btn{position:fixed;right:16px;bottom:calc(80px + env(safe-area-inset-bottom));z-index:70;display:flex;align-items:center;gap:10px;height:52px;padding:0 18px;border:1px solid var(--ink);background:var(--bone);color:var(--ink);font:500 10.5px/1 var(--sans);letter-spacing:.22em;text-transform:uppercase;cursor:pointer;box-shadow:0 10px 30px rgba(20,17,16,.15)}
+.chat-btn .dot{width:7px;height:7px;border-radius:50%;background:var(--terra)}
+@media (max-width:899px){.chat-btn{transform:translateY(240%);transition:transform 1s var(--ease)}.chat-btn.show{transform:none}}
+@media (min-width:900px){.chat-btn{bottom:24px;right:24px}}
+.chat{position:fixed;right:12px;left:12px;bottom:calc(144px + env(safe-area-inset-bottom));z-index:80;max-height:min(70svh,560px);display:none;flex-direction:column;background:var(--bone);border:1px solid var(--ink);box-shadow:0 24px 60px rgba(20,17,16,.25)}
+.chat.open{display:flex}
+@media (min-width:900px){.chat{left:auto;width:380px;right:24px;bottom:88px}}
+.chat-h{display:flex;justify-content:space-between;align-items:center;padding:14px 16px;background:var(--ink);color:var(--bone)}
+.chat-h b{font-family:var(--serif);font-weight:400;font-size:18px}
+.chat-h button{background:none;border:0;color:var(--bone);font-size:22px;cursor:pointer;line-height:1;padding:4px 8px}
+.chat-log{flex:1;overflow-y:auto;padding:16px;display:flex;flex-direction:column;gap:10px;font-size:14px}
+.msg{max-width:88%;padding:10px 13px;line-height:1.45}
+.msg.bot{background:var(--bone-2);align-self:flex-start}
+.msg.me{background:var(--ink);color:var(--bone);align-self:flex-end}
+.msg a{border-bottom:1px solid var(--terra)}
+.chips{display:flex;flex-wrap:wrap;gap:6px;padding:0 16px 10px}
+.chips button{font:400 12px var(--sans);background:transparent;border:1px solid var(--line);padding:7px 10px;cursor:pointer;color:var(--ink)}
+.chips button:hover{border-color:var(--terra);color:var(--terra)}
+.chat-f{display:flex;border-top:1px solid var(--line)}
+.chat-f input{flex:1;min-width:0;border:0;background:transparent;padding:14px 16px;font:16px var(--sans);color:var(--ink)}
+.chat-f input:focus{outline:none}
+.chat-f button{border:0;background:var(--ink);color:var(--bone);padding:0 16px;font:500 10px var(--sans);letter-spacing:.2em;text-transform:uppercase;cursor:pointer}
+
 @media (prefers-reduced-motion:reduce){
   html{scroll-behavior:auto}
   *,*::before,*::after{animation:none!important;transition:none!important}
@@ -224,11 +313,13 @@ footer{padding:60px var(--pad) 130px;border-top:1px solid var(--ink);display:gri
   .cur{display:none!important}
   body,a{cursor:auto!important}
 }
+@media (max-width:760px){#turno{padding-bottom:140px}}
 </style>
 </head>
 <body>
 <a class="skip" href="#main">Saltar al contenido</a>
 <div class="demo" role="note">Rediseño de ejemplo, <span>no oficial</span></div>
+<div class="info"><span>Tel. <a href="tel:+541143621151">4362-1151</a></span><span>San Telmo, CABA</span><span>Consultá horario por teléfono</span></div>
 
 <header class="top" id="top">
   <a class="brand" href="#main" aria-label="Estilista San Telmo, inicio">Estilista <i>San Telmo</i></a>
@@ -236,15 +327,16 @@ footer{padding:60px var(--pad) 130px;border-top:1px solid var(--ink);display:gri
     <a href="#historia">Historia</a>
     <a href="#servicios">Servicios</a>
     <a href="#salon">El salón</a>
+    <a href="#turno">Turnos</a>
     <a href="#visita">Visitanos</a>
   </nav>
-  <span class="label issue">N.º 1982</span>
+  <a class="label issue" href="tel:+541143621151" aria-label="Llamar al 4362-1151">Tel. 4362-1151</a>
 </header>
 
 <main id="main">
   <section class="hero" aria-labelledby="h1">
     <div class="hero-meta label">
-      <span>San Telmo, BA</span>
+      <span>Peluquería · San Telmo</span>
       <span>Unisex</span>
     </div>
     <div class="hero-stage">
@@ -258,9 +350,15 @@ footer{padding:60px var(--pad) 130px;border-top:1px solid var(--ink);display:gri
       </figure>
     </div>
     <div class="hero-foot">
-      <p class="hero-lede">Profesionales en el cuidado del cabello y en <em>la creación de imagen</em>, en el corazón de San Telmo.</p>
-      <a class="cta" href="tel:+541143621151" data-cur="Llamar">Reservá tu turno
-        <svg viewBox="0 0 22 10" fill="none" aria-hidden="true"><path d="M0 5h21M17 1l4 4-4 4" stroke="currentColor"/></svg></a>
+      <div>
+        <p class="hero-kicker">Peluquería unisex en San Telmo, CABA</p>
+        <p class="hero-lede">Cortes, color, ondulados, alisados y tratamientos para ella y para él. <em>Profesionales del cabello</em> en Estados Unidos 436 desde 1982.</p>
+      </div>
+      <div class="ctas">
+        <a class="btn" href="tel:+541143621151" data-cur="Llamar">Reservá tu turno · 4362-1151
+          <svg viewBox="0 0 22 10" fill="none" aria-hidden="true"><path d="M0 5h21M17 1l4 4-4 4" stroke="currentColor"/></svg></a>
+        <a class="btn ghost" href="#turno" data-cur="Turno">Pedir turno por mail</a>
+      </div>
     </div>
   </section>
 
@@ -270,6 +368,13 @@ footer{padding:60px var(--pad) 130px;border-top:1px solid var(--ink);display:gri
       <span>Cortes</span><span><b>✦</b></span><span>Color</span><span><b>✦</b></span><span>Ondulados</span><span><b>✦</b></span><span>Alisados</span><span><b>✦</b></span><span>Nutrición</span><span><b>✦</b></span><span>Volumen</span><span><b>✦</b></span>
     </div>
   </div>
+
+  <ul class="trust" aria-label="Por qué elegirnos">
+    <li><b>Desde 1982</b><span>Más de 40 años en el barrio</span></li>
+    <li><b>Unisex</b><span>Para ella y para él</span></li>
+    <li><b>Estados Unidos 436</b><span>San Telmo, CABA</span></li>
+    <li><b>Marcas certificadas</b><span>Productos reconocidos</span></li>
+  </ul>
 
   <section class="sec since" id="historia" aria-labelledby="h-hist">
     <div class="sec-head label"><span><span class="num">N.º 01</span> — Historia</span><span>Desde 1982</span></div>
@@ -288,6 +393,10 @@ footer{padding:60px var(--pad) 130px;border-top:1px solid var(--ink);display:gri
       <li><div class="row" data-peek="2"><span class="n">03</span><h3>Ondas <i>&amp; lacios</i></h3><p>Ondulados y alisados permanentes.</p><span class="pg label">p. 18</span></div></li>
       <li><div class="row" data-peek="3"><span class="n">04</span><h3>Cuidado</h3><p>Tratamientos de cuidado, nutrición y volumen.</p><span class="pg label">p. 26</span></div></li>
     </ol>
+    <div class="ctas" style="margin-top:40px">
+      <a class="btn" href="tel:+541143621151" data-cur="Llamar">Reservá tu turno</a>
+      <a class="btn ghost" href="#turno" data-cur="Turno">Pedir turno por mail</a>
+    </div>
   </section>
 
   <section class="sec" id="salon" aria-labelledby="h-salon" style="padding-top:0">
@@ -302,8 +411,17 @@ footer{padding:60px var(--pad) 130px;border-top:1px solid var(--ink);display:gri
     </div>
   </section>
 
+  <section class="sec" id="como" aria-labelledby="h-como" style="padding-top:0">
+    <div class="sec-head label"><span><span class="num">N.º 04</span> — Cómo sacar turno</span><span id="h-como">En 3 pasos</span></div>
+    <ol class="steps">
+      <li class="rv"><span class="n">01</span><div><h3>Llamanos o escribinos</h3><p>Al <a href="tel:+541143621151">4362-1151</a> o completando el <a href="#turno">formulario de turno</a>, que te arma el mail listo para enviar.</p></div></li>
+      <li class="rv"><span class="n">02</span><div><h3>Coordinamos día y horario</h3><p>Contanos qué servicio querés y cuándo te queda cómodo. Te confirmamos el turno.</p></div></li>
+      <li class="rv"><span class="n">03</span><div><h3>Vení al salón</h3><p>Estados Unidos 436, San Telmo. Te esperamos.</p></div></li>
+    </ol>
+  </section>
+
   <section class="sec mani" aria-labelledby="h-mani">
-    <div class="sec-head label"><span><span class="num">N.º 04</span> — Manifiesto</span><span>Estilista San Telmo</span></div>
+    <div class="sec-head label"><span><span class="num">N.º 05</span> — Manifiesto</span><span>Estilista San Telmo</span></div>
     <h2 class="mani-q" id="h-mani" data-words>Tu pelo, en manos de <em>profesionales</em> desde hace más de cuarenta años.</h2>
     <div class="notes">
       <div class="note rv"><span class="n label" style="color:var(--rose)">I.</span><p>Profesionales en el cuidado del cabello y en la creación de imagen.</p></div>
@@ -313,7 +431,7 @@ footer{padding:60px var(--pad) 130px;border-top:1px solid var(--ink);display:gri
   </section>
 
   <section class="sec" id="visita" aria-labelledby="h-vis">
-    <div class="sec-head label"><span><span class="num">N.º 05</span> — Visitanos</span><span>C1101 — CABA</span></div>
+    <div class="sec-head label"><span><span class="num">N.º 06</span> — Visitanos</span><span>C1101 — CABA</span></div>
     <div class="visit-grid">
       <h2 class="addr rv" id="h-vis">Estados Unidos <em>436</em><small>San Telmo, Ciudad de Buenos Aires</small></h2>
       <ul class="contact rv">
@@ -322,6 +440,46 @@ footer{padding:60px var(--pad) 130px;border-top:1px solid var(--ink);display:gri
         <li><a href="https://www.google.com/maps/search/?api=1&query=Estados+Unidos+436+CABA" target="_blank" rel="noopener" data-cur="Mapa"><span class="label">Cómo llegar</span><span class="v">Abrir en Google Maps</span><span class="ar" aria-hidden="true">↗</span></a></li>
       </ul>
     </div>
+    <div class="map"><iframe title="Mapa: Estados Unidos 436, San Telmo, CABA" src="https://www.google.com/maps?q=Estados+Unidos+436,+San+Telmo,+CABA&output=embed" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe></div>
+    <div class="reviews">
+      <a class="btn ghost" href="https://www.google.com/maps/search/?api=1&query=Estilista+San+Telmo+Estados+Unidos+436+CABA" target="_blank" rel="noopener">Ver reseñas en Google</a>
+      <a class="btn ghost" href="https://www.google.com/maps/search/?api=1&query=Estilista+San+Telmo+Estados+Unidos+436+CABA" target="_blank" rel="noopener">Dejanos tu reseña</a>
+    </div>
+  </section>
+
+  <section class="sec" id="faq" aria-labelledby="h-faq" style="padding-top:0">
+    <div class="sec-head label"><span><span class="num">N.º 07</span> — Preguntas</span><span id="h-faq">Frecuentes</span></div>
+    <div class="faq">
+      <details><summary>¿Atienden hombres y mujeres?</summary><p>Sí. Somos un salón unisex: cortes modernos y especiales para ella y para él.</p></details>
+      <details><summary>¿Qué servicios hacen?</summary><p>Cortes, tintes y coloración, ondulados y alisados permanentes, y tratamientos de cuidado del cabello.</p></details>
+      <details><summary>¿Cómo saco turno?</summary><p>Llamanos al <a href="tel:+541143621151">4362-1151</a> o completá el <a href="#turno">formulario</a> y te arma un mail a estilistasantelmo@hotmail.com con tus datos.</p></details>
+      <details><summary>¿Qué horario tienen?</summary><p>Consultá el horario por teléfono al <a href="tel:+541143621151">4362-1151</a>.</p></details>
+      <details><summary>¿Dónde están?</summary><p>En Estados Unidos 436, San Telmo, Ciudad de Buenos Aires (C1101). <a href="https://www.google.com/maps/search/?api=1&query=Estados+Unidos+436+CABA" target="_blank" rel="noopener">Ver en Google Maps</a>.</p></details>
+      <details><summary>¿Cuánto cuesta?</summary><p>Consultá los precios por teléfono al <a href="tel:+541143621151">4362-1151</a> o por mail.</p></details>
+    </div>
+  </section>
+
+  <section class="sec book" id="turno" aria-labelledby="h-turno">
+    <div class="sec-head label"><span><span class="num">N.º 08</span> — Turnos</span><span>Respuesta por mail o teléfono</span></div>
+    <div class="book-grid">
+      <div>
+        <h2 class="book-t" id="h-turno">Reservá tu <em>turno</em></h2>
+        <p class="book-p">Completá tus datos y se abre tu mail con la solicitud lista para enviar. ¿Preferís hablar? Llamanos al <a href="tel:+541143621151">4362-1151</a>.</p>
+      </div>
+      <form class="form" id="form-turno" novalidate>
+        <label class="full"><span class="label">Nombre</span><input name="nombre" autocomplete="name" required></label>
+        <label class="full"><span class="label">Servicio</span>
+          <select name="servicio" required>
+            <option value="">Elegí un servicio</option>
+            <option>Corte</option><option>Tintura / coloración</option><option>Ondulado permanente</option><option>Alisado permanente</option><option>Tratamiento</option><option>Otro / no sé, quiero consultar</option>
+          </select></label>
+        <label><span class="label">Día preferido</span><input name="dia" type="date"></label>
+        <label><span class="label">Horario preferido</span>
+          <select name="horario"><option value="">Indistinto</option><option>Por la mañana</option><option>Al mediodía</option><option>Por la tarde</option></select></label>
+        <button class="btn full" type="submit">Enviar solicitud por mail</button>
+        <small class="full" id="form-msg" role="status">El turno queda confirmado cuando te respondemos.</small>
+      </form>
+    </div>
   </section>
 </main>
 
@@ -329,16 +487,26 @@ footer{padding:60px var(--pad) 130px;border-top:1px solid var(--ink);display:gri
   <p class="colophon" aria-hidden="true">Estilista <i>ST</i></p>
   <div class="fine label">
     <span>Estilista San Telmo — Desde 1982</span>
-    <span>Estados Unidos 436, San Telmo</span>
+    <span>Estados Unidos 436, San Telmo, CABA (C1101)</span>
+    <a href="tel:+541143621151">Tel. 4362-1151</a>
+    <a href="mailto:estilistasantelmo@hotmail.com">estilistasantelmo@hotmail.com</a>
     <span>Rediseño de ejemplo, no oficial</span>
     <a href="#top">Volver arriba ↑</a>
   </div>
 </footer>
 
 <nav class="bar" aria-label="Contacto rápido">
-  <a href="tel:+541143621151"><span>Reservar turno</span><span class="dot" aria-hidden="true"></span></a>
-  <a href="mailto:estilistasantelmo@hotmail.com">Mail</a>
+  <a href="tel:+541143621151"><span>Reservá tu turno</span><span class="dot" aria-hidden="true"></span></a>
+  <a href="#turno">Mail</a>
 </nav>
+
+<button class="chat-btn" type="button" aria-controls="chat" aria-expanded="false"><span class="dot" aria-hidden="true"></span>Consultas</button>
+<div class="chat" id="chat" role="dialog" aria-label="Asistente de Estilista San Telmo">
+  <div class="chat-h"><b>Estilista <i>San Telmo</i></b><button type="button" class="chat-x" aria-label="Cerrar">×</button></div>
+  <div class="chat-log" aria-live="polite"></div>
+  <div class="chips"></div>
+  <form class="chat-f"><input aria-label="Escribí tu consulta" placeholder="Escribí tu consulta…" autocomplete="off"><button type="submit">Enviar</button></form>
+</div>
 
 <div class="peek" aria-hidden="true">
   <img alt="" src="https://images.unsplash.com/photo-1647140655214-e4a2d914971f?w=600&q=80&auto=format&fit=crop">
@@ -401,6 +569,58 @@ footer{padding:60px var(--pad) 130px;border-top:1px solid var(--ink);display:gri
       el.addEventListener('mouseleave',()=>{cur.classList.remove('big');cur.textContent='';peek.classList.remove('on')});
     });
   }
+})();
+// formulario de turno -> mail
+(()=>{
+  const f=document.getElementById('form-turno'), msg=document.getElementById('form-msg');
+  f.addEventListener('submit',e=>{
+    e.preventDefault();
+    const d=new FormData(f), nombre=(d.get('nombre')||'').trim(), serv=d.get('servicio')||'';
+    if(!nombre||!serv){msg.textContent='Completá tu nombre y el servicio, por favor.';(nombre?f.servicio:f.nombre).focus();return}
+    let dia=d.get('dia')||'';
+    if(dia){const [y,m,dd]=dia.split('-');dia=`${dd}/${m}/${y}`}
+    const body=`Hola, quiero pedir un turno.\n\nNombre: ${nombre}\nServicio: ${serv}\nDía preferido: ${dia||'A coordinar'}\nHorario preferido: ${d.get('horario')||'Indistinto'}\n\nGracias.`;
+    location.href='mailto:estilistasantelmo@hotmail.com?subject='+encodeURIComponent('Pedido de turno - '+nombre)+'&body='+encodeURIComponent(body);
+    msg.textContent='Se abrió tu mail con la solicitud. Si no se abrió, llamanos al 4362-1151.';
+  });
+})();
+
+// asistente de chat (offline)
+(()=>{
+  const btn=document.querySelector('.chat-btn'), box=document.getElementById('chat'), log=box.querySelector('.chat-log'),
+        chips=box.querySelector('.chips'), form=box.querySelector('.chat-f'), inp=form.querySelector('input');
+  const TEL='<a href="tel:+541143621151">llamar al 4362-1151</a>', MAIL='<a href="mailto:estilistasantelmo@hotmail.com">escribir a estilistasantelmo@hotmail.com</a>';
+  const cierre=`<br><br>¿Querés sacar turno? Podés ${TEL}, ${MAIL} o usar el <a href="#turno" data-close>formulario de turno</a>.`;
+  const R=[
+    {k:/servic|hacen|ofrec|corte|cortar|tint|color|ondul|alis|lacio|permanent|tratamient|nutric|volumen|brushing/,a:'Hacemos <b>cortes</b> modernos y especiales, <b>tintes y coloración</b>, <b>ondulados y alisados permanentes</b> y <b>tratamientos</b> de cuidado del cabello. Trabajamos con productos de marcas reconocidas y certificadas.'},
+    {k:/hombre|mujer|varon|unisex|chico|chica|barba|el y|ella/,a:'Sí, somos un salón <b>unisex</b>: atendemos a hombres y mujeres, con cortes para ella y para él.'},
+    {k:/turno|reserv|cita|agend|sacar/,a:'Para sacar turno podés <a href="tel:+541143621151">llamarnos al 4362-1151</a> o completar el <a href="#turno" data-close>formulario</a>: te arma un mail con tu nombre, servicio, día y horario preferido.'},
+    {k:/donde|direcc|ubica|queda|llegar|mapa|calle|barrio/,a:'Estamos en <b>Estados Unidos 436, San Telmo</b>, Ciudad de Buenos Aires (C1101). <a href="https://www.google.com/maps/search/?api=1&query=Estados+Unidos+436+CABA" target="_blank" rel="noopener">Ver en Google Maps</a>.'},
+    {k:/horar|hora|abren|abierto|cierran|dias|sabado|domingo|lunes/,a:'El horario consultalo por teléfono al <a href="tel:+541143621151">4362-1151</a>.'},
+    {k:/precio|cuesta|cuanto|valor|sale|tarifa/,a:'Los precios consultalos por teléfono al <a href="tel:+541143621151">4362-1151</a> o por mail.'},
+    {k:/telefono|llamar|numero|mail|correo|contact|whats/,a:'Teléfono: <a href="tel:+541143621151">4362-1151</a>. Mail: <a href="mailto:estilistasantelmo@hotmail.com">estilistasantelmo@hotmail.com</a>.'},
+    {k:/desde|anos|histori|antig|1982/,a:'Estamos en San Telmo desde <b>1982</b>: uno de los salones de belleza más antiguos de la zona.'},
+    {k:/hola|buen|que tal/,a:'¡Hola! ¿En qué te ayudo? Preguntame por servicios, dirección o cómo sacar turno.'}
+  ];
+  const norm=t=>t.toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g,'');
+  const add=(html,who)=>{const m=document.createElement('div');m.className='msg '+who;if(who==='me')m.textContent=html;else m.innerHTML=html;log.appendChild(m);log.scrollTop=log.scrollHeight};
+  const answer=q=>{const n=norm(q);const hit=R.filter(r=>r.k.test(n));
+    if(!hit.length)return 'No tengo esa respuesta acá, pero en el salón te ayudan.'+cierre;
+    return hit.slice(0,2).map(r=>r.a).join('<br><br>')+cierre};
+  const ask=q=>{add(q,'me');setTimeout(()=>add(answer(q),'bot'),350)};
+  ['¿Qué servicios hacen?','¿Dónde están?','¿Cómo saco turno?','¿Atienden hombres y mujeres?','¿Qué horario tienen?'].forEach(t=>{
+    const b=document.createElement('button');b.type='button';b.textContent=t;b.onclick=()=>ask(t);chips.appendChild(b)});
+  let started=false;
+  const toggle=open=>{box.classList.toggle('open',open);btn.setAttribute('aria-expanded',open);
+    if(open&&!started){started=true;add('¡Hola! Soy el asistente de Estilista San Telmo. Te respondo sobre servicios, dirección y turnos.','bot')}
+    if(open)inp.focus()};
+  btn.addEventListener('click',()=>toggle(!box.classList.contains('open')));
+  const vis=()=>btn.classList.toggle('show',scrollY>innerHeight*.35||box.classList.contains('open'));
+  addEventListener('scroll',vis,{passive:true});vis();
+  box.querySelector('.chat-x').addEventListener('click',()=>{toggle(false);btn.focus()});
+  addEventListener('keydown',e=>{if(e.key==='Escape'&&box.classList.contains('open')){toggle(false);btn.focus()}});
+  log.addEventListener('click',e=>{if(e.target.closest('[data-close]'))toggle(false)});
+  form.addEventListener('submit',e=>{e.preventDefault();const q=inp.value.trim();if(!q)return;inp.value='';ask(q)});
 })();
 </script>
 </body>

@@ -3,8 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>Veterinaria Amor Animal · Bulnes 755, CABA</title>
-<meta name="description" content="Veterinaria Amor Animal en Bulnes 755, Ciudad de Buenos Aires. Perros y gatos. Llamanos al 011 4865-2207.">
+<title>Veterinaria Amor Animal · Perros y gatos en Bulnes 755, CABA · Pedí turno</title>
+<meta name="description" content="Veterinaria Amor Animal en Bulnes 755, Ciudad de Buenos Aires. Veterinaria para perros y gatos. Pedí turno al 011 4865-2207. Lunes a viernes 10 a 13 y 16 a 20 h, sábados 10 a 13 h.">
 <meta name="theme-color" content="#FBF5EA">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -47,6 +47,73 @@ a{color:inherit}
 .notice b{color:var(--butter)}
 
 .wrap{width:100%;max-width:1180px;margin:0 auto;padding:0 16px}
+
+.topbar{background:var(--green);color:#EAF7F0;font:600 12.5px/1.35 var(--text)}
+.topbar .wrap{display:flex;flex-wrap:wrap;align-items:center;justify-content:center;gap:4px 14px;padding-top:7px;padding-bottom:7px;text-align:center}
+.topbar a{color:#fff;font-weight:800;text-decoration:none;white-space:nowrap}
+.topbar a:hover{text-decoration:underline}
+.topbar .sep{opacity:.5}
+.topbar .hide-s{display:none}
+
+.trust{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px;margin-top:12px}
+.trust li{list-style:none;background:var(--paper);border:1px solid var(--line);border-radius:18px;padding:12px 14px;font-size:13.5px;font-weight:600;color:var(--ink-2);display:flex;gap:10px;align-items:flex-start;min-width:0}
+.trust li b{display:block;color:var(--ink);font-family:var(--display);font-size:16px;letter-spacing:-.02em;line-height:1.1}
+.trust svg{width:22px;height:22px;flex:none;margin-top:2px}
+
+.steps{display:grid;gap:12px;counter-reset:st}
+.step{padding:22px;display:flex;flex-direction:column;gap:10px}
+.step::before{counter-increment:st;content:counter(st);width:46px;height:46px;border-radius:15px;background:var(--ink);color:var(--butter);display:grid;place-items:center;font:800 22px/1 var(--display)}
+.step p{color:var(--ink-2);font-size:15px}
+.step:nth-child(1){background:var(--butter)}
+.step:nth-child(2){background:var(--mint-2)}
+.step:nth-child(3){background:var(--lilac)}
+
+.mapcard{min-height:300px;padding:0}
+.mapcard iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
+
+.reviews{background:var(--mint);display:flex;flex-direction:column;gap:14px}
+.reviews p{color:var(--ink-2);max-width:46ch}
+
+.faq{display:grid;gap:10px}
+.faq details{background:var(--paper);border:1px solid var(--line);border-radius:20px;box-shadow:var(--shadow)}
+.faq summary{cursor:pointer;list-style:none;padding:18px 52px 18px 18px;font-family:var(--display);font-weight:800;font-size:19px;letter-spacing:-.02em;line-height:1.15;position:relative}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary::after{content:"+";position:absolute;right:16px;top:50%;transform:translateY(-50%);width:28px;height:28px;border-radius:50%;background:var(--mint);display:grid;place-items:center;font-size:20px;line-height:1}
+.faq details[open] summary::after{content:"–";background:var(--coral)}
+.faq .ans{padding:0 18px 18px;color:var(--ink-2);font-size:15px}
+.faq .ans a{font-weight:700;color:var(--ink)}
+
+.form-card{background:var(--paper);padding:22px}
+.form-grid{display:grid;gap:12px;margin-top:14px}
+.field label{display:block;font-weight:700;font-size:14px;margin-bottom:6px}
+.field input,.field select,.field textarea{width:100%;font:500 16px/1.4 var(--text);color:var(--ink);background:var(--cream);border:1.5px solid rgba(27,42,36,.25);border-radius:14px;padding:12px 14px;min-height:48px}
+.field textarea{min-height:96px;resize:vertical}
+.field input:focus,.field select:focus,.field textarea:focus{outline:3px solid var(--green);outline-offset:1px;border-color:var(--green)}
+.form-note{font-size:13px;color:var(--ink-2)}
+.form-actions{display:flex;flex-wrap:wrap;gap:8px}
+.form-actions .btn{border:0;cursor:pointer;font-family:var(--text)}
+.form-err{color:#B3261E;font-weight:700;font-size:14px;min-height:1em}
+
+/* Asistente */
+.chat-fab{position:fixed;right:12px;bottom:calc(90px + env(safe-area-inset-bottom));z-index:60;display:flex;align-items:center;gap:8px;border:2px solid var(--ink);background:var(--butter);color:var(--ink);font:800 14px/1 var(--display);padding:12px 14px;border-radius:999px;cursor:pointer;box-shadow:0 10px 24px -8px rgba(27,42,36,.5)}
+.chat-fab svg{width:20px;height:20px}
+.chat-panel{position:fixed;left:10px;right:10px;bottom:calc(90px + env(safe-area-inset-bottom));z-index:70;background:var(--paper);border:2px solid var(--ink);border-radius:24px;box-shadow:0 24px 50px -16px rgba(27,42,36,.55);display:flex;flex-direction:column;max-height:min(72vh,560px);overflow:hidden}
+.chat-panel[hidden]{display:none}
+.chat-head{display:flex;align-items:center;justify-content:space-between;gap:10px;padding:12px 14px;background:var(--mint);border-bottom:2px solid var(--ink)}
+.chat-head b{font-family:var(--display);font-size:17px;letter-spacing:-.02em}
+.chat-head small{display:block;font-size:12px;color:var(--ink-2);font-weight:600}
+.chat-x{border:0;background:var(--paper);width:36px;height:36px;border-radius:50%;font-size:20px;cursor:pointer;flex:none}
+.chat-log{padding:12px;overflow-y:auto;display:flex;flex-direction:column;gap:8px;flex:1}
+.msg{max-width:88%;padding:10px 12px;border-radius:16px;font-size:14.5px;line-height:1.45;overflow-wrap:anywhere}
+.msg.bot{background:var(--cream);border:1px solid var(--line);align-self:flex-start;border-bottom-left-radius:6px}
+.msg.me{background:var(--ink);color:#fff;align-self:flex-end;border-bottom-right-radius:6px}
+.msg a{font-weight:700;color:var(--green)}
+.chips{display:flex;flex-wrap:wrap;gap:6px;padding:0 12px 10px}
+.chips button{border:1.5px solid var(--ink);background:var(--paper);border-radius:999px;padding:8px 11px;font:600 13px/1 var(--text);cursor:pointer;color:var(--ink)}
+.chips button:hover{background:var(--butter)}
+.chat-form{display:flex;gap:6px;padding:10px 12px;border-top:1px solid var(--line)}
+.chat-form input{flex:1;min-width:0;font:500 16px/1.3 var(--text);border:1.5px solid rgba(27,42,36,.25);border-radius:999px;padding:10px 14px;background:var(--cream)}
+.chat-form button{border:0;background:var(--ink);color:#fff;border-radius:999px;padding:0 16px;font-weight:700;cursor:pointer}
 
 header.top{position:sticky;top:0;z-index:40;padding:10px 0;
   background:color-mix(in srgb, var(--cream) 82%, transparent);
@@ -226,6 +293,16 @@ footer .fine{font-size:12px}
   .cta-big{padding:48px}
   .dock{display:none}
   footer{padding-bottom:40px}
+  .topbar .hide-s{display:inline}
+  .trust{grid-template-columns:repeat(4,minmax(0,1fr))}
+  .steps{grid-template-columns:repeat(3,minmax(0,1fr))}
+  .mapcard{grid-column:span 2;min-height:0}
+  .reviews{grid-column:span 2}
+  .form-card{padding:34px}
+  .form-grid{grid-template-columns:1fr 1fr}
+  .form-grid .full{grid-column:1/-1}
+  .chat-fab{bottom:24px;right:24px}
+  .chat-panel{left:auto;right:24px;bottom:84px;width:380px}
   .marquee{width:calc(100% + 80px);margin-left:-40px}
 }
 @media (min-width:1024px){
@@ -243,6 +320,15 @@ footer .fine{font-size:12px}
 <body>
 <a class="skip" href="#main">Saltar al contenido</a>
 <div class="notice" role="note"><b>Rediseño de ejemplo</b>, no oficial</div>
+<div class="topbar">
+  <div class="wrap">
+    <a href="tel:+541148652207">Turnos: 011 4865-2207</a>
+    <span class="sep" aria-hidden="true">·</span>
+    <span>Bulnes 755, CABA</span>
+    <span class="sep hide-s" aria-hidden="true">·</span>
+    <span>Lun a vie 10–13 y 16–20 h · Sáb 10–13 h</span>
+  </div>
+</div>
 
 <header class="top">
   <div class="wrap">
@@ -253,13 +339,14 @@ footer .fine{font-size:12px}
       <span class="brand-name">Amor Animal<small>Veterinaria · Bulnes 755</small></span>
     </a>
     <nav class="nav" aria-label="Secciones">
-      <a href="#horarios">Horarios</a>
-      <a href="#donde">Dónde estamos</a>
-      <a href="#contacto">Contacto</a>
+      <a href="#como">Cómo pedir turno</a>
+      <a href="#horarios">Horario y dirección</a>
+      <a href="#preguntas">Preguntas</a>
+      <a href="#turno">Turno por mail</a>
     </nav>
-    <a class="pill" href="tel:+541148652207" aria-label="Llamar al 011 4865-2207">
+    <a class="pill" href="tel:+541148652207" aria-label="Pedí turno llamando al 011 4865-2207">
       <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.4 1.8.7 2.7a2 2 0 0 1-.5 2.1L8 9.8a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.7.7a2 2 0 0 1 1.7 2z"/></svg>
-      <span>Llamar<span class="long"> · 4865-2207</span></span>
+      <span>Pedí turno<span class="long"> · 4865-2207</span></span>
     </a>
   </div>
 </header>
@@ -269,16 +356,16 @@ footer .fine{font-size:12px}
     <div class="wrap">
       <div class="bento">
         <div class="card hero-title span-2 reveal">
-          <span class="eyebrow"><span class="dot" aria-hidden="true"></span>Veterinaria · CABA</span>
+          <span class="eyebrow"><span class="dot" aria-hidden="true"></span>Veterinaria · Bulnes 755, CABA</span>
           <div>
-            <h1>Tu mascota, en <span class="swash">buenas</span> manos<svg class="heart" viewBox="0 0 24 24" fill="#FF7B5F" aria-hidden="true"><path d="M12 21s-7.5-4.6-9.6-9.2C.9 8.4 3 4.5 6.7 4.5c2.1 0 3.6 1.2 5.3 3.1 1.7-1.9 3.2-3.1 5.3-3.1 3.7 0 5.8 3.9 4.3 7.3C19.5 16.4 12 21 12 21z"/></svg></h1>
-            <p class="lead"><strong>Amor Animal</strong>, tu veterinaria en Bulnes 755. Llamanos y coordinamos la visita.</p>
+            <h1>Veterinaria para perros y gatos en <span class="swash">CABA</span><svg class="heart" viewBox="0 0 24 24" fill="#FF7B5F" aria-hidden="true"><path d="M12 21s-7.5-4.6-9.6-9.2C.9 8.4 3 4.5 6.7 4.5c2.1 0 3.6 1.2 5.3 3.1 1.7-1.9 3.2-3.1 5.3-3.1 3.7 0 5.8 3.9 4.3 7.3C19.5 16.4 12 21 12 21z"/></svg></h1>
+            <p class="lead"><strong>Amor Animal</strong>, en Bulnes 755. Tu mascota, en buenas manos: pedí turno por teléfono y coordinamos el día y horario que te quede cómodo.</p>
             <div class="cta-row">
-              <a class="btn btn-dark" href="tel:+541148652207">
+              <a class="btn btn-dark" href="tel:+541148652207" style="font-size:16px">
                 <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.4 1.8.7 2.7a2 2 0 0 1-.5 2.1L8 9.8a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.7.7a2 2 0 0 1 1.7 2z"/></svg>
-                011 4865-2207
+                Pedí turno · 011 4865-2207
               </a>
-              <a class="btn btn-light" href="#horarios">Ver horarios</a>
+              <a class="btn btn-light" href="#turno"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="16" rx="3"/><path d="M3 10h18M8 3v4M16 3v4"/></svg>Turno por mail</a>
             </div>
           </div>
         </div>
@@ -301,6 +388,12 @@ footer .fine{font-size:12px}
           </div>
         </div>
       </div>
+      <ul class="trust" aria-label="Datos de la veterinaria">
+        <li><svg viewBox="0 0 24 24" fill="none" stroke="#0F6E4F" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21s-7-6.2-7-11.5a7 7 0 0 1 14 0C19 14.8 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/></svg><span><b>Bulnes 755</b>CABA · C1176</span></li>
+        <li><svg viewBox="0 0 24 24" fill="#FF7B5F" aria-hidden="true"><path d="M12 21s-7.5-4.6-9.6-9.2C.9 8.4 3 4.5 6.7 4.5c2.1 0 3.6 1.2 5.3 3.1 1.7-1.9 3.2-3.1 5.3-3.1 3.7 0 5.8 3.9 4.3 7.3C19.5 16.4 12 21 12 21z"/></svg><span><b>Perros y gatos</b>Atención con cariño</span></li>
+        <li><svg viewBox="0 0 24 24" fill="none" stroke="#0F6E4F" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg><span><b>Lunes a sábado</b>Mañana y tarde</span></li>
+        <li><svg viewBox="0 0 24 24" fill="none" stroke="#0F6E4F" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.4 1.8.7 2.7a2 2 0 0 1-.5 2.1L8 9.8a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.7.7a2 2 0 0 1 1.7 2z"/></svg><span><b>Turno por teléfono</b>o por mail</span></li>
+      </ul>
     </div>
   </div>
 
@@ -313,8 +406,8 @@ footer .fine{font-size:12px}
   </div>
   <div class="marquee alt" aria-hidden="true">
     <div class="track">
-      <span>Llamanos y coordinamos<i>♥</i>Tu mascota, en buenas manos<i>♥</i>Vení a conocernos<i>♥</i></span>
-      <span>Llamanos y coordinamos<i>♥</i>Tu mascota, en buenas manos<i>♥</i>Vení a conocernos<i>♥</i></span>
+      <span>Pedí turno<i>♥</i>Tu mascota, en buenas manos<i>♥</i>Vení a conocernos<i>♥</i></span>
+      <span>Pedí turno<i>♥</i>Tu mascota, en buenas manos<i>♥</i>Vení a conocernos<i>♥</i></span>
     </div>
   </div>
   </div>
@@ -338,6 +431,24 @@ footer .fine{font-size:12px}
           <img src="https://images.unsplash.com/photo-1630438994394-3deff7a591bf?w=1200&q=85&auto=format&fit=crop" alt="Bulldog francés sobre la camilla de la veterinaria" width="1200" height="800" loading="lazy">
           <span class="sticker s-coral pop" style="right:14px;bottom:14px;--r0:-5deg">¡Quietito, ya casi!</span>
         </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="como" aria-labelledby="t-como">
+    <div class="wrap">
+      <div class="sec-head reveal">
+        <h2 id="t-como">Pedir turno es <em>así de fácil.</em></h2>
+        <p>Tres pasos y tu mascota ya tiene su lugar.</p>
+      </div>
+      <div class="steps">
+        <div class="card step reveal"><h3>Llamanos o escribinos</h3><p>Al <a href="tel:+541148652207"><b>011 4865-2207</b></a> en horario de atención, o completá el <a href="#turno">formulario de turno</a> y te llega armado el mail.</p></div>
+        <div class="card step reveal" style="--d:.08s"><h3>Coordinamos el horario</h3><p>Contanos quién es tu mascota y qué le pasa, y acordamos el día y la hora.</p></div>
+        <div class="card step reveal" style="--d:.14s"><h3>Vení a Bulnes 755</h3><p>Te esperamos en la veterinaria, en la Ciudad de Buenos Aires.</p></div>
+      </div>
+      <div class="cta-row reveal">
+        <a class="btn btn-dark" href="tel:+541148652207"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.4 1.8.7 2.7a2 2 0 0 1-.5 2.1L8 9.8a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.7.7a2 2 0 0 1 1.7 2z"/></svg>Pedí turno</a>
+        <a class="btn btn-light" href="#turno">Turno por mail</a>
       </div>
     </div>
   </section>
@@ -387,6 +498,10 @@ footer .fine{font-size:12px}
             <span><small>Escribinos</small><b class="mail">amor_animal_vet@hotmail.com</b></span>
           </a>
         </div>
+
+        <div class="card mapcard span-2 reveal" style="--d:.18s">
+          <iframe title="Mapa: Bulnes 755, Ciudad de Buenos Aires" src="https://maps.google.com/maps?q=Bulnes%20755%2C%20C1176%20CABA%2C%20Argentina&amp;z=16&amp;output=embed" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+        </div>
       </div>
     </div>
   </section>
@@ -410,13 +525,72 @@ footer .fine{font-size:12px}
         </div>
         <div class="card cta-big span-2 reveal" style="--d:.2s">
           <svg class="paws" viewBox="0 0 64 64" fill="#FFFDF8" aria-hidden="true"><ellipse cx="20" cy="18" rx="6" ry="8"/><ellipse cx="44" cy="18" rx="6" ry="8"/><ellipse cx="9" cy="34" rx="5" ry="7"/><ellipse cx="55" cy="34" rx="5" ry="7"/><path d="M32 30c-10 0-18 12-18 20 0 6 6 8 10 6s6-2 8-2 4 0 8 2 10 0 10-6c0-8-8-20-18-20z"/></svg>
-          <h2>¿Lo traés? <em>Llamanos</em> y coordinamos.</h2>
+          <h2>¿Lo traés? <em>Pedí turno</em> y coordinamos.</h2>
           <p>Lunes a viernes de 10 a 13 y de 16 a 20 h. Sábados de 10 a 13 h.</p>
           <div class="cta-row">
-            <a class="btn btn-dark" href="tel:+541148652207">Llamar ahora</a>
-            <a class="btn btn-light" href="mailto:amor_animal_vet@hotmail.com">Mandar un mail</a>
+            <a class="btn btn-dark" href="tel:+541148652207">Pedí turno · 011 4865-2207</a>
+            <a class="btn btn-light" href="#turno">Turno por mail</a>
           </div>
         </div>
+      </div>
+    </div>
+  </section>
+
+  <section aria-labelledby="t-rev">
+    <div class="wrap">
+      <div class="card reviews pad reveal">
+        <span class="tag">Reseñas</span>
+        <h2 id="t-rev">¿Ya nos <em>conocés?</em></h2>
+        <p>Mirá lo que cuentan otros dueños en Google, o dejanos tu opinión: nos ayuda a que más vecinos nos encuentren.</p>
+        <div class="cta-row" style="margin-top:0">
+          <a class="btn btn-dark" href="https://www.google.com/maps/search/?api=1&amp;query=Veterinaria+Amor+Animal+Bulnes+755+CABA" target="_blank" rel="noopener">Ver reseñas en Google<span class="sr-only"> (abre Google Maps)</span></a>
+          <a class="btn btn-light" href="https://www.google.com/maps/search/?api=1&amp;query=Veterinaria+Amor+Animal+Bulnes+755+CABA" target="_blank" rel="noopener">Dejanos tu reseña<span class="sr-only"> (abre Google Maps)</span></a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="preguntas" aria-labelledby="t-faq">
+    <div class="wrap">
+      <div class="sec-head reveal">
+        <h2 id="t-faq">Preguntas <em>frecuentes.</em></h2>
+        <p>Lo que más nos consultan antes de venir.</p>
+      </div>
+      <div class="faq reveal">
+        <details><summary>¿Cómo pido turno?</summary><div class="ans">Llamanos al <a href="tel:+541148652207">011 4865-2207</a> en horario de atención, o completá el <a href="#turno">formulario de turno</a>: se arma un mail a amor_animal_vet@hotmail.com con tus datos y te respondemos para coordinar.</div></details>
+        <details><summary>¿Qué horario tienen?</summary><div class="ans">Horario de verano: lunes a viernes de 10 a 13 y de 16 a 20 h; sábados de 10 a 13 h. Domingos cerrado. Ante cualquier duda, llamanos antes de venir.</div></details>
+        <details><summary>¿Dónde están?</summary><div class="ans">En Bulnes 755, Ciudad de Buenos Aires (C1176). <a href="https://www.google.com/maps/search/?api=1&amp;query=Bulnes+755+CABA" target="_blank" rel="noopener">Abrir en Google Maps</a>.</div></details>
+        <details><summary>¿Atienden perros y gatos?</summary><div class="ans">Sí, perros y gatos. Si tenés otra consulta, llamanos y te orientamos.</div></details>
+        <details><summary>Es una urgencia y está cerrado, ¿qué hago?</summary><div class="ans">Llamanos igual al <a href="tel:+541148652207">011 4865-2207</a>. Si no te atendemos, no esperes: llevá a tu mascota a una guardia veterinaria de 24 horas.</div></details>
+      </div>
+    </div>
+  </section>
+
+  <section id="turno" aria-labelledby="t-turno">
+    <div class="wrap">
+      <div class="card form-card reveal">
+        <span class="tag">Turno por mail</span>
+        <h2 id="t-turno">Pedí tu <em>turno</em> acá.</h2>
+        <p class="form-note" style="margin-top:10px">Completá los datos y tocá el botón: se abre tu mail con todo cargado para enviarlo a amor_animal_vet@hotmail.com. Si es urgente, mejor llamanos.</p>
+        <form id="turnoForm" class="form-grid" novalidate>
+          <div class="field"><label for="f-nombre">Tu nombre</label><input id="f-nombre" name="nombre" autocomplete="name" required></div>
+          <div class="field"><label for="f-tel">Tu teléfono <span style="font-weight:500;color:var(--ink-2)">(opcional)</span></label><input id="f-tel" name="tel" type="tel" autocomplete="tel" inputmode="tel"></div>
+          <div class="field"><label for="f-mascota">Tu mascota</label><input id="f-mascota" name="mascota" placeholder="Ej.: Luna, gata de 3 años" required></div>
+          <div class="field"><label for="f-horario">Horario preferido</label>
+            <select id="f-horario" name="horario" required>
+              <option value="">Elegí una opción</option>
+              <option>Lunes a viernes, de 10 a 13 h</option>
+              <option>Lunes a viernes, de 16 a 20 h</option>
+              <option>Sábado, de 10 a 13 h</option>
+              <option>Cualquier horario</option>
+            </select></div>
+          <div class="field full"><label for="f-motivo">Motivo de la consulta</label><textarea id="f-motivo" name="motivo" placeholder="Contanos brevemente qué le pasa o qué necesitás" required></textarea></div>
+          <p class="form-err full" id="formErr" role="alert"></p>
+          <div class="form-actions full">
+            <button class="btn btn-dark" type="submit"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="16" rx="3"/><path d="M3 10h18M8 3v4M16 3v4"/></svg>Enviar pedido de turno</button>
+            <a class="btn btn-light" href="tel:+541148652207"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.4 1.8.7 2.7a2 2 0 0 1-.5 2.1L8 9.8a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.7.7a2 2 0 0 1 1.7 2z"/></svg>Prefiero llamar</a>
+          </div>
+        </form>
       </div>
     </div>
   </section>
@@ -440,13 +614,37 @@ footer .fine{font-size:12px}
 <nav class="dock" aria-label="Contacto rápido">
   <a class="call" href="tel:+541148652207">
     <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.4 1.8.7 2.7a2 2 0 0 1-.5 2.1L8 9.8a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.7.7a2 2 0 0 1 1.7 2z"/></svg>
-    Llamar
+    Pedí turno
   </a>
-  <a class="mail" href="mailto:amor_animal_vet@hotmail.com">
+  <a class="mail" href="#turno">
     <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="4" width="20" height="16" rx="3"/><path d="M22 7l-10 6L2 7"/></svg>
-    Mail
+    Por mail
   </a>
 </nav>
+
+<button class="chat-fab" id="chatFab" type="button" aria-expanded="false" aria-controls="chatPanel">
+  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12a8 8 0 0 1-11.6 7.1L4 20l1-4.6A8 8 0 1 1 21 12z"/></svg>
+  ¿Consultas?
+</button>
+<div class="chat-panel" id="chatPanel" role="dialog" aria-label="Asistente de Amor Animal" hidden>
+  <div class="chat-head">
+    <span><b>Asistente Amor Animal</b><small>Respuestas rápidas, las 24 h</small></span>
+    <button class="chat-x" id="chatClose" type="button" aria-label="Cerrar asistente">×</button>
+  </div>
+  <div class="chat-log" id="chatLog" aria-live="polite"></div>
+  <div class="chips" id="chatChips">
+    <button type="button" data-q="horario">Horario</button>
+    <button type="button" data-q="direccion">Dirección</button>
+    <button type="button" data-q="turno">Pedir turno</button>
+    <button type="button" data-q="urgencia">Urgencia</button>
+    <button type="button" data-q="contacto">Contacto</button>
+  </div>
+  <form class="chat-form" id="chatForm">
+    <label class="sr-only" for="chatInput">Escribí tu consulta</label>
+    <input id="chatInput" autocomplete="off" placeholder="Escribí tu consulta…">
+    <button type="submit">Enviar</button>
+  </form>
+</div>
 
 <script>
 (function(){
@@ -473,6 +671,56 @@ footer .fine{font-size:12px}
       document.getElementById('statusTxt').textContent='Ahora, según el horario de verano. Llamanos y coordinamos.';
     }
   }catch(e){}
+
+  // Formulario de turno: arma un mail con los datos
+  var form=document.getElementById('turnoForm');
+  if(form){
+    form.addEventListener('submit',function(ev){
+      ev.preventDefault();
+      var v=function(id){return (document.getElementById(id).value||'').trim()};
+      var nombre=v('f-nombre'),mascota=v('f-mascota'),motivo=v('f-motivo'),horario=v('f-horario'),tel=v('f-tel');
+      var err=document.getElementById('formErr');
+      if(!nombre||!mascota||!motivo||!horario){err.textContent='Completá nombre, mascota, motivo y horario preferido.';return;}
+      err.textContent='';
+      var body='Hola, Amor Animal. Quiero pedir un turno.\n\nNombre: '+nombre+(tel?'\nTeléfono: '+tel:'')+'\nMascota: '+mascota+'\nMotivo: '+motivo+'\nHorario preferido: '+horario+'\n\nGracias.';
+      location.href='mailto:amor_animal_vet@hotmail.com?subject='+encodeURIComponent('Pedido de turno - '+mascota)+'&body='+encodeURIComponent(body);
+    });
+  }
+
+  // Asistente de chat (offline, respuestas fijas con datos reales)
+  var fab=document.getElementById('chatFab'),panel=document.getElementById('chatPanel'),log=document.getElementById('chatLog');
+  var TEL='<a href="tel:+541148652207">011 4865-2207</a>',MAIL='<a href="mailto:amor_animal_vet@hotmail.com">amor_animal_vet@hotmail.com</a>';
+  var A={
+    horario:'Horario de verano: <b>lunes a viernes de 10 a 13 y de 16 a 20 h</b>; <b>sábados de 10 a 13 h</b>. Domingos cerrado.',
+    direccion:'Estamos en <b>Bulnes 755, Ciudad de Buenos Aires (C1176)</b>. <a href="https://www.google.com/maps/search/?api=1&query=Bulnes+755+CABA" target="_blank" rel="noopener">Ver en Google Maps</a>.',
+    turno:'Para pedir turno llamanos al '+TEL+' en horario de atención, o completá el <a href="#turno" data-close>formulario de turno</a> y se arma un mail con tus datos.',
+    urgencia:'Si es una urgencia fuera de horario, llamanos igual al '+TEL+'. Si no te atendemos, no esperes: llevá a tu mascota a una guardia veterinaria de 24 horas.',
+    contacto:'Teléfono: '+TEL+'<br>Mail: '+MAIL+'<br>Twitter: <a href="https://twitter.com/Vet_Amor_Animal" target="_blank" rel="noopener">@Vet_Amor_Animal</a>',
+    especies:'Atendemos <b>perros y gatos</b>. Para cualquier otra consulta, llamanos al '+TEL+' y te orientamos.',
+    fallback:'No tengo esa respuesta acá, pero te ayudamos enseguida: llamanos al '+TEL+' o escribinos a '+MAIL+'.'
+  };
+  var L={horario:'Horario',direccion:'Dirección',turno:'Pedir turno',urgencia:'Urgencia',contacto:'Contacto'};
+  function add(html,who){var d=document.createElement('div');d.className='msg '+who;if(who==='me')d.textContent=html;else d.innerHTML=html;log.appendChild(d);log.scrollTop=log.scrollHeight;}
+  function norm(t){return t.toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g,'');}
+  function intent(t){
+    t=norm(t);
+    if(/urgen|emergen|guardia|noche|domingo|feriado|cerrad|grave|sangr|accident|envenen|no respira/.test(t))return 'urgencia';
+    if(/turno|cita|reserv|atender|consulta|llevar|agend/.test(t))return 'turno';
+    if(/hora|abren|abierto|cierran|dias|sabado|lunes|cuando/.test(t))return 'horario';
+    if(/donde|direc|ubica|llegar|mapa|bulnes|calle|zona/.test(t))return 'direccion';
+    if(/tel|llam|mail|correo|contact|twitter|escrib/.test(t))return 'contacto';
+    if(/perro|gato|mascota|especie|animal/.test(t))return 'especies';
+    return 'fallback';
+  }
+  function reply(k){add(A[k],'bot');if(k!=='contacto'&&k!=='fallback'&&k!=='urgencia')add('¿Querés que lo coordinemos? '+TEL+' o '+MAIL+'.','bot');}
+  var started=false;
+  function toggleChat(o){panel.hidden=!o;fab.setAttribute('aria-expanded',o);if(o){if(!started){started=true;add('¡Hola! Soy el asistente de <b>Amor Animal</b>. Preguntame por horario, dirección, cómo pedir turno o qué hacer en una urgencia.','bot');}document.getElementById('chatInput').focus();}else{fab.focus();}}
+  fab.addEventListener('click',function(){toggleChat(panel.hidden)});
+  document.getElementById('chatClose').addEventListener('click',function(){toggleChat(false)});
+  document.addEventListener('keydown',function(e){if(e.key==='Escape'&&!panel.hidden)toggleChat(false)});
+  document.getElementById('chatChips').addEventListener('click',function(e){var b=e.target.closest('button');if(!b)return;add(L[b.dataset.q],'me');reply(b.dataset.q);});
+  document.getElementById('chatForm').addEventListener('submit',function(e){e.preventDefault();var i=document.getElementById('chatInput'),t=i.value.trim();if(!t)return;add(t,'me');i.value='';reply(intent(t));});
+  log.addEventListener('click',function(e){if(e.target.closest('[data-close]'))toggleChat(false);});
 })();
 </script>
 </body>
