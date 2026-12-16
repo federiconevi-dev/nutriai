@@ -1,0 +1,673 @@
+<!doctype html>
+<html lang="es-AR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Montiveros, plomero y gasista en Carrodilla, Luján de Cuyo</title>
+<meta name="description" content="Plomería y gas domiciliario en Carrodilla, Luján de Cuyo, Mendoza. Presupuestos sin cargo. Celular 261 204-2856, fijo 0261 436-4491.">
+<meta name="theme-color" content="#EEEFEC">
+<meta name="robots" content="noindex">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Schibsted+Grotesk:wght@400..900&display=swap" rel="stylesheet">
+<style>
+:root{
+  --stone:#EEEFEC;
+  --stone-2:#E2E5E1;
+  --paper:#F9F9F7;
+  --ink:#14202D;
+  --ink-2:#3C4957;
+  --flame:#1F5BE0;
+  --flame-deep:#1745B3;
+  --flame-soft:#DCE5FA;
+  --copper:#B0602C;
+  --copper-lt:#D98B52;
+  --night:#101C2A;
+  --night-2:#192838;
+  --mist:#A9B6C4;
+  --wa:#14824A;
+  --wa-deep:#0F6A3C;
+  --alert:#C2361F;
+  --m:20px;
+  --ease:cubic-bezier(.16,1,.3,1);
+  --font:"Schibsted Grotesk",system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;
+}
+@media (min-width:900px){:root{--m:40px}}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%;scroll-behavior:smooth;scroll-padding-top:76px}
+body{margin:0;background:var(--stone);color:var(--ink);font-family:var(--font);font-size:17px;line-height:1.55;overflow-x:clip;-webkit-font-smoothing:antialiased;padding-bottom:76px}
+@media (min-width:900px){body{padding-bottom:0}}
+img{max-width:100%;height:auto;display:block}
+a{color:inherit;text-underline-offset:.18em;text-decoration-thickness:1.5px}
+button,input,select,textarea{font:inherit;color:inherit}
+:focus-visible{outline:3px solid var(--flame);outline-offset:3px}
+::selection{background:var(--flame);color:#fff}
+html{scrollbar-color:var(--ink-2) var(--stone)}
+.wrap{max-width:1360px;margin:0 auto;padding:0 var(--m)}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+h1,h2,h3{margin:0;font-weight:800;letter-spacing:-.03em;line-height:.98;text-wrap:balance}
+.h2{font-size:clamp(36px,7.4vw,84px)}
+.lead{font-size:clamp(18px,4.4vw,22px);line-height:1.45;max-width:40ch;margin:0}
+p{margin:0}
+svg{display:block}
+
+/* demo strip */
+.demo{background:var(--ink);color:#E7ECF2;font-size:13px;text-align:center;padding:6px var(--m);line-height:1.35}
+
+/* top bar */
+.bar{position:sticky;top:0;z-index:40;background:var(--stone);transition:background .3s}
+.bar.scrolled{background:var(--paper)}
+.bar .wrap{display:flex;align-items:center;justify-content:space-between;gap:14px;min-height:64px}
+.brand{display:flex;align-items:center;gap:10px;text-decoration:none;min-width:0}
+.brand svg{width:34px;height:34px;flex:none}
+.brand b{display:block;font-size:21px;font-weight:850;letter-spacing:-.03em;line-height:1}
+.brand small{display:block;font-size:13px;color:var(--ink-2);line-height:1.2;margin-top:3px;white-space:nowrap}
+.nav{display:none;gap:26px;font-size:16px;font-weight:500}
+.nav a{text-decoration:none;position:relative;padding:4px 0}
+.nav a::after{content:"";position:absolute;left:0;right:0;bottom:0;height:2px;background:var(--copper);transform:scaleX(0);transform-origin:left;transition:transform .3s var(--ease)}
+.nav a:hover::after{transform:scaleX(1)}
+.bar-right{display:flex;align-items:center;gap:16px}
+.bar-zone{display:none;font-size:15px;color:var(--ink-2)}
+.z-d{display:none!important}
+@media (min-width:1100px){.nav{display:flex}.bar-zone{display:block}.z-d{display:block!important}.z-m{display:none}}
+
+/* buttons */
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;text-decoration:none;border:0;cursor:pointer;font-weight:700;font-size:17px;line-height:1.15;padding:15px 22px;border-radius:999px;transition:transform .18s var(--ease),background .2s,color .2s,box-shadow .2s}
+.btn:active{transform:scale(.97)}
+.btn svg{width:20px;height:20px;flex:none}
+.btn-call{background:var(--flame);color:#fff}
+.btn-call:hover{background:var(--flame-deep)}
+.btn-wa{background:var(--wa);color:#fff}
+.btn-wa:hover{background:var(--wa-deep)}
+.btn-ghost{background:transparent;color:inherit;box-shadow:inset 0 0 0 2px currentColor}
+.btn-ghost:hover{background:var(--ink);color:#fff;box-shadow:inset 0 0 0 2px var(--ink)}
+.bar .btn{padding:10px 16px;font-size:15px}
+.bar .btn{white-space:nowrap;flex:none}
+@media (max-width:420px){.bar .btn{padding:10px 13px}.bar .btn svg{display:none}.brand small{white-space:normal}}
+
+/* HERO */
+.hero{position:relative;padding:26px 0 0;isolation:isolate}
+.ridge{position:absolute;left:0;right:0;bottom:0;height:min(42vw,420px);z-index:-1;pointer-events:none}
+.ridge svg{width:100%;height:100%}
+.hero-grid{display:grid;gap:34px;padding-bottom:64px}
+.hero h1{font-size:clamp(34px,9.6vw,92px);font-weight:850;letter-spacing:-.04em;line-height:.94;max-width:14ch}
+.hero .lead{margin:22px 0 28px}
+.hero .lead strong{font-weight:700}
+.ctas{display:grid;gap:10px;max-width:520px}
+.ctas .btn-call{font-size:clamp(20px,5.4vw,24px);padding:20px 24px;font-weight:800}
+.ctas-2{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.ctas-2 .btn{padding:15px 14px}
+.facts{display:grid;gap:4px;margin:28px 0 0;padding:0;list-style:none;font-size:16px;color:var(--ink-2)}
+.facts li{display:flex;gap:10px;align-items:baseline}
+.facts li::before{content:"";width:14px;height:3px;background:var(--copper);flex:none;transform:translateY(-4px)}
+.hero-photo{position:relative;margin:0}
+.hero-photo img{width:100%;aspect-ratio:4/3.4;object-fit:cover;object-position:50% 40%}
+.hero-photo figcaption{position:absolute;left:0;bottom:0;background:var(--paper);padding:12px 16px;font-size:15px;line-height:1.3;max-width:80%}
+.hero-photo figcaption b{display:block;font-size:17px}
+@media (min-width:980px){
+  .hero{padding-top:44px}
+  .hero-grid{grid-template-columns:1.15fr .85fr;gap:64px;align-items:center;padding-bottom:120px}
+  .hero-photo img{aspect-ratio:1/1}
+}
+
+/* SERVICES */
+.services{display:grid}
+.svc{position:relative;display:grid;align-content:end;min-height:560px;padding:var(--m);padding-top:200px;color:#fff;overflow:hidden;isolation:isolate}
+.svc img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;z-index:-2;transition:transform 1.2s var(--ease)}
+.svc::before{content:"";position:absolute;inset:0;z-index:-1;background:rgba(14,22,32,.62)}
+.svc:hover img{transform:scale(1.035)}
+.svc h2{font-size:clamp(40px,8vw,88px);margin-bottom:16px}
+.svc p{max-width:36ch;font-size:18px;color:#EEF2F6}
+.svc ul{list-style:none;margin:22px 0 0;padding:0;display:grid;gap:8px;font-size:17px;max-width:34ch}
+.svc li{display:flex;gap:12px;align-items:baseline}
+.svc-water li::before,.svc-gas li::before{content:"";width:10px;height:10px;flex:none;transform:translateY(-1px)}
+.svc-water li::before{background:#8FB2FF}
+.svc-gas li::before{background:var(--copper-lt)}
+.svc-gas::before{background:rgba(12,18,28,.66)}
+@media (min-width:900px){.services{grid-template-columns:1fr 1fr}.svc{min-height:680px;padding:48px}}
+
+/* SYMPTOMS (live thing) */
+.sym{background:var(--paper);padding:110px 0 120px}
+.sym-head{display:grid;gap:18px;margin-bottom:40px}
+.sym-head p{max-width:52ch;font-size:18px;color:var(--ink-2)}
+.sym-grid{display:grid;gap:26px}
+.plan{position:relative;background:var(--stone);margin:0 calc(var(--m)*-1);padding:10px 4px 4px}
+.plan svg{width:100%;height:auto}
+.plan figcaption{font-size:14px;color:var(--ink-2);padding:0 var(--m) 10px}
+.floor{fill:#E3E6E2;stroke:var(--ink);stroke-width:1.3;stroke-linejoin:round}
+.grid{fill:none;stroke:#C5CCD2;stroke-width:.8}
+.wallA{fill:#F6F7F5;stroke:var(--ink);stroke-width:1.3;stroke-linejoin:round}
+.wallB{fill:#ECEEEB;stroke:var(--ink);stroke-width:1.3;stroke-linejoin:round}
+.win{fill:#D6E1F2;stroke:var(--ink);stroke-width:1.1}
+.bx,.tank,.cal,.meter{stroke:var(--ink);stroke-width:1.2;stroke-linejoin:round}
+.bx.t{fill:#FBFBFA}.bx.f{fill:#E7E9E6}.bx.r{fill:#D7DBD8}
+.tank.t{fill:#F2F4F6}.tank.f{fill:#DCE2E8}.tank.r{fill:#C8D0D9}
+.cal.t{fill:#FFFFFF}.cal.f{fill:#F1F2F0}.cal.r{fill:#DADDDA}
+.meter.t{fill:#E9C9AE}.meter.f{fill:#D9A47A}.meter.r{fill:#C2875A}
+.basin{fill:#DCE3EA;stroke:var(--ink);stroke-width:1}
+.fau{fill:none;stroke:var(--ink);stroke-width:3;stroke-linecap:round;stroke-linejoin:round}
+.burn{fill:none;stroke:var(--ink);stroke-width:1.4}
+.calwin{fill:var(--flame);opacity:.85}
+.flue{fill:none;stroke:var(--ink-2);stroke-width:5;stroke-linecap:round}
+.pw{fill:none;stroke:#4F86F0;stroke-width:4.5;stroke-linecap:round;stroke-linejoin:round}
+.pg{fill:none;stroke:var(--copper);stroke-width:4.5;stroke-linecap:round;stroke-linejoin:round}
+.pd{fill:none;stroke:#7D8894;stroke-width:4;stroke-dasharray:2 7;stroke-linecap:round;stroke-linejoin:round}
+.valve{fill:var(--alert);stroke:var(--ink);stroke-width:1}
+.rej{fill:#9AA5B0;stroke:var(--ink);stroke-width:1}
+.drops path{fill:#4F86F0}
+.puddle{fill:#4F86F0;opacity:.22}
+.water .pw,.gas .pg{stroke-dasharray:1;stroke-dashoffset:0}
+.js .plan:not(.drawn) .water .pw,.js .plan:not(.drawn) .gas .pg{stroke-dashoffset:1}
+.plan.drawn .water .pw,.plan.drawn .gas .pg{transition:stroke-dashoffset 1.6s var(--ease)}
+.plan.drawn .gas .pg{transition-delay:.35s}
+.drops path{animation:drip 2.4s infinite ease-in}
+.drops path:nth-child(2){animation-delay:1.2s}
+@keyframes drip{0%{transform:translateY(-6px);opacity:0}25%{opacity:1}100%{transform:translateY(14px);opacity:0}}
+
+.hs{cursor:pointer}
+.hs .ring{fill:var(--paper);stroke:var(--ink);stroke-width:2;transition:fill .2s,stroke .2s}
+.hs .core{fill:var(--ink);transition:fill .2s}
+.hs .halo{fill:none;stroke:var(--flame);stroke-width:2;opacity:0;transform-box:fill-box;transform-origin:center}
+.hs:hover .ring{fill:var(--flame-soft)}
+.hs:focus{outline:none}
+.hs:focus-visible .ring{stroke:var(--flame);stroke-width:3.5}
+.hs.on .ring{fill:var(--flame);stroke:var(--flame)}
+.hs.on .core{fill:#fff}
+.hs.on .halo{animation:halo 1.8s infinite var(--ease)}
+.hs.on.alert .ring{fill:var(--alert);stroke:var(--alert)}
+.hs.on.alert .halo{stroke:var(--alert)}
+@keyframes halo{0%{opacity:.9;transform:scale(.6)}100%{opacity:0;transform:scale(2.1)}}
+
+.chips{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin:0;padding:0;list-style:none}
+.chip{width:100%;min-height:64px;display:flex;align-items:center;gap:10px;text-align:left;border:0;cursor:pointer;background:var(--stone);padding:12px 14px;border-radius:14px;font-weight:650;font-size:16px;line-height:1.2;transition:background .2s,color .2s,transform .15s var(--ease)}
+.chip svg{width:26px;height:26px;flex:none;color:var(--flame)}
+.chip:hover{background:var(--stone-2)}
+.chip:active{transform:scale(.97)}
+.chip[aria-pressed="true"]{background:var(--ink);color:#fff}
+.chip[aria-pressed="true"] svg{color:#9DB9FF}
+.chip.gas-chip svg{color:var(--alert)}
+.chip.gas-chip[aria-pressed="true"]{background:var(--alert)}
+.chip.gas-chip[aria-pressed="true"] svg{color:#fff}
+
+.advice{margin-top:14px;background:var(--stone);border-radius:20px;padding:24px 22px 24px;min-height:220px}
+.advice h3{font-size:clamp(26px,6vw,38px);margin-bottom:6px}
+.advice .sub{color:var(--ink-2);font-size:17px;margin-bottom:16px}
+.advice ol{margin:0 0 22px;padding:0 0 0 1.2em;display:grid;gap:10px;font-size:17px}
+.advice ol li::marker{color:var(--copper);font-weight:800}
+.advice .note{font-size:15px;color:var(--ink-2);margin-top:14px;max-width:52ch}
+.advice.is-alert{background:#FBE9E5}
+.advice.is-alert h3{color:var(--alert)}
+.advice.is-alert ol li::marker{color:var(--alert)}
+.advice .btn{width:100%}
+.advice-in{animation:adv .45s var(--ease)}
+@keyframes adv{from{opacity:0;transform:translateY(10px)}to{opacity:1;transform:none}}
+@media (min-width:560px){.advice .btn{width:auto}}
+@media (min-width:1000px){
+  .sym{padding:160px 0}
+  .sym-head{grid-template-columns:1fr 1fr;align-items:end;gap:60px;margin-bottom:56px}
+  .sym-grid{grid-template-columns:1.15fr .85fr;gap:48px;align-items:start}
+  .plan{margin:0;padding:24px 18px 8px;position:sticky;top:96px}
+  .plan figcaption{padding:0 8px 10px}
+  .chips{grid-template-columns:1fr 1fr}
+}
+
+/* PROCESS */
+.proc{background:var(--night);color:#fff;padding:110px 0 120px;overflow:hidden}
+.proc .h2{max-width:14ch}
+.proc-intro{display:grid;gap:22px;margin-bottom:56px}
+.proc-intro p{color:#C9D3DE;font-size:18px;max-width:46ch}
+.steps{list-style:none;margin:0;padding:0;display:grid;gap:0;position:relative}
+.step{position:relative;padding:0 0 40px 58px}
+.step::before{content:"";position:absolute;left:15px;top:8px;bottom:-8px;width:8px;background:var(--copper)}
+.step:last-child::before{display:none}
+.fit{position:absolute;left:3px;top:0;width:32px;height:32px;border-radius:50%;background:var(--night);box-shadow:inset 0 0 0 6px var(--copper-lt)}
+.step:last-child .fit{background:var(--flame);box-shadow:inset 0 0 0 6px #8FB2FF}
+.step h3{font-size:clamp(24px,5.6vw,32px);letter-spacing:-.02em;margin-bottom:8px}
+.step p{color:#C9D3DE;max-width:34ch}
+.proc-photo{margin:56px 0 0}
+.proc-photo img{width:100%;aspect-ratio:16/9;object-fit:cover}
+@media (min-width:1000px){
+  .proc{padding:160px 0}
+  .proc-intro{grid-template-columns:1fr 1fr;align-items:end;gap:60px;margin-bottom:80px}
+  .steps{grid-template-columns:repeat(4,1fr);gap:28px}
+  .step{padding:62px 0 0}
+  .step::before{left:16px;right:-44px;top:12px;bottom:auto;height:8px;width:auto}
+  .fit{left:0;top:0}
+  .proc-photo{margin-top:88px}
+  .proc-photo img{aspect-ratio:21/8}
+}
+
+/* FORM */
+.ask{padding:110px 0}
+.ask-grid{display:grid;gap:40px}
+.ask .h2{max-width:12ch;margin-bottom:18px}
+.ask-copy p{max-width:42ch;font-size:18px;color:var(--ink-2)}
+.ask-photo{margin:30px 0 0}
+.ask-photo img{width:100%;aspect-ratio:3/2;object-fit:cover}
+form{display:grid;gap:18px;background:var(--paper);padding:26px 22px;border-radius:24px}
+label{display:grid;gap:7px;font-weight:650;font-size:16px}
+label span{font-weight:400;color:var(--ink-2);font-size:14px}
+input,select,textarea{width:100%;font-size:17px;background:var(--stone);border:2px solid transparent;border-radius:12px;padding:13px 14px;transition:border-color .2s,background .2s}
+input:hover,select:hover,textarea:hover{background:var(--stone-2)}
+input:focus,select:focus,textarea:focus{outline:none;border-color:var(--flame);background:#fff}
+textarea{min-height:120px;resize:vertical}
+.kinds{display:flex;flex-wrap:wrap;gap:8px;border:0;margin:0;padding:0}
+.kinds legend{font-weight:650;font-size:16px;margin-bottom:8px;padding:0}
+.kinds label{display:inline-flex;font-weight:600}
+.kinds input{position:absolute;opacity:0;width:1px;height:1px}
+.kinds .pill{display:inline-block;padding:10px 16px;border-radius:999px;background:var(--stone);cursor:pointer;transition:background .2s,color .2s}
+.kinds input:checked+.pill{background:var(--ink);color:#fff}
+.kinds input:focus-visible+.pill{outline:3px solid var(--flame);outline-offset:2px}
+.form-err{color:var(--alert);font-size:15px;min-height:1.2em;margin:-6px 0 0}
+form .btn{width:100%;font-size:19px;padding:18px 22px}
+.form-note{font-size:14px;color:var(--ink-2)}
+@media (min-width:1000px){
+  .ask{padding:160px 0}
+  .ask-grid{grid-template-columns:.9fr 1.1fr;gap:72px;align-items:start}
+  form{padding:40px}
+}
+
+/* ZONE */
+.zone{background:var(--stone-2);padding:110px 0 0}
+.zone-grid{display:grid;gap:34px}
+.zone .h2{max-width:12ch;margin-bottom:18px}
+.addr{font-style:normal;font-size:20px;line-height:1.45;margin:0 0 22px}
+.addr b{display:block;font-size:24px;letter-spacing:-.01em}
+.zone-links{display:flex;flex-wrap:wrap;gap:10px}
+.map{position:relative;margin:0 calc(var(--m)*-1);min-height:380px;background:#D3D9DE}
+.map iframe{position:absolute;inset:0;width:100%;height:100%;border:0;filter:grayscale(.35) contrast(1.05)}
+.zone-photo{margin:60px 0 0;position:relative}
+.zone-photo img{width:100%;height:clamp(240px,38vw,520px);object-fit:cover;object-position:50% 60%}
+.zone-photo figcaption{position:absolute;left:var(--m);bottom:18px;background:var(--paper);padding:10px 14px;font-size:15px;max-width:calc(100% - 2*var(--m))}
+@media (min-width:1000px){
+  .zone{padding-top:160px}
+  .zone-grid{grid-template-columns:.8fr 1.2fr;gap:64px;align-items:stretch}
+  .map{margin:0;min-height:520px}
+}
+
+/* FAQ */
+.faq{padding:110px 0 120px;background:var(--paper)}
+.faq-grid{display:grid;gap:34px}
+.faq details{background:var(--stone);border-radius:18px;margin-bottom:10px;transition:background .2s}
+.faq details[open]{background:var(--stone-2)}
+.faq summary{list-style:none;cursor:pointer;display:flex;justify-content:space-between;align-items:center;gap:20px;padding:20px 22px;font-weight:700;font-size:clamp(18px,4.6vw,21px);line-height:1.3}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary::after{content:"";width:14px;height:14px;flex:none;background:linear-gradient(var(--ink),var(--ink)) center/14px 2.5px no-repeat,linear-gradient(var(--ink),var(--ink)) center/2.5px 14px no-repeat;transition:transform .3s var(--ease)}
+.faq details[open] summary::after{transform:rotate(45deg)}
+.faq .ans{padding:0 22px 22px;max-width:62ch;font-size:17px}
+.faq .ans p+p{margin-top:10px}
+@media (min-width:1000px){
+  .faq{padding:160px 0}
+  .faq-grid{grid-template-columns:.8fr 1.2fr;gap:64px}
+  .faq .h2{position:sticky;top:110px;align-self:start}
+}
+
+/* FOOTER */
+footer{background:var(--night);color:#fff;padding:90px 0 40px;position:relative;overflow:hidden}
+.foot-cta{display:grid;gap:24px;margin-bottom:70px}
+.foot-cta p{color:#C9D3DE;font-size:18px;max-width:40ch}
+.foot-cta .row{display:flex;flex-wrap:wrap;gap:10px}
+.foot-cta .btn-ghost{color:#fff}
+.foot-cta .btn-ghost:hover{background:#fff;color:var(--night);box-shadow:inset 0 0 0 2px #fff}
+.bigname{font-size:clamp(56px,17.2vw,260px);font-weight:900;letter-spacing:-.055em;line-height:.8;margin:0 0 28px -.04em;color:#fff;white-space:nowrap}
+.foot-ridge{display:block;width:100%;height:auto;margin:0 0 30px}
+.foot-meta{display:grid;gap:14px;font-size:15px;color:#AEBBC8}
+.foot-meta a{color:#fff}
+@media (min-width:900px){.foot-meta{grid-template-columns:1fr 1fr 1fr;gap:30px}.foot-cta{grid-template-columns:1fr auto;align-items:end}}
+
+/* DOCK */
+.dock{position:fixed;left:0;right:0;bottom:0;z-index:50;display:grid;grid-template-columns:1fr 1fr;gap:8px;padding:10px 12px calc(10px + env(safe-area-inset-bottom));background:var(--paper);box-shadow:0 -6px 20px rgba(20,32,45,.12)}
+.dock .btn{padding:15px 10px;font-size:17px}
+@media (min-width:900px){.dock{display:none}}
+
+/* reveal */
+.js .rv{opacity:0;transform:translateY(22px);transition:opacity .8s var(--ease),transform .8s var(--ease);transition-delay:calc(var(--d,0)*80ms)}
+.js .rv.in{opacity:1;transform:none}
+.hero .rv{transition-duration:1s}
+@media (prefers-reduced-motion:reduce){
+  html{scroll-behavior:auto}
+  .js .rv{opacity:1;transform:none;transition:none}
+  .drops path,.hs.on .halo{animation:none}
+  .js .plan:not(.drawn) .water .pw,.js .plan:not(.drawn) .gas .pg{stroke-dashoffset:0}
+  .svc:hover img{transform:none}
+  .advice-in{animation:none}
+}
+</style>
+</head>
+<body>
+<div class="demo">Rediseño de ejemplo, no oficial. Hecho para mostrarle al dueño cómo podría verse su web.</div>
+
+<header class="bar" id="bar">
+  <div class="wrap">
+    <a class="brand" href="#inicio" aria-label="Montiveros, plomero y gasista, inicio">
+      <svg viewBox="0 0 34 34" aria-hidden="true"><path d="M6 30V14a6 6 0 0 1 6-6h16" fill="none" stroke="#B0602C" stroke-width="5" stroke-linecap="square"/><path d="M22 30c-4.5 0-7-2.8-7-6.3 0-3.6 3-5.2 3.6-9.2 2.6 1.8 3.2 4.3 3 6 1-.6 1.8-1.8 2-3.1 2.4 1.9 3.4 4 3.4 6.3 0 3.5-2.5 6.3-5 6.3z" fill="#1F5BE0"/></svg>
+      <span><b>Montiveros</b><small class="z-m">Carrodilla, Luján de Cuyo</small><small class="z-d">Plomero y gasista</small></span>
+    </a>
+    <nav class="nav" aria-label="Secciones">
+      <a href="#servicios">Servicios</a>
+      <a href="#que-pasa">¿Qué pasa en tu casa?</a>
+      <a href="#como">Cómo trabajamos</a>
+      <a href="#zona">Zona</a>
+      <a href="#preguntas">Preguntas</a>
+    </nav>
+    <div class="bar-right">
+      <span class="bar-zone">Carrodilla, Luján de Cuyo, Mendoza</span>
+      <a class="btn btn-call" href="tel:+5492612042856"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2c.3-.3.7-.4 1-.2 1.1.4 2.3.6 3.6.6.6 0 1 .4 1 1V20c0 .6-.4 1-1 1A17 17 0 0 1 3 4c0-.6.4-1 1-1h3.5c.6 0 1 .4 1 1 0 1.3.2 2.5.6 3.6.1.3 0 .7-.2 1l-2.3 2.2z"/></svg><span>261 204-2856</span></a>
+    </div>
+  </div>
+</header>
+
+<main id="inicio">
+<section class="hero" aria-labelledby="h-hero">
+  <div class="ridge" aria-hidden="true">
+    <svg viewBox="0 0 1440 420" preserveAspectRatio="none"><path d="M0 300 L90 250 L150 268 L230 196 L300 232 L380 150 L430 178 L520 96 L585 150 L640 128 L720 60 L790 126 L860 104 L930 168 L1010 120 L1080 176 L1160 136 L1240 196 L1320 160 L1440 214 L1440 420 L0 420Z" fill="#E3E7EA"/><path d="M0 344 L120 300 L210 322 L320 268 L420 300 L520 236 L640 286 L760 230 L880 284 L1000 248 L1120 296 L1240 262 L1340 300 L1440 280 L1440 420 L0 420Z" fill="#D9DFE4"/><path d="M520 96 L548 118 L566 112 L585 150 M720 60 L742 86 L758 80 L790 126 M380 150 L398 166 L430 178" fill="none" stroke="#F7F8F9" stroke-width="5" stroke-linejoin="round"/></svg>
+  </div>
+  <div class="wrap hero-grid">
+    <div>
+      <h1 id="h-hero" class="rv">Plomería y gas en Carrodilla</h1>
+      <p class="lead rv" style="--d:1"><strong>Montiveros.</strong> Plomería y gas domiciliario en Luján de Cuyo, Mendoza. Contanos qué pasa y te pasamos un presupuesto sin cargo.</p>
+      <div class="ctas rv" style="--d:2">
+        <a class="btn btn-call" href="tel:+5492612042856"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2c.3-.3.7-.4 1-.2 1.1.4 2.3.6 3.6.6.6 0 1 .4 1 1V20c0 .6-.4 1-1 1A17 17 0 0 1 3 4c0-.6.4-1 1-1h3.5c.6 0 1 .4 1 1 0 1.3.2 2.5.6 3.6.1.3 0 .7-.2 1l-2.3 2.2z"/></svg>Llamar al 261 204-2856</a>
+        <div class="ctas-2">
+          <a class="btn btn-wa" href="https://wa.me/5492612042856?text=Hola%2C%20vi%20la%20web.%20Quiero%20pedir%20un%20presupuesto%20sin%20cargo." target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm0 18.2a8.2 8.2 0 0 1-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.3-.4.2-.4.7-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.7 11.8 11.8 0 0 0 4.5 4c1.7.7 2.3.8 3.2.6.5-.1 1.5-.6 1.7-1.2.2-.6.2-1.1.2-1.2-.1-.1-.3-.2-.5-.3z"/></svg>WhatsApp</a>
+          <a class="btn btn-ghost" href="tel:+542614364491">Fijo 436-4491</a>
+        </div>
+      </div>
+      <ul class="facts rv" style="--d:3">
+        <li>Presupuestos sin cargo</li>
+        <li>Plomería y gas domiciliario</li>
+        <li>Barrio Buena Vista, Carrodilla</li>
+      </ul>
+    </div>
+    <figure class="hero-photo rv" style="--d:2">
+      <img src="https://images.unsplash.com/photo-1676210134190-3f2c0d5cf58d?w=1600&q=85&auto=format&fit=crop" alt="Plomero revisando un termotanque en una casa" width="1600" height="1200" fetchpriority="high">
+      <figcaption><b>Agua y gas en casa</b>Canillas, pérdidas, desagües, calefones y termotanques.</figcaption>
+    </figure>
+  </div>
+</section>
+
+<section id="servicios" class="services" aria-label="Servicios">
+  <article class="svc svc-water">
+    <img src="https://images.unsplash.com/photo-1694827893591-af9b80361599?w=1600&q=85&auto=format&fit=crop" alt="Caños de cobre sobre una pared" loading="lazy" width="1600" height="2400">
+    <h2 class="rv">Plomería</h2>
+    <p class="rv" style="--d:1">Reparaciones e instalaciones de agua en tu casa.</p>
+    <ul class="rv" style="--d:2">
+      <li>Pérdidas de agua y caños</li>
+      <li>Canillas y griferías</li>
+      <li>Desagües y caños tapados</li>
+      <li>Baño y cocina</li>
+    </ul>
+  </article>
+  <article class="svc svc-gas">
+    <img src="https://images.unsplash.com/photo-1777823703825-52c932765ac8?w=1600&q=85&auto=format&fit=crop" alt="Hornalla de cocina con llama azul" loading="lazy" width="1600" height="1067">
+    <h2 class="rv">Gas domiciliario</h2>
+    <p class="rv" style="--d:1">Trabajos de gas en la vivienda, con presupuesto antes de empezar.</p>
+    <ul class="rv" style="--d:2">
+      <li>Calefones y termotanques</li>
+      <li>Cocinas y artefactos</li>
+      <li>Cañerías de gas de la casa</li>
+      <li>Revisión cuando algo no anda</li>
+    </ul>
+  </article>
+</section>
+
+<section id="que-pasa" class="sym" aria-labelledby="h-sym">
+  <div class="wrap">
+    <div class="sym-head">
+      <h2 id="h-sym" class="h2 rv">¿Qué pasa en tu casa?</h2>
+      <p class="rv" style="--d:1">Elegí lo que te está pasando. Te decimos qué podés hacer mientras tanto, sin riesgos, y armamos el mensaje para pedir el presupuesto sin cargo.</p>
+    </div>
+    <div class="sym-grid">
+      <figure class="plan" id="plan">
+        <svg viewBox="40 0 610 580" role="img" aria-labelledby="plan-t">
+          <title id="plan-t">Plano isométrico de una casa con cañerías de agua en azul y de gas en cobre</title>
+<polygon class="floor" points="300.0,262.0 594.4,432.0 358.9,568.0 64.4,398.0"/>
+<g class="grids"><polyline class="grid" points="329.4,279.0 93.9,415.0"/><polyline class="grid" points="358.9,296.0 123.3,432.0"/><polyline class="grid" points="388.3,313.0 152.8,449.0"/><polyline class="grid" points="417.8,330.0 182.2,466.0"/><polyline class="grid" points="447.2,347.0 211.7,483.0"/><polyline class="grid" points="476.7,364.0 241.1,500.0"/><polyline class="grid" points="506.1,381.0 270.6,517.0"/><polyline class="grid" points="535.6,398.0 300.0,534.0"/><polyline class="grid" points="565.0,415.0 329.4,551.0"/><polyline class="grid" points="270.6,279.0 565.0,449.0"/><polyline class="grid" points="241.1,296.0 535.6,466.0"/><polyline class="grid" points="211.7,313.0 506.1,483.0"/><polyline class="grid" points="182.2,330.0 476.7,500.0"/><polyline class="grid" points="152.8,347.0 447.2,517.0"/><polyline class="grid" points="123.3,364.0 417.8,534.0"/><polyline class="grid" points="93.9,381.0 388.3,551.0"/></g>
+<polygon class="wallA" points="300.0,262.0 594.4,432.0 594.4,228.0 300.0,58.0"/>
+<polygon class="wallB" points="300.0,262.0 64.4,398.0 64.4,194.0 300.0,58.0"/>
+<polygon class="win" points="388.3,204.2 435.4,231.4 435.4,177.0 388.3,149.8"/>
+<polygon class="tank t" points="300.0,13.8 353.0,44.4 300.0,75.0 247.0,44.4"/><polygon class="tank f" points="247.0,98.8 300.0,129.4 300.0,75.0 247.0,44.4"/><polygon class="tank r" points="353.0,98.8 300.0,129.4 300.0,75.0 353.0,44.4"/>
+<g class="water"><polyline class="pw" pathLength="1" points="330.9,80.9 300.0,63.1 300.0,219.5 560.6,370.0"/><polyline class="pw" pathLength="1" points="395.7,274.8 395.7,247.6"/><polyline class="pw" pathLength="1" points="542.9,359.8 542.9,319.0"/><polyline class="pw" pathLength="1" points="300.0,219.5 145.4,308.8 145.4,322.4"/></g>
+<g class="gas"><polyline class="pg" pathLength="1" points="607.7,427.8 466.4,346.1 466.4,322.3"/><polyline class="pg" pathLength="1" points="551.7,395.4 551.7,324.0"/></g>
+<polygon class="meter t" points="597.4,379.3 626.8,396.3 603.3,409.9 573.8,392.9"/><polygon class="meter f" points="573.8,447.3 603.3,464.3 603.3,409.9 573.8,392.9"/><polygon class="meter r" points="626.8,450.7 603.3,464.3 603.3,409.9 626.8,396.3"/>
+<rect class="valve" x="571.2" y="407.8" width="14" height="6" transform="rotate(30 578.2 410.8)"/>
+<polyline class="pd" points="164.6,374.2 270.6,435.4 188.1,483.0"/>
+<polygon class="bx t" points="358.9,228.0 435.4,272.2 394.2,296.0 317.7,251.8"/><polygon class="bx f" points="317.7,319.8 394.2,364.0 394.2,296.0 317.7,251.8"/><polygon class="bx r" points="435.4,340.2 394.2,364.0 394.2,296.0 435.4,272.2"/>
+<polygon class="bx t" points="447.2,279.0 497.3,307.9 456.1,331.7 406.0,302.8"/><polygon class="bx f" points="406.0,370.8 456.1,399.7 456.1,331.7 406.0,302.8"/><polygon class="bx r" points="497.3,375.9 456.1,399.7 456.1,331.7 497.3,307.9"/>
+<polygon class="basin" points="366.2,244.1 407.5,267.9 385.4,280.7 344.2,256.9"/>
+<polyline class="fau" points="391.3,253.5 391.3,229.7 378.0,237.3 378.0,244.1"/>
+<ellipse class="burn" cx="447.2" cy="294.3" rx="9" ry="5"/>
+<ellipse class="burn" cx="470.8" cy="307.9" rx="9" ry="5"/>
+<ellipse class="burn" cx="431.0" cy="303.6" rx="9" ry="5"/>
+<ellipse class="burn" cx="454.6" cy="317.2" rx="9" ry="5"/>
+<polygon class="cal t" points="535.6,231.4 576.8,255.2 556.2,267.1 514.9,243.3"/><polygon class="cal f" points="514.9,321.5 556.2,345.3 556.2,267.1 514.9,243.3"/><polygon class="cal r" points="576.8,333.4 556.2,345.3 556.2,267.1 576.8,255.2"/>
+<ellipse class="calwin" cx="535.6" cy="309.6" rx="6" ry="7"/>
+<polyline class="flue" points="545.9,249.2 545.9,215.2"/>
+<polygon class="bx t" points="152.8,306.2 196.9,331.7 161.6,352.1 117.4,326.6"/><polygon class="bx f" points="117.4,367.4 161.6,392.9 161.6,352.1 117.4,326.6"/><polygon class="bx r" points="196.9,372.5 161.6,392.9 161.6,352.1 196.9,331.7"/>
+<polygon class="bx t" points="152.8,265.4 167.5,273.9 132.2,294.3 117.4,285.8"/><polygon class="bx f" points="117.4,326.6 132.2,335.1 132.2,294.3 117.4,285.8"/><polygon class="bx r" points="167.5,314.7 132.2,335.1 132.2,294.3 167.5,273.9"/>
+<polygon class="rej" points="270.6,426.9 285.3,435.4 270.6,443.9 255.8,435.4"/>
+<g class="drops"><path d="M507.6 347.4 q-3 6 0 8 q3 -2 0 -8z"/><path d="M507.6 361.4 q-3 6 0 8 q3 -2 0 -8z"/></g>
+<ellipse class="puddle" cx="494.3" cy="394.6" rx="22" ry="8"/>
+
+          <g id="hotspots"></g>
+        </svg>
+        <figcaption>Agua en azul, gas en cobre. Tocá un punto del plano o un síntoma.</figcaption>
+      </figure>
+      <div>
+        <ul class="chips" id="chips" aria-label="Síntomas">
+          <li><button class="chip" type="button" data-k="perdida" aria-pressed="false"><svg viewBox="0 0 26 26" aria-hidden="true"><path d="M13 3c3.5 5 6 8.3 6 11.5a6 6 0 0 1-12 0C7 11.3 9.5 8 13 3z" fill="currentColor"/></svg>Pérdida de agua</button></li>
+          <li><button class="chip" type="button" data-k="canilla" aria-pressed="false"><svg viewBox="0 0 26 26" aria-hidden="true"><path d="M4 8h12a4 4 0 0 1 4 4v3h-4v-3H4z M8 4h4v4H8z" fill="currentColor"/><path d="M18 18c1 1.4 1.7 2.4 1.7 3.3a1.7 1.7 0 0 1-3.4 0c0-.9.7-1.9 1.7-3.3z" fill="currentColor"/></svg>Canilla que gotea</button></li>
+          <li><button class="chip" type="button" data-k="tapado" aria-pressed="false"><svg viewBox="0 0 26 26" aria-hidden="true"><path d="M3 9h20v8H3z" fill="none" stroke="currentColor" stroke-width="2.5"/><path d="M11 9v8M15 9v8" stroke="currentColor" stroke-width="2.5"/></svg>Caño tapado</button></li>
+          <li><button class="chip" type="button" data-k="calefon" aria-pressed="false"><svg viewBox="0 0 26 26" aria-hidden="true"><rect x="6" y="2" width="14" height="22" rx="2" fill="none" stroke="currentColor" stroke-width="2.5"/><path d="M13 9c2 2.4 3 3.8 3 5.4a3 3 0 0 1-6 0c0-1.6 1-3 3-5.4z" fill="currentColor"/></svg>Calefón o termotanque que no enciende</button></li>
+          <li><button class="chip gas-chip" type="button" data-k="gas" aria-pressed="false"><svg viewBox="0 0 26 26" aria-hidden="true"><path d="M13 2 25 23H1z" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linejoin="round"/><path d="M13 9v7M13 18.5v2" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"/></svg>Olor a gas</button></li>
+          <li><button class="chip" type="button" data-k="presion" aria-pressed="false"><svg viewBox="0 0 26 26" aria-hidden="true"><circle cx="13" cy="14" r="10" fill="none" stroke="currentColor" stroke-width="2.5"/><path d="M13 14 8 10" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"/></svg>Poca presión</button></li>
+        </ul>
+        <div class="advice" id="advice" aria-live="polite">
+          <h3>Elegí un síntoma</h3>
+          <p class="sub">Vas a ver qué hacer mientras tanto y un botón para pedir el presupuesto sin cargo por WhatsApp.</p>
+          <a class="btn btn-wa" href="https://wa.me/5492612042856?text=Hola%2C%20vi%20la%20web.%20Quiero%20pedir%20un%20presupuesto%20sin%20cargo." target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm0 18.2a8.2 8.2 0 0 1-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.3-.4.2-.4.7-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.7 11.8 11.8 0 0 0 4.5 4c1.7.7 2.3.8 3.2.6.5-.1 1.5-.6 1.7-1.2.2-.6.2-1.1.2-1.2-.1-.1-.3-.2-.5-.3z"/></svg>Escribir por WhatsApp</a>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="como" class="proc" aria-labelledby="h-proc">
+  <div class="wrap">
+    <div class="proc-intro">
+      <h2 id="h-proc" class="h2 rv">Primero, el presupuesto</h2>
+      <p class="rv" style="--d:1">Sin vueltas: nos contás qué pasa, vemos el problema y te decimos cuánto sale antes de tocar nada. El presupuesto no tiene cargo.</p>
+    </div>
+    <ol class="steps">
+      <li class="step rv"><span class="fit" aria-hidden="true"></span><h3>Nos contás qué pasa</h3><p>Por llamada o por WhatsApp. Si podés, mandá una foto.</p></li>
+      <li class="step rv" style="--d:1"><span class="fit" aria-hidden="true"></span><h3>Coordinamos para verlo</h3><p>Arreglamos juntos el día para revisar el problema en tu casa.</p></li>
+      <li class="step rv" style="--d:2"><span class="fit" aria-hidden="true"></span><h3>Presupuesto sin cargo</h3><p>Te decimos qué hay que hacer y cuánto sale, sin compromiso.</p></li>
+      <li class="step rv" style="--d:3"><span class="fit" aria-hidden="true"></span><h3>Decidís vos</h3><p>Si te cierra, hacemos el trabajo. Si no, no pagás nada.</p></li>
+    </ol>
+    <figure class="proc-photo rv">
+      <img src="https://images.unsplash.com/photo-1676210134188-4c05dd172f89?w=1600&q=85&auto=format&fit=crop" alt="Plomero trabajando en un caño dentro de una pared" loading="lazy" width="1600" height="1200">
+    </figure>
+  </div>
+</section>
+
+<section id="pedido" class="ask" aria-labelledby="h-ask">
+  <div class="wrap ask-grid">
+    <div class="ask-copy">
+      <h2 id="h-ask" class="h2 rv">Pedí tu presupuesto</h2>
+      <p class="rv" style="--d:1">Completá lo que puedas y tocá el botón: se abre WhatsApp con el mensaje armado, listo para mandar. No hace falta mail.</p>
+      <figure class="ask-photo rv" style="--d:2">
+        <img src="https://images.unsplash.com/photo-1637939157381-fe0d03755314?w=1600&q=85&auto=format&fit=crop" alt="Gota de agua colgando de una canilla" loading="lazy" width="1600" height="1067">
+      </figure>
+    </div>
+    <form id="form" class="rv" style="--d:1" novalidate>
+      <label>Tu nombre<input name="nombre" autocomplete="given-name" placeholder="Ej.: Laura"></label>
+      <label>Barrio o localidad <span>Así sabemos dónde es</span><input name="zona" autocomplete="address-level2" placeholder="Ej.: Carrodilla, Chacras de Coria"></label>
+      <fieldset class="kinds">
+        <legend>¿Es de agua o de gas?</legend>
+        <label><input type="radio" name="tipo" value="plomería (agua)" checked><span class="pill">Agua</span></label>
+        <label><input type="radio" name="tipo" value="gas" ><span class="pill">Gas</span></label>
+        <label><input type="radio" name="tipo" value="no estoy seguro/a"><span class="pill">No sé</span></label>
+      </fieldset>
+      <label>¿Qué está pasando?<textarea name="detalle" id="detalle" placeholder="Ej.: pierde agua abajo de la pileta de la cocina desde ayer"></textarea></label>
+      <p class="form-err" id="form-err" role="alert"></p>
+      <button class="btn btn-wa" type="submit"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm0 18.2a8.2 8.2 0 0 1-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.3-.4.2-.4.7-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.7 11.8 11.8 0 0 0 4.5 4c1.7.7 2.3.8 3.2.6.5-.1 1.5-.6 1.7-1.2.2-.6.2-1.1.2-1.2-.1-.1-.3-.2-.5-.3z"/></svg>Armar mensaje en WhatsApp</button>
+      <p class="form-note">Si huele a gas, no esperes respuesta por mensaje: seguí los pasos de <a href="#que-pasa" data-go="gas">olor a gas</a>.</p>
+    </form>
+  </div>
+</section>
+
+<section id="zona" class="zone" aria-labelledby="h-zona">
+  <div class="wrap zone-grid">
+    <div>
+      <h2 id="h-zona" class="h2 rv">Estamos en Carrodilla</h2>
+      <address class="addr rv" style="--d:1"><b>Barrio Buena Vista M-G-C-9</b>Carrodilla, Luján de Cuyo, Mendoza. CP 5507.</address>
+      <div class="zone-links rv" style="--d:2">
+        <a class="btn btn-call" href="tel:+5492612042856">Celular 261 204-2856</a>
+        <a class="btn btn-ghost" href="tel:+542614364491">Fijo 0261 436-4491</a>
+        <a class="btn btn-ghost" href="https://www.google.com/maps/search/?api=1&query=Barrio+Buena+Vista%2C+Carrodilla%2C+Luj%C3%A1n+de+Cuyo%2C+Mendoza" target="_blank" rel="noopener">Abrir en Google Maps</a>
+      </div>
+    </div>
+    <div class="map rv" style="--d:1">
+      <iframe title="Mapa de Barrio Buena Vista, Carrodilla, Luján de Cuyo" src="https://www.google.com/maps?q=Barrio+Buena+Vista,+Carrodilla,+Luj%C3%A1n+de+Cuyo,+Mendoza&z=15&output=embed" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+    </div>
+  </div>
+  <figure class="zone-photo">
+    <img src="https://images.unsplash.com/photo-1668573432550-3844a6dc9be8?w=1600&q=85&auto=format&fit=crop" alt="Cordillera de los Andes" loading="lazy" width="1600" height="1067">
+    <figcaption>Luján de Cuyo, al pie de la cordillera.</figcaption>
+  </figure>
+</section>
+
+<section id="preguntas" class="faq" aria-labelledby="h-faq">
+  <div class="wrap faq-grid">
+    <h2 id="h-faq" class="h2 rv">Preguntas frecuentes</h2>
+    <div class="rv" style="--d:1">
+      <details open><summary>¿El presupuesto se cobra?</summary><div class="ans"><p>No. Los presupuestos son sin cargo.</p></div></details>
+      <details><summary>¿Qué trabajos hacen?</summary><div class="ans"><p>Plomería y gas domiciliario: trabajos de agua y de gas en la casa. Si no sabés si lo tuyo entra, contanos qué pasa y te respondemos.</p></div></details>
+      <details><summary>¿Dónde están?</summary><div class="ans"><p>En el Barrio Buena Vista M-G-C-9, Carrodilla, Luján de Cuyo, Mendoza (CP 5507).</p></div></details>
+      <details><summary>¿Cómo los contacto?</summary><div class="ans"><p>Al celular <a href="tel:+5492612042856">261 204-2856</a>, por <a href="https://wa.me/5492612042856" target="_blank" rel="noopener">WhatsApp</a> al mismo número, o al teléfono fijo <a href="tel:+542614364491">0261 436-4491</a>.</p></div></details>
+      <details><summary>¿Puedo pedir el presupuesto por WhatsApp?</summary><div class="ans"><p>Sí. Usá el <a href="#pedido">formulario</a> o el botón de cada síntoma: se arma el mensaje y lo mandás desde tu celular. Una foto del problema ayuda mucho.</p></div></details>
+      <details><summary>Siento olor a gas, ¿qué hago?</summary><div class="ans"><p>Cerrá la llave de paso del gas, abrí puertas y ventanas, no prendas ni apagues luces ni uses fuego, y salí de la casa. Desde afuera, llamá a la línea de emergencias de tu distribuidora de gas (figura en la factura). Si hay riesgo inmediato, llamá al 911.</p><p>Cuando todo esté controlado, escribinos para revisar la instalación.</p></div></details>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer aria-labelledby="h-foot">
+  <div class="wrap">
+    <div class="foot-cta">
+      <div>
+        <h2 id="h-foot" class="h2" style="max-width:13ch;margin-bottom:16px">¿Problemas con agua o gas?</h2>
+        <p>Llamanos o escribinos. El presupuesto es sin cargo.</p>
+      </div>
+      <div class="row">
+        <a class="btn btn-call" href="tel:+5492612042856">Llamar al 261 204-2856</a>
+        <a class="btn btn-wa" href="https://wa.me/5492612042856?text=Hola%2C%20vi%20la%20web.%20Quiero%20pedir%20un%20presupuesto%20sin%20cargo." target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm0 18.2a8.2 8.2 0 0 1-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.3-.4.2-.4.7-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.7 11.8 11.8 0 0 0 4.5 4c1.7.7 2.3.8 3.2.6.5-.1 1.5-.6 1.7-1.2.2-.6.2-1.1.2-1.2-.1-.1-.3-.2-.5-.3z"/></svg>WhatsApp</a>
+        <a class="btn btn-ghost" href="tel:+542614364491">Fijo 0261 436-4491</a>
+      </div>
+    </div>
+    <svg class="foot-ridge" viewBox="0 0 1440 90" aria-hidden="true" preserveAspectRatio="none"><path d="M0 80 L90 58 L150 66 L230 34 L300 50 L380 16 L430 28 L520 4 L585 30 L640 22 L720 2 L790 28 L860 20 L930 44 L1010 26 L1080 48 L1160 32 L1240 56 L1320 42 L1440 64" fill="none" stroke="#B0602C" stroke-width="3" stroke-linejoin="round" vector-effect="non-scaling-stroke"/></svg>
+    <p class="bigname" aria-hidden="true">Montiveros</p>
+    <div class="foot-meta">
+      <p>Montiveros, plomero y gasista.<br>Barrio Buena Vista M-G-C-9, Carrodilla, Luján de Cuyo, Mendoza.</p>
+      <p>Celular y WhatsApp <a href="tel:+5492612042856">261 204-2856</a><br>Fijo <a href="tel:+542614364491">0261 436-4491</a></p>
+      <p>Rediseño de ejemplo, no oficial. Fotos ilustrativas de Unsplash (no son trabajos propios).</p>
+    </div>
+  </div>
+</footer>
+
+<nav class="dock" aria-label="Contacto rápido">
+  <a class="btn btn-call" href="tel:+5492612042856"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2c.3-.3.7-.4 1-.2 1.1.4 2.3.6 3.6.6.6 0 1 .4 1 1V20c0 .6-.4 1-1 1A17 17 0 0 1 3 4c0-.6.4-1 1-1h3.5c.6 0 1 .4 1 1 0 1.3.2 2.5.6 3.6.1.3 0 .7-.2 1l-2.3 2.2z"/></svg>Llamar</a>
+  <a class="btn btn-wa" href="https://wa.me/5492612042856?text=Hola%2C%20vi%20la%20web.%20Quiero%20pedir%20un%20presupuesto%20sin%20cargo." target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm0 18.2a8.2 8.2 0 0 1-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.3-.4.2-.4.7-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.7 11.8 11.8 0 0 0 4.5 4c1.7.7 2.3.8 3.2.6.5-.1 1.5-.6 1.7-1.2.2-.6.2-1.1.2-1.2-.1-.1-.3-.2-.5-.3z"/></svg>WhatsApp</a>
+</nav>
+
+<script>
+(function(){
+  var d=document; d.documentElement.classList.add('js');
+  var WA='https://wa.me/5492612042856?text=';
+  var waIcon='<svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm0 18.2a8.2 8.2 0 0 1-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.3-.4.2-.4.7-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.7 11.8 11.8 0 0 0 4.5 4c1.7.7 2.3.8 3.2.6.5-.1 1.5-.6 1.7-1.2.2-.6.2-1.1.2-1.2-.1-.1-.3-.2-.5-.3z"/></svg>';
+
+  /* bar */
+  var bar=d.getElementById('bar');
+  addEventListener('scroll',function(){bar.classList.toggle('scrolled',scrollY>10)},{passive:true});
+
+  /* symptoms */
+  var S={
+    perdida:{t:'Pérdida de agua',s:'Mientras tanto, para que no se haga más grande:',steps:[
+      'Cerrá la llave de paso general del agua. Suele estar cerca del medidor, de la entrada o del tanque.',
+      'Si el agua llega cerca de enchufes o artefactos eléctricos, no los toques.',
+      'Poné un balde o trapos para que no se extienda.',
+      'Sacá una foto de dónde sale el agua: ayuda a presupuestar.'],w:'una pérdida de agua'},
+    canilla:{t:'Canilla que gotea',s:'No es urgente, pero gasta agua. Mientras tanto:',steps:[
+      'Cerrá la canilla con firmeza, sin forzarla.',
+      'Si sigue goteando, cerrá la llavecita de paso de abajo de la mesada, si tiene, o la general.',
+      'Mandanos una foto de la canilla: así vemos qué repuesto lleva.'],w:'una canilla que gotea'},
+    tapado:{t:'Caño tapado',s:'Mientras tanto, para no empeorarlo:',steps:[
+      'Dejá de usar esa pileta, ducha o inodoro.',
+      'No eches ácidos ni mezcles productos químicos: son peligrosos y pueden dañar el caño.',
+      'Si la rejilla tiene restos a la vista, sacalos con guantes.',
+      'Fijate si se tapa un solo desagüe o varios y contanos desde cuándo.'],w:'un caño tapado'},
+    calefon:{t:'Calefón o termotanque que no enciende',s:'Mientras tanto, sin desarmar nada:',steps:[
+      'Fijate si la cocina tiene gas. Si nada de la casa tiene, puede ser el suministro.',
+      'Probá encenderlo como indica su manual. Si no prende, dejalo apagado y cerrá la llave de gas del artefacto.',
+      'No lo desarmes ni toques el conducto de salida de gases.',
+      'Si sentís olor a gas, seguí los pasos de “Olor a gas”.',
+      'Anotá la marca y el modelo para el presupuesto.'],w:'un calefón o termotanque que no enciende'},
+    gas:{t:'Olor a gas',alert:true,s:'Primero tu seguridad. Hacé esto ahora:',steps:[
+      'Cerrá la llave de paso del gas (la general o la del medidor).',
+      'Abrí puertas y ventanas para ventilar.',
+      'No prendas ni apagues luces ni aparatos eléctricos. No uses fósforos, encendedores ni hornallas.',
+      'Salí de la casa con todos y, desde afuera, llamá a la línea de emergencias de tu distribuidora de gas (figura en la factura). Si hay riesgo inmediato, llamá al 911.'],
+      note:'Cuando la situación esté controlada, pedinos la revisión de la instalación. Este mensaje no reemplaza a la emergencia.',w:'olor a gas (ya cerré la llave y ventilé) y quiero que revisen la instalación'},
+    presion:{t:'Poca presión de agua',s:'Antes de llamar, fijate esto:',steps:[
+      'Mirá si pasa en todas las canillas o en una sola.',
+      'Si es una sola, desenroscá el pico (aireador) y enjuagalo: a veces junta sarro.',
+      'Si es en toda la casa, revisá que la llave de paso esté abierta del todo y que el tanque tenga agua, sin subirte si no es seguro.',
+      'Preguntá a un vecino si le pasa lo mismo: puede ser la red.'],w:'poca presión de agua'}
+  };
+  var HS={perdida:[507.6,339.4],canilla:[385.4,233.1],tapado:[270.6,435.4],calefon:[535.6,289.2],gas:[578.2,410.8],presion:[300,44.4]};
+  var NS='http://www.w3.org/2000/svg', hsG=d.getElementById('hotspots'), hsEls={};
+  Object.keys(HS).forEach(function(k){
+    var g=d.createElementNS(NS,'g'); g.setAttribute('class','hs'+(S[k].alert?' alert':'')); g.setAttribute('tabindex','0'); g.setAttribute('role','button'); g.setAttribute('aria-label',S[k].t);
+    g.setAttribute('transform','translate('+HS[k][0]+' '+HS[k][1]+')');
+    g.innerHTML='<circle class="halo" r="16"/><circle class="ring" r="13"/><circle class="core" r="4.5"/>';
+    g.addEventListener('click',function(){pick(k,true)});
+    g.addEventListener('keydown',function(e){if(e.key==='Enter'||e.key===' '){e.preventDefault();pick(k,true)}});
+    hsG.appendChild(g); hsEls[k]=g;
+  });
+  var chips=[].slice.call(d.querySelectorAll('.chip')), adv=d.getElementById('advice');
+  function esc(s){return s.replace(/[&<>"]/g,function(c){return{'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]})}
+  function pick(k,scroll){
+    var o=S[k];
+    chips.forEach(function(c){c.setAttribute('aria-pressed',c.dataset.k===k?'true':'false')});
+    Object.keys(hsEls).forEach(function(h){hsEls[h].classList.toggle('on',h===k)});
+    var msg='Hola, vi la web. En casa tengo '+o.w+'. ¿Me pasan un presupuesto sin cargo? Estoy en: ';
+    adv.className='advice'+(o.alert?' is-alert':'');
+    adv.innerHTML='<div class="advice-in"><h3>'+esc(o.t)+'</h3><p class="sub">'+esc(o.s)+'</p><ol>'+o.steps.map(function(s){return '<li>'+esc(s)+'</li>'}).join('')+'</ol>'+
+      '<a class="btn btn-wa" target="_blank" rel="noopener" href="'+WA+encodeURIComponent(msg)+'">'+waIcon+(o.alert?'Pedir revisión por WhatsApp':'Pedir presupuesto sin cargo')+'</a>'+
+      (o.note?'<p class="note">'+esc(o.note)+'</p>':'<p class="note">Son pasos simples para mientras tanto. Si no te animás, no hagas nada y escribinos.</p>')+'</div>';
+    if(scroll && innerWidth<1000){var r=adv.getBoundingClientRect(); if(r.top>innerHeight*.7||r.top<0){scrollTo({top:scrollY+r.top-90,behavior:matchMedia('(prefers-reduced-motion: reduce)').matches?'auto':'smooth'})}}
+  }
+  chips.forEach(function(c){c.addEventListener('click',function(){pick(c.dataset.k,true)})});
+  [].forEach.call(d.querySelectorAll('[data-go]'),function(a){a.addEventListener('click',function(){pick(a.dataset.go,false)})});
+
+  /* form -> WhatsApp */
+  var f=d.getElementById('form'), err=d.getElementById('form-err');
+  f.addEventListener('submit',function(e){
+    e.preventDefault();
+    var n=f.nombre.value.trim(), z=f.zona.value.trim(), t=f.querySelector('input[name=tipo]:checked').value, det=f.detalle.value.trim();
+    if(!det){err.textContent='Contanos en una línea qué está pasando para poder armar el mensaje.'; f.detalle.focus(); return;}
+    err.textContent='';
+    var m='Hola, '+(n?'soy '+n+'. ':'')+'Vi la web y quiero pedir un presupuesto sin cargo.\nTipo: '+t+'.\nQué pasa: '+det+(z?'\nZona: '+z:'')+'.';
+    window.open(WA+encodeURIComponent(m),'_blank','noopener');
+  });
+
+  /* reveal + plan draw */
+  var rv=[].slice.call(d.querySelectorAll('.rv')), plan=d.getElementById('plan');
+  if('IntersectionObserver' in window){
+    var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add(e.target===plan?'drawn':'in');io.unobserve(e.target)}})},{rootMargin:'0px 0px -8% 0px',threshold:.08});
+    rv.forEach(function(el){io.observe(el)}); io.observe(plan);
+  } else { rv.forEach(function(el){el.classList.add('in')}); plan.classList.add('drawn'); }
+})();
+</script>
+</body>
+</html>

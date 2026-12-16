@@ -1,0 +1,688 @@
+<!doctype html>
+<html lang="es-AR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Parque Saavedra Fletes | Fletes y mudanzas en La Plata, a la Costa y al interior</title>
+<meta name="description" content="Mudanzas, fletes y minifletes en La Plata y alrededores con Ford Transit + tráiler. Instrumentos y sonido para bandas, motos, cuatriciclos y bicis. Viajes a la Costa Atlántica e interior todos los días, incluso domingos y feriados. WhatsApp 221 544-2221.">
+<meta name="theme-color" content="#0C2B20">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="preconnect" href="https://images.unsplash.com">
+<link href="https://fonts.googleapis.com/css2?family=Big+Shoulders+Display:wght@600;800;900&family=Instrument+Sans:wght@400;500;600;700&family=JetBrains+Mono:wght@500;700&display=swap" rel="stylesheet">
+<style>
+:root{
+  --hondo:#0C2B20;      /* verde platense oscuro */
+  --hondo-2:#123827;
+  --parque:#2E7A45;     /* verde del parque */
+  --parque-claro:#9CCB8A;
+  --hueso:#F1EDE2;
+  --hueso-2:#E4DED0;
+  --coral:#FF6B57;
+  --coral-2:#FF8573;
+  --asfalto:#1B2320;
+  --tinta:#0A1F17;
+  --m:20px;
+  --ease:cubic-bezier(.16,1,.3,1);
+  --display:"Big Shoulders Display",Impact,"Arial Narrow",sans-serif;
+  --text:"Instrument Sans",system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;
+  --mono:"JetBrains Mono",ui-monospace,Menlo,Consolas,monospace;
+}
+@media (min-width:900px){:root{--m:44px}}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%;overflow-x:clip;scroll-behavior:smooth;scroll-padding-top:70px}
+body{margin:0;background:var(--hueso);color:var(--tinta);font-family:var(--text);font-size:17px;line-height:1.55;overflow-x:clip;-webkit-font-smoothing:antialiased}
+img{display:block;max-width:100%}
+a{color:inherit}
+button,input,select,textarea{font:inherit;color:inherit}
+:focus-visible{outline:3px solid var(--coral);outline-offset:3px}
+::selection{background:var(--coral);color:var(--tinta)}
+.wrap{max-width:1360px;margin:0 auto;padding:0 var(--m)}
+.mono{font-family:var(--mono);font-weight:500;letter-spacing:0;font-variant-numeric:tabular-nums}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+
+/* tipos */
+.disp{font-family:var(--display);font-weight:900;text-transform:uppercase;line-height:.84;letter-spacing:-.01em;margin:0}
+.h2{font-family:var(--display);font-weight:900;text-transform:uppercase;font-size:clamp(52px,14vw,136px);line-height:.86;letter-spacing:-.005em;margin:0}
+.lead{font-size:clamp(18px,4.8vw,22px);line-height:1.45;margin:0;max-width:40ch}
+.h2+.lead{margin-top:20px}
+@media (min-width:1000px){.h2{font-size:clamp(64px,7.2vw,108px)}.gira-head .h2,.t-head .h2,.pasos .h2{font-size:clamp(80px,9.4vw,136px)}}
+
+/* franja demo + barra */
+.demo{background:var(--tinta);color:var(--hueso);font-size:13px;text-align:center;padding:6px var(--m)}
+.bar{position:sticky;top:0;z-index:50;background:var(--hondo);color:var(--hueso);transition:background .3s}
+.bar .wrap{display:flex;align-items:center;justify-content:space-between;gap:14px;height:60px}
+.logo{display:flex;flex-direction:column;text-decoration:none;line-height:1}
+.logo b{font-family:var(--display);font-weight:900;font-size:24px;text-transform:uppercase;letter-spacing:.01em}
+.logo span{font-size:12.5px;color:var(--parque-claro);margin-top:3px}
+.nav{display:none;gap:26px;font-size:15.5px;font-weight:500}
+.nav a{text-decoration:none;position:relative;padding:4px 0}
+.nav a::after{content:"";position:absolute;left:0;right:0;bottom:0;height:2px;background:var(--coral);transform:scaleX(0);transform-origin:left;transition:transform .3s var(--ease)}
+.nav a:hover::after{transform:scaleX(1)}
+@media (min-width:1020px){.nav{display:flex}}
+
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;text-decoration:none;border:0;cursor:pointer;font-weight:700;font-size:17px;padding:14px 20px;border-radius:999px;transition:transform .18s var(--ease),background .2s,color .2s}
+.btn:active{transform:scale(.96)}
+.btn svg{width:20px;height:20px;flex:none}
+.btn-coral{background:var(--coral);color:var(--tinta)}
+.btn-coral:hover{background:var(--coral-2)}
+.btn-hueso{background:var(--hueso);color:var(--hondo)}
+.btn-hueso:hover{background:#fff}
+.btn-line{background:transparent;color:inherit;box-shadow:inset 0 0 0 2px currentColor}
+.btn-line:hover{background:var(--hueso);color:var(--hondo)}
+.bar .btn{padding:9px 14px;font-size:15px}
+.bar .btn .long{display:none}
+@media (min-width:520px){.bar .btn .long{display:inline}}
+
+/* HERO: afiche de gira */
+.hero{background:var(--hondo);color:var(--hueso);position:relative;overflow:hidden}
+.hero-grid{display:grid;gap:30px;padding-top:26px;padding-bottom:40px}
+.hero h1{font-size:clamp(66px,19.5vw,156px);margin-left:-.03em}
+.hero h1 .l2{color:var(--parque-claro)}
+.zone{font-family:var(--mono);font-size:14px;color:var(--parque-claro);margin:0 0 14px}
+.hero .lead{margin-top:22px;color:var(--hueso)}
+.ctas{display:flex;flex-wrap:wrap;gap:12px;margin-top:28px;align-items:center}
+.ctas .btn-coral{font-size:clamp(19px,5.2vw,22px);padding:19px 26px;font-weight:700}
+.nocost{font-size:15px;color:var(--parque-claro);margin:12px 0 0}
+.poster{position:relative}
+.photo{position:relative;background:var(--parque);overflow:hidden}
+.photo img{width:100%;height:100%;object-fit:cover;filter:grayscale(1) contrast(1.15) brightness(1.05);mix-blend-mode:luminosity}
+.poster .photo{aspect-ratio:4/5;max-height:72vh;width:100%}
+.poster .photo img{transform:scale(1.08);transition:transform 1.6s var(--ease)}
+.poster .photo.in img{transform:scale(1)}
+@media (min-width:1000px){
+  .hero-grid{grid-template-columns:1.35fr .8fr;gap:52px;align-items:center;padding-top:40px;padding-bottom:72px}
+  .poster .photo{max-height:600px}
+  .poster .photo{aspect-ratio:4/5}
+}
+
+/* ticket */
+.ticket{--c:var(--hueso);position:relative;background:var(--c);color:var(--hondo);display:grid;grid-template-columns:1fr auto;max-width:400px;margin:-70px 0 0 auto;width:calc(100% - 28px);z-index:2;
+  -webkit-mask:radial-gradient(circle 11px at calc(100% - 92px) 0,#0000 98%,#000) top/100% 51% no-repeat,radial-gradient(circle 11px at calc(100% - 92px) 100%,#0000 98%,#000) bottom/100% 51% no-repeat;
+          mask:radial-gradient(circle 11px at calc(100% - 92px) 0,#0000 98%,#000) top/100% 51% no-repeat,radial-gradient(circle 11px at calc(100% - 92px) 100%,#0000 98%,#000) bottom/100% 51% no-repeat;
+  transform:rotate(-2deg)}
+.ticket .main{padding:16px 18px 16px}
+.ticket .stub{width:92px;padding:16px 10px;border-left:2px dashed var(--hondo);display:flex;flex-direction:column;justify-content:center;align-items:center;text-align:center}
+.ticket .stub b{font-family:var(--display);font-weight:900;font-size:30px;line-height:.9}
+.ticket .stub small{font-family:var(--mono);font-size:10.5px;line-height:1.25;margin-top:6px}
+.ticket .t-title{font-family:var(--display);font-weight:900;font-size:27px;line-height:.95;text-transform:uppercase;margin:0 0 8px}
+.ticket dl{margin:0;display:grid;grid-template-columns:auto 1fr;gap:3px 10px;font-family:var(--mono);font-size:12.5px;line-height:1.35}
+.ticket dt{color:var(--parque)}
+.ticket dd{margin:0;font-weight:700}
+
+/* ruta */
+.ruta{background:var(--asfalto);color:var(--hueso);position:relative;overflow:hidden}
+.ruta .lane{height:10px;position:relative;margin:0}
+.ruta .lane::before{content:"";position:absolute;inset:0;background:repeating-linear-gradient(90deg,var(--coral) 0 46px,transparent 46px 86px);animation:road 1.6s linear infinite}
+@keyframes road{to{transform:translateX(-86px)}}
+.ruta .lane{overflow:hidden}
+.stops{display:flex;gap:10px 0;justify-content:space-between;flex-wrap:wrap;list-style:none;margin:0;padding:16px var(--m);font-family:var(--mono);font-size:13px;max-width:1360px;margin:0 auto}
+.stops li{display:flex;align-items:center;gap:8px;white-space:nowrap;padding-right:14px}
+.stops li::before{content:"";width:10px;height:10px;border-radius:50%;background:var(--hueso);box-shadow:0 0 0 3px var(--asfalto),0 0 0 5px var(--parque-claro);flex:none}
+.stops li:first-child::before{background:var(--coral)}
+.ruta .edge{height:4px;background:var(--hueso);opacity:.9}
+
+section{position:relative}
+.sec{padding:96px 0}
+@media (min-width:900px){.sec{padding:150px 0}}
+
+/* GIRA / servicios */
+.gira-head{display:grid;gap:18px;margin-bottom:44px}
+@media (min-width:900px){.gira-head{grid-template-columns:1.1fr 1fr;align-items:end;gap:60px}}
+.dates{list-style:none;margin:0;padding:0}
+.date{display:grid;grid-template-columns:1fr;gap:6px;padding:22px 0;background:linear-gradient(var(--hondo),var(--hondo)) bottom/100% 2px no-repeat}
+.date:first-child{background:linear-gradient(var(--hondo),var(--hondo)) top/100% 2px no-repeat,linear-gradient(var(--hondo),var(--hondo)) bottom/100% 2px no-repeat}
+.date .when{font-family:var(--mono);font-size:13px;color:var(--parque);font-weight:700}
+.date h3{font-family:var(--display);font-weight:800;text-transform:uppercase;font-size:clamp(36px,9.6vw,72px);line-height:.9;margin:0;transition:transform .35s var(--ease),color .25s}
+.date p{margin:0;max-width:52ch}
+.date:hover h3{transform:translateX(10px);color:var(--parque)}
+@media (min-width:900px){
+  .date{grid-template-columns:220px 1.2fr 1fr;align-items:center;gap:30px;padding:26px 0}
+}
+.date .tag{display:inline-block;background:var(--coral);color:var(--tinta);font-family:var(--mono);font-size:12px;font-weight:700;padding:3px 8px;border-radius:999px;margin-left:6px;vertical-align:middle}
+
+/* BANDAS */
+.bandas{background:var(--tinta);color:var(--hueso)}
+.bandas-grid{display:grid;gap:36px}
+.bandas .photo{aspect-ratio:3/2}
+.bandas .photo.tall{aspect-ratio:4/5}
+.bandas .pics{display:grid;grid-template-columns:1.3fr 1fr;gap:12px;align-items:end}
+.setlist{list-style:none;margin:28px 0 0;padding:0;font-family:var(--mono);font-size:15px;columns:2;column-gap:24px}
+.setlist li{padding:7px 0;break-inside:avoid;display:flex;gap:10px}
+.setlist li::before{content:"♪";color:var(--coral);font-family:var(--text)}
+.bandas .lead{color:#d9e4da;margin-top:20px}
+@media (min-width:1000px){.bandas-grid{grid-template-columns:1fr 1fr;gap:70px;align-items:center}}
+
+/* TRANSIT */
+.transit{background:var(--hueso-2)}
+.t-head{display:grid;gap:16px;margin-bottom:34px}
+@media (min-width:1000px){.t-head{grid-template-columns:1.1fr 1fr;gap:60px;align-items:end}}
+.t-app{display:grid;gap:22px}
+@media (min-width:1000px){.t-app{grid-template-columns:1.15fr 1fr;gap:40px;align-items:start}}
+.t-view{background:var(--hondo);color:var(--hueso);padding:16px 16px 18px;border-radius:22px;position:sticky;top:68px;z-index:5}
+@media (min-width:1000px){.t-view{padding:28px;top:84px}}
+.t-svg{width:100%;height:auto;display:block;overflow:visible}
+.t-read{display:flex;flex-wrap:wrap;align-items:baseline;justify-content:space-between;gap:6px 18px;margin-top:10px}
+.t-pct{font-family:var(--display);font-weight:900;font-size:clamp(54px,15vw,104px);line-height:.85}
+.t-pct small{font-size:.45em;color:var(--parque-claro)}
+.t-num{font-family:var(--mono);font-size:13.5px;line-height:1.5;text-align:right;color:#d6e2d6}
+.t-num b{color:var(--hueso)}
+.t-msg{margin:10px 0 0;font-size:15.5px;min-height:3em;color:var(--hueso)}
+.t-msg.over{color:var(--coral-2)}
+.t-bar{height:12px;background:var(--hondo-2);border-radius:99px;overflow:hidden;margin-top:12px;position:relative}
+.t-bar i{position:absolute;inset:0;background:var(--parque-claro);transform-origin:left;transform:scaleX(0);transition:transform .5s var(--ease),background .3s}
+.t-bar.over i{background:var(--coral)}
+.groups{display:grid;gap:22px}
+.group h3{font-family:var(--display);font-weight:800;text-transform:uppercase;font-size:30px;line-height:1;margin:0 0 10px}
+.items{display:grid;grid-template-columns:repeat(auto-fill,minmax(140px,1fr));gap:8px}
+.item{display:flex;flex-direction:column;justify-content:space-between;gap:8px;min-width:0;background:var(--hueso);border-radius:14px;padding:10px 10px 10px 14px;transition:background .2s,transform .18s var(--ease)}
+.item .nm{font-weight:600;font-size:15.5px;line-height:1.2}
+.item .vol{font-family:var(--mono);font-size:12px;color:#4a5f55;white-space:nowrap}
+.item .top{display:flex;flex-direction:column;gap:2px}
+.item .ctl{display:flex;align-items:center;justify-content:flex-end;gap:6px}
+.item button{width:36px;height:36px;border-radius:50%;border:0;background:var(--hondo);color:var(--hueso);font-size:20px;line-height:1;cursor:pointer;display:grid;place-items:center;transition:transform .15s var(--ease),background .2s}
+.item button:hover{background:var(--parque)}
+.item button:active{transform:scale(.88)}
+.item button.minus{background:transparent;color:var(--hondo);box-shadow:inset 0 0 0 2px var(--hondo);display:none}
+.item .q{font-family:var(--mono);font-weight:700;min-width:18px;text-align:center;display:none}
+.item.on{background:#fff}
+.item.on .q,.item.on button.minus{display:grid}
+.item.on .q{display:block}
+.item.bump{animation:bump .28s var(--ease)}
+@keyframes bump{50%{transform:scale(1.04)}}
+.t-actions{display:flex;flex-wrap:wrap;gap:10px;margin-top:16px}
+.t-actions .btn-coral{flex:1 1 240px}
+.t-note{font-size:14px;color:#3d5249;margin:14px 0 0;max-width:62ch}
+.blk{transition:opacity .3s}
+@media (max-width:999px){
+  .t-view{border-radius:18px}
+  .t-read{margin-top:6px}
+  .t-pct{font-size:50px}
+  .t-msg{font-size:14px;min-height:0}
+  .t-view .t-actions{display:none}
+}
+@media (min-width:1000px){.t-mobile-actions{display:none}}
+
+/* COSTA */
+.costa{background:var(--parque);color:var(--hueso);overflow:hidden}
+.costa .photo{aspect-ratio:16/9;background:var(--hondo)}
+.costa-grid{display:grid;gap:34px}
+.costa .h2{color:var(--hueso)}
+.costa .lead{margin-top:20px}
+.salidas{margin-top:30px;background:var(--hondo);border-radius:18px;padding:18px 20px;font-family:var(--mono);font-size:14px}
+.salidas table{width:100%;border-collapse:collapse}
+.salidas th{text-align:left;color:var(--parque-claro);font-weight:500;padding:6px 10px 6px 0;font-size:12.5px}
+.salidas td{padding:8px 10px 8px 0;border-top:1px solid #2a5440;font-weight:700}
+.salidas td.ok{color:var(--coral-2)}
+@media (min-width:1000px){.costa-grid{grid-template-columns:1.25fr 1fr;gap:70px;align-items:center}}
+
+/* RODADOS */
+.rodados-grid{display:grid;gap:30px}
+.rodados .photo{aspect-ratio:5/4}
+.rodados ul{list-style:none;padding:0;margin:26px 0 0;display:flex;flex-wrap:wrap;gap:10px}
+.rodados li{font-family:var(--display);font-weight:800;text-transform:uppercase;font-size:30px;line-height:1;background:var(--hondo);color:var(--hueso);padding:12px 18px 10px;border-radius:999px}
+.rodados .lead{margin-top:20px}
+@media (min-width:1000px){.rodados-grid{grid-template-columns:1fr 1.15fr;gap:70px;align-items:center}}
+
+/* PASOS: mojones */
+.pasos{background:var(--hondo);color:var(--hueso)}
+.pasos ol{list-style:none;margin:46px 0 0;padding:0;display:grid;gap:22px;counter-reset:km}
+.pasos li{display:grid;grid-template-columns:78px 1fr;gap:18px;align-items:start}
+.mojon{width:78px;height:96px;background:var(--hueso);color:var(--tinta);border-radius:38px 38px 6px 6px;display:flex;flex-direction:column;align-items:center;justify-content:center;font-family:var(--mono);font-size:11px;font-weight:700;position:relative}
+.mojon{padding-top:16px}
+.mojon::after{content:"";position:absolute;left:12px;right:12px;top:12px;height:8px;background:var(--coral);border-radius:3px}
+.mojon b{font-family:var(--display);font-size:40px;line-height:.9;font-weight:900;margin-top:4px}
+.pasos h3{font-family:var(--display);font-weight:800;text-transform:uppercase;font-size:34px;line-height:.95;margin:4px 0 8px}
+.pasos p{margin:0;color:#d9e4da;max-width:46ch}
+@media (min-width:900px){
+  .pasos ol{grid-template-columns:repeat(4,1fr);gap:34px;position:relative}
+  .pasos ol::before{content:"";position:absolute;left:0;right:0;top:88px;height:4px;background:repeating-linear-gradient(90deg,var(--parque-claro) 0 18px,transparent 18px 32px);opacity:.5}
+  .pasos li{grid-template-columns:1fr;gap:16px}
+}
+
+/* FAQ */
+.faq-grid{display:grid;gap:30px}
+@media (min-width:1000px){.faq-grid{grid-template-columns:.8fr 1.2fr;gap:70px}}
+.faq details{background:var(--hueso-2);border-radius:16px;margin-bottom:10px;transition:background .2s}
+.faq details[open]{background:#fff}
+.faq summary{cursor:pointer;list-style:none;padding:18px 54px 18px 20px;font-weight:700;font-size:18px;position:relative;line-height:1.3}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary::after{content:"+";position:absolute;right:18px;top:50%;transform:translateY(-50%);width:28px;height:28px;border-radius:50%;background:var(--hondo);color:var(--hueso);display:grid;place-items:center;font-size:20px;font-weight:500;transition:transform .3s var(--ease),background .2s}
+.faq details[open] summary::after{transform:translateY(-50%) rotate(45deg);background:var(--coral);color:var(--tinta)}
+.faq details p{margin:0;padding:0 20px 20px;max-width:62ch}
+
+/* FORM */
+.form-sec{background:var(--parque);color:var(--hueso)}
+.form-grid{display:grid;gap:34px}
+@media (min-width:1000px){.form-grid{grid-template-columns:.9fr 1.1fr;gap:70px;align-items:start}}
+.form{background:var(--hueso);color:var(--tinta);border-radius:22px;padding:22px;display:grid;gap:14px}
+@media (min-width:600px){.form{grid-template-columns:1fr 1fr;padding:30px}.form .full{grid-column:1/-1}}
+.form label{display:grid;gap:6px;font-weight:600;font-size:15px}
+.form input,.form select,.form textarea{width:100%;border:2px solid #c9c2b1;background:#fff;border-radius:12px;padding:12px 14px;font-size:16px;transition:border-color .2s}
+.form input:focus,.form select:focus,.form textarea:focus{outline:none;border-color:var(--parque)}
+.form textarea{min-height:120px;resize:vertical}
+.form .btn{width:100%}
+.form small{font-size:13.5px;color:#4a5f55}
+.contact-list{list-style:none;padding:0;margin:28px 0 0;display:grid;gap:10px;font-size:17px}
+.contact-list a{text-decoration:none;font-weight:700;border-bottom:2px solid var(--coral)}
+.contact-list span{font-family:var(--mono);font-size:13px;color:var(--parque-claro);display:block}
+
+/* FOOTER */
+footer{background:var(--tinta);color:var(--hueso);padding:70px 0 120px;overflow:hidden}
+.big-name{font-family:var(--display);font-weight:900;text-transform:uppercase;font-size:21vw;line-height:.82;margin:0 0 40px;letter-spacing:-.01em;white-space:nowrap}
+.big-name span{color:var(--parque-claro);display:block}
+@media (min-width:700px){.big-name{font-size:min(11.2vw,172px)}.big-name span{display:inline}}
+.foot-grid{display:grid;gap:22px;font-size:15px;color:#cfd9d1}
+.foot-grid a{color:var(--hueso)}
+@media (min-width:900px){.foot-grid{grid-template-columns:repeat(3,1fr)}footer{padding-bottom:70px}}
+.foot-note{font-size:13px;color:#8fa198;margin-top:34px}
+
+/* DOCK celular */
+.dock{position:fixed;left:0;right:0;bottom:0;z-index:60;padding:10px 12px calc(10px + env(safe-area-inset-bottom));background:var(--hondo);display:flex;gap:8px;transform:translateY(110%);transition:transform .4s var(--ease)}
+.dock.show{transform:none}
+.dock .btn{flex:1;padding:14px 12px;font-size:16px}
+.dock .btn-line{flex:0 0 auto;color:var(--hueso)}
+@media (min-width:900px){.dock{display:none}}
+
+/* entradas */
+.js .rv{opacity:0;transform:translateY(24px);transition:opacity .7s var(--ease),transform .8s var(--ease);transition-delay:var(--d,0ms)}
+.js .rv.in{opacity:1;transform:none}
+.hero h1 .ln{display:block;overflow:hidden}
+.js .hero h1 .ln>span{display:block;transform:translateY(105%);transition:transform .9s var(--ease);transition-delay:var(--d,0ms)}
+.js .hero.ready h1 .ln>span{transform:none}
+@media (prefers-reduced-motion:reduce){
+  *,*::before,*::after{animation:none!important;transition-duration:.01ms!important}
+  .js .rv{opacity:1;transform:none}
+  .js .hero h1 .ln>span{transform:none}
+  .poster .photo img{transform:none}
+}
+</style>
+</head>
+<body>
+<div class="demo">Rediseño de ejemplo, no oficial.</div>
+
+<header class="bar">
+  <div class="wrap">
+    <a class="logo" href="#top" aria-label="Parque Saavedra Fletes, inicio"><b>Parque Saavedra</b><span>Fletes · La Plata y alrededores</span></a>
+    <nav class="nav" aria-label="Secciones">
+      <a href="#servicios">Servicios</a>
+      <a href="#bandas">Bandas</a>
+      <a href="#transit">¿Entra en la Transit?</a>
+      <a href="#costa">Costa e interior</a>
+      <a href="#presupuesto">Presupuesto</a>
+    </nav>
+    <a class="btn btn-coral" href="https://wa.me/5492215442221?text=Hola%2C%20quiero%20pedir%20un%20presupuesto%20de%20flete." target="_blank" rel="noopener">
+      <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm0 18.2a8.2 8.2 0 0 1-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2Zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.3-.4.3-.4.8-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.8 11.9 11.9 0 0 0 4.6 4c1.7.7 2.4.8 3.2.7.5-.1 1.5-.6 1.7-1.2.2-.6.2-1.1.2-1.2-.1-.1-.2-.2-.5-.3Z"/></svg>
+      <span><span class="long">WhatsApp </span>221 544-2221</span>
+    </a>
+  </div>
+</header>
+
+<main id="top">
+<!-- HERO -->
+<section class="hero" aria-labelledby="h1">
+  <div class="wrap hero-grid">
+    <div>
+      <p class="zone">La Plata y alrededores &nbsp;/&nbsp; Costa Atlántica &nbsp;/&nbsp; interior del país</p>
+      <h1 id="h1" class="disp"><span class="ln"><span>Fletes y</span></span><span class="ln"><span style="--d:90ms">mudanzas</span></span><span class="ln l2"><span style="--d:180ms">en La Plata</span></span></h1>
+      <p class="lead">Mudanzas, fletes y minifletes con una Ford Transit y tráiler. Llevamos muebles, la banda con sus equipos, motos y bicis. Y viajamos a la Costa y al interior todos los días, domingos y feriados también.</p>
+      <div class="ctas">
+        <a class="btn btn-coral" href="https://wa.me/5492215442221?text=Hola%2C%20quiero%20pedir%20un%20presupuesto%20de%20flete." target="_blank" rel="noopener">
+          <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm0 18.2a8.2 8.2 0 0 1-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2Zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.3-.4.3-.4.8-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.8 11.9 11.9 0 0 0 4.6 4c1.7.7 2.4.8 3.2.7.5-.1 1.5-.6 1.7-1.2.2-.6.2-1.1.2-1.2-.1-.1-.2-.2-.5-.3Z"/></svg>
+          Pedir presupuesto por WhatsApp
+        </a>
+        <a class="btn btn-line" href="#transit">¿Entra en la Transit?</a>
+      </div>
+      <p class="nocost">Presupuesto sin cargo y sin compromiso.</p>
+    </div>
+    <div class="poster rv" style="--d:200ms">
+      <div class="photo" id="heroPhoto">
+        <img src="https://images.unsplash.com/photo-1443242977742-25943754d269?w=1600&q=85&auto=format&fit=crop" alt="Camino de tierra entre pastizales bajo el cielo abierto" width="1600" height="1063" fetchpriority="high">
+      </div>
+      <div class="ticket" aria-label="Datos de la camioneta">
+        <div class="main">
+          <p class="t-title">Ford Transit<br>+ tráiler</p>
+          <dl>
+            <dt>Furgón</dt><dd>largo, techo semielevado</dd>
+            <dt>Carga</dt><dd>1,60 × 1,60 × 3,30 m</dd>
+            <dt>Salidas</dt><dd>todos los días</dd>
+          </dl>
+        </div>
+        <div class="stub"><b>DOM</b><b>+FER</b><small>también<br>se viaja</small></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<div class="ruta" aria-hidden="true">
+  <div class="edge"></div>
+  <ol class="stops"><li>La Plata</li><li>Alrededores</li><li>Costa Atlántica</li><li>Interior del país</li></ol>
+  <div class="lane"></div>
+  <div style="height:14px"></div>
+</div>
+
+<!-- SERVICIOS como fechas de gira -->
+<section class="sec" id="servicios" aria-labelledby="h-serv">
+  <div class="wrap">
+    <div class="gira-head">
+      <h2 id="h-serv" class="h2 rv">La gira de siempre</h2>
+      <p class="lead rv" style="--d:80ms">Todo lo que hace Parque Saavedra Fletes, en una sola lista. Si no sabés en cuál entra lo tuyo, mandalo igual por WhatsApp.</p>
+    </div>
+    <ol class="dates">
+      <li class="date rv"><span class="when">La Plata y alrededores</span><h3>Mudanzas</h3><p>Casa, departamento o lo que haya que mover: muebles, electrodomésticos y cajas en un furgón cerrado.</p></li>
+      <li class="date rv"><span class="when">La Plata y alrededores</span><h3>Fletes y minifletes</h3><p>Desde un mueble suelto hasta la carga completa de la Transit, con tráiler si hace falta.</p></li>
+      <li class="date rv"><span class="when">Para bandas</span><h3>Instrumentos y sonido</h3><p>Traslado de instrumentos musicales y equipos de sonido. Ver <a href="#bandas">bandas</a>.</p></li>
+      <li class="date rv"><span class="when">Todos los días</span><h3>Costa Atlántica</h3><p>Viajes a la Costa todos los días, incluso domingos y feriados. <span class="tag">DOM + FER</span></p></li>
+      <li class="date rv"><span class="when">Todos los días</span><h3>Interior del país</h3><p>Viajes al interior, también domingos y feriados.</p></li>
+      <li class="date rv"><span class="when">Vehículos chicos</span><h3>Motos, cuatris y bicis</h3><p>Llevamos motos, cuatriciclos y bicicletas, solos o junto con el resto de la carga.</p></li>
+    </ol>
+  </div>
+</section>
+
+<!-- BANDAS -->
+<section class="sec bandas" id="bandas" aria-labelledby="h-band">
+  <div class="wrap bandas-grid">
+    <div class="pics">
+      <div class="photo rv"><img loading="lazy" src="https://images.unsplash.com/photo-1600779547877-be592ef5aad3?w=1600&q=85&auto=format&fit=crop" alt="Instrumentos y micrófonos sobre un escenario" width="1600" height="1067"></div>
+      <div class="photo tall rv" style="--d:90ms"><img loading="lazy" src="https://images.unsplash.com/photo-1461784121038-f088ca1e7714?w=1600&q=85&auto=format&fit=crop" alt="Batería armada, vista de cerca" width="1600" height="1067"></div>
+    </div>
+    <div>
+      <h2 id="h-band" class="h2 rv">La banda viaja con su sonido</h2>
+      <p class="lead rv" style="--d:80ms">Traslado de instrumentos musicales y equipos de sonido para bandas, en La Plata, a la Costa o al interior. Furgón largo con techo semielevado: los equipos viajan a cubierto.</p>
+      <ul class="setlist rv" style="--d:160ms" aria-label="Qué se puede llevar">
+        <li>Batería</li><li>Amplificadores</li><li>Cabezales y cajas</li><li>Bafles</li><li>Consolas</li><li>Teclados</li><li>Fundas y estuches</li><li>Racks y cables</li>
+      </ul>
+      <div class="ctas rv" style="--d:220ms">
+        <a class="btn btn-coral" href="#transit" data-preset="banda">Cargar el backline en la Transit</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- TRANSIT -->
+<section class="sec transit" id="transit" aria-labelledby="h-tr">
+  <div class="wrap">
+    <div class="t-head">
+      <h2 id="h-tr" class="h2 rv">¿Entra en la Transit?</h2>
+      <p class="lead rv" style="--d:80ms">Sumá lo que tenés que llevar y mirá cómo se llena la caja de carga real: 1,60 m de alto, 1,60 m de ancho y 3,30 m de largo. Después mandá la lista por WhatsApp.</p>
+    </div>
+    <div class="t-app">
+      <div class="t-view" aria-live="polite">
+        <svg class="t-svg" viewBox="0 0 760 270" role="img" aria-labelledby="t-svg-title">
+          <title id="t-svg-title">Vista lateral de la Ford Transit con la caja de carga llenándose según lo elegido</title>
+          <!-- tráiler (aparece si se pasa) -->
+          <g id="trailer" style="opacity:.0;transition:opacity .4s">
+            <rect x="20" y="118" width="150" height="104" rx="6" fill="none" stroke="#9CCB8A" stroke-width="3" stroke-dasharray="8 6"/>
+            <line x1="170" y1="206" x2="214" y2="206" stroke="#9CCB8A" stroke-width="4"/>
+            <circle cx="95" cy="232" r="17" fill="#0A1F17" stroke="#9CCB8A" stroke-width="3"/>
+            <g id="trailerFill"></g>
+            <text x="95" y="110" text-anchor="middle" font-family="JetBrains Mono, monospace" font-size="13" fill="#FF8573">tráiler: consultar</text>
+          </g>
+          <!-- carrocería -->
+          <path d="M214 40 h388 q18 0 30 12 l70 86 q12 14 12 32 v44 q0 12-12 12 H214 q-10 0-10-10 V50 q0-10 10-10Z" fill="#123827" stroke="#F1EDE2" stroke-width="3"/>
+          <path d="M612 60 l58 72 h-66 q-8 0-8-8 V68 q0-8 8-8Z" fill="#1B2320" stroke="#F1EDE2" stroke-width="2"/>
+          <!-- caja de carga: 330 x 160 cm => 360 x 175 -->
+          <rect id="box" x="226" y="38" width="0" height="0" fill="none"/>
+          <rect x="228" y="50" width="360" height="168" fill="#0C2B20"/>
+          <g id="fill"></g>
+          <rect x="228" y="50" width="360" height="168" fill="none" stroke="#9CCB8A" stroke-width="2" stroke-dasharray="6 5"/>
+          <circle cx="298" cy="230" r="26" fill="#0A1F17" stroke="#F1EDE2" stroke-width="3"/><circle cx="298" cy="230" r="9" fill="#F1EDE2"/>
+          <circle cx="668" cy="230" r="26" fill="#0A1F17" stroke="#F1EDE2" stroke-width="3"/><circle cx="668" cy="230" r="9" fill="#F1EDE2"/>
+          <rect x="700" y="168" width="22" height="10" rx="3" fill="#FF6B57"/>
+          <!-- cotas -->
+          <g font-family="JetBrains Mono, monospace" font-size="13" fill="#9CCB8A">
+            <line x1="228" y1="18" x2="588" y2="18" stroke="#9CCB8A" stroke-width="1.5"/>
+            <line x1="228" y1="12" x2="228" y2="24" stroke="#9CCB8A" stroke-width="1.5"/><line x1="588" y1="12" x2="588" y2="24" stroke="#9CCB8A" stroke-width="1.5"/>
+            <text x="408" y="12" text-anchor="middle">3,30 m</text>
+            <text x="200" y="138" text-anchor="end">1,60</text>
+          </g>
+          <text id="emptyTxt" x="408" y="140" text-anchor="middle" font-family="JetBrains Mono, monospace" font-size="15" fill="#9CCB8A">caja vacía: sumá cosas</text>
+        </svg>
+        <div class="t-bar" id="tbar"><i></i></div>
+        <div class="t-read">
+          <div class="t-pct"><span id="pct">0</span><small>%</small></div>
+          <div class="t-num"><b id="m3">0,00 m³</b> de 8,45 m³<br>estimación aproximada</div>
+        </div>
+        <p class="t-msg" id="msg">Empezá por lo más grande: heladera, cama, sillón o la batería.</p>
+        <div class="t-actions">
+          <a class="btn btn-coral" id="waBtn" href="https://wa.me/5492215442221" target="_blank" rel="noopener">Mandar la lista por WhatsApp</a>
+          <button class="btn btn-line" type="button" id="resetBtn">Vaciar</button>
+        </div>
+      </div>
+      <div>
+        <div class="groups" id="groups"></div>
+        <div class="t-actions t-mobile-actions">
+          <a class="btn btn-coral" id="waBtn2" href="https://wa.me/5492215442221" target="_blank" rel="noopener">Mandar la lista por WhatsApp</a>
+          <button class="btn btn-line" type="button" id="resetBtn2">Vaciar</button>
+        </div>
+        <p class="t-note">Los volúmenes son aproximados, con un margen para acomodar la carga, y sirven solo como estimación. Lo que define si entra es la forma de cada cosa: confirmalo siempre con Parque Saavedra Fletes antes del viaje.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- COSTA -->
+<section class="sec costa" id="costa" aria-labelledby="h-costa">
+  <div class="wrap costa-grid">
+    <div class="photo rv"><img loading="lazy" src="https://images.unsplash.com/photo-1626315682835-7db6cfe64e89?w=1600&q=85&auto=format&fit=crop" alt="Pasarela de madera sobre la arena que baja hasta el mar" width="1600" height="900"></div>
+    <div>
+      <h2 id="h-costa" class="h2 rv">A la Costa, también el domingo</h2>
+      <p class="lead rv" style="--d:80ms">Viajes a la Costa Atlántica y al interior del país todos los días, incluso domingos y feriados. La mudanza a la casa de la playa, la banda que toca afuera o la moto que tiene que llegar.</p>
+      <div class="salidas rv" style="--d:160ms">
+        <table>
+          <caption class="sr">Días de salida</caption>
+          <thead><tr><th scope="col">Destino</th><th scope="col">Lun a sáb</th><th scope="col">Dom y feriados</th></tr></thead>
+          <tbody>
+            <tr><td>Costa Atlántica</td><td class="ok">Sí</td><td class="ok">Sí</td></tr>
+            <tr><td>Interior del país</td><td class="ok">Sí</td><td class="ok">Sí</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- RODADOS -->
+<section class="sec rodados" aria-labelledby="h-rod">
+  <div class="wrap rodados-grid">
+    <div>
+      <h2 id="h-rod" class="h2 rv">Dos ruedas, cuatro ruedas</h2>
+      <p class="lead rv" style="--d:80ms">Vehículos chicos también viajan: la moto al taller, el cuatri a la Costa o las bicis de toda la familia.</p>
+      <ul class="rv" style="--d:160ms"><li>Motos</li><li>Cuatriciclos</li><li>Bicicletas</li></ul>
+    </div>
+    <div class="photo rv" style="--d:100ms"><img loading="lazy" src="https://images.unsplash.com/photo-1502744688674-c619d1586c9e?w=1600&q=85&auto=format&fit=crop" alt="Moto estacionada en un camino entre árboles" width="1600" height="1067"></div>
+  </div>
+</section>
+
+<!-- PASOS -->
+<section class="sec pasos" aria-labelledby="h-pasos">
+  <div class="wrap">
+    <h2 id="h-pasos" class="h2 rv">Cómo es el viaje</h2>
+    <ol>
+      <li class="rv"><div class="mojon" aria-hidden="true">KM<b>1</b></div><div><h3>Contás qué llevás</h3><p>Por WhatsApp o con el formulario: qué hay que mover, desde dónde y hasta dónde.</p></div></li>
+      <li class="rv" style="--d:80ms"><div class="mojon" aria-hidden="true">KM<b>2</b></div><div><h3>Te pasamos presupuesto</h3><p>Sin cargo y sin compromiso. Vos decidís.</p></div></li>
+      <li class="rv" style="--d:160ms"><div class="mojon" aria-hidden="true">KM<b>3</b></div><div><h3>Arreglamos el día</h3><p>A la Costa y al interior se viaja todos los días, domingos y feriados incluidos.</p></div></li>
+      <li class="rv" style="--d:240ms"><div class="mojon" aria-hidden="true">KM<b>4</b></div><div><h3>Carga y a la ruta</h3><p>Todo en la Transit, y en el tráiler si hace falta más lugar.</p></div></li>
+    </ol>
+  </div>
+</section>
+
+<!-- FAQ -->
+<section class="sec faq" aria-labelledby="h-faq">
+  <div class="wrap faq-grid">
+    <div>
+      <h2 id="h-faq" class="h2 rv">Preguntas antes de salir</h2>
+      <p class="lead rv" style="--d:80ms;margin-top:20px">¿Te queda otra? Escribí al <a href="https://wa.me/5492215442221" target="_blank" rel="noopener">221 544-2221</a>.</p>
+    </div>
+    <div>
+      <details class="rv"><summary>¿Con qué vehículo trabajan?</summary><p>Con una Ford Transit furgón largo de techo semielevado, y un tráiler para cuando hace falta más lugar.</p></details>
+      <details class="rv"><summary>¿Cuánto entra en la caja de carga?</summary><p>El espacio de carga mide 1,60 m de alto, 1,60 m de ancho y 3,30 m de largo. Podés hacer una estimación con <a href="#transit">¿Entra en la Transit?</a>.</p></details>
+      <details class="rv"><summary>¿Viajan domingos y feriados?</summary><p>Sí. Los viajes a la Costa Atlántica y al interior del país se hacen todos los días, incluso domingos y feriados.</p></details>
+      <details class="rv"><summary>¿Llevan instrumentos y equipos de sonido?</summary><p>Sí, hacen traslado de instrumentos musicales y equipos de sonido para bandas.</p></details>
+      <details class="rv"><summary>¿Pueden llevar mi moto, cuatriciclo o bici?</summary><p>Sí, llevan vehículos chicos: motos, cuatriciclos y bicicletas.</p></details>
+      <details class="rv"><summary>¿En qué zona trabajan?</summary><p>Mudanzas, fletes y minifletes en La Plata y alrededores, y viajes a la Costa Atlántica y al interior del país.</p></details>
+      <details class="rv"><summary>¿El presupuesto se paga?</summary><p>No. El presupuesto es sin cargo y sin compromiso.</p></details>
+      <details class="rv"><summary>¿Por qué no hay precios en la web?</summary><p>Porque cada viaje depende de qué se lleva y adónde. Pedí presupuesto por WhatsApp o con el formulario y te pasan el número para tu caso.</p></details>
+    </div>
+  </div>
+</section>
+
+<!-- FORM -->
+<section class="sec form-sec" id="presupuesto" aria-labelledby="h-form">
+  <div class="wrap form-grid">
+    <div>
+      <h2 id="h-form" class="h2 rv">Pedí tu presupuesto</h2>
+      <p class="lead rv" style="--d:80ms">Completá lo que sepas y se abre tu correo con el mensaje armado para Parque Saavedra Fletes. Si preferís, escribí directo por WhatsApp.</p>
+      <ul class="contact-list rv" style="--d:160ms">
+        <li><span>WhatsApp</span><a href="https://wa.me/5492215442221" target="_blank" rel="noopener">221 544-2221</a></li>
+        <li><span>Mail</span><a href="mailto:saavedrafletes@live.com">saavedrafletes@live.com</a></li>
+        <li><span>Zona</span>La Plata y alrededores, Costa Atlántica e interior</li>
+      </ul>
+    </div>
+    <form class="form rv" id="quote" style="--d:120ms" novalidate>
+      <label>Tu nombre<input name="nombre" autocomplete="name" required></label>
+      <label>Teléfono o WhatsApp<input name="tel" type="tel" autocomplete="tel" inputmode="tel"></label>
+      <label class="full">Qué necesitás
+        <select name="servicio">
+          <option>Mudanza</option><option>Flete o miniflete</option><option>Instrumentos y equipos de sonido (banda)</option><option>Viaje a la Costa Atlántica</option><option>Viaje al interior</option><option>Moto, cuatriciclo o bicicleta</option>
+        </select>
+      </label>
+      <label>Desde<input name="desde" placeholder="Barrio o localidad"></label>
+      <label>Hasta<input name="hasta" placeholder="Barrio, localidad o ciudad"></label>
+      <label class="full">Fecha aproximada<input name="fecha" type="date"></label>
+      <label class="full">Qué hay que llevar<textarea name="carga" id="carga" placeholder="Ej.: heladera, cama de 2 plazas, 10 cajas"></textarea></label>
+      <div class="full"><button class="btn btn-coral" type="submit">Abrir mail con el pedido</button></div>
+      <small class="full" id="formMsg">Se abre tu programa de correo; el pedido se envía cuando apretás enviar ahí.</small>
+    </form>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <p class="big-name" aria-hidden="true">Parque <span>Saavedra</span></p>
+    <div class="foot-grid">
+      <div><strong>Parque Saavedra Fletes</strong><br>Mudanzas, fletes y minifletes en La Plata y alrededores. Viajes a la Costa Atlántica e interior.</div>
+      <div>WhatsApp <a href="https://wa.me/5492215442221" target="_blank" rel="noopener">221 544-2221</a><br>Mail <a href="mailto:saavedrafletes@live.com">saavedrafletes@live.com</a></div>
+      <div>Presupuesto sin cargo y sin compromiso.<br>Todos los días, domingos y feriados incluidos.</div>
+    </div>
+    <p class="foot-note">Rediseño de ejemplo, no oficial. Fotos ilustrativas de Unsplash: no son de la empresa.</p>
+  </div>
+</footer>
+
+<div class="dock" id="dock">
+  <a class="btn btn-coral" href="https://wa.me/5492215442221?text=Hola%2C%20quiero%20pedir%20un%20presupuesto%20de%20flete." target="_blank" rel="noopener">
+    <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm0 18.2a8.2 8.2 0 0 1-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2Zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.3-.4.3-.4.8-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.8 11.9 11.9 0 0 0 4.6 4c1.7.7 2.4.8 3.2.7.5-.1 1.5-.6 1.7-1.2.2-.6.2-1.1.2-1.2-.1-.1-.2-.2-.5-.3Z"/></svg>
+    WhatsApp 221 544-2221
+  </a>
+  <a class="btn btn-line" href="#transit">¿Entra?</a>
+</div>
+
+<script>
+(function(){
+  var d=document;d.documentElement.classList.add('js');d.body.classList.add('js');
+  var WA='5492215442221', CAP=1.6*1.6*3.3; // 8,448 m3
+
+  // hero
+  var hero=d.querySelector('.hero');
+  requestAnimationFrame(function(){setTimeout(function(){hero.classList.add('ready');var p=d.getElementById('heroPhoto');p&&p.classList.add('in')},60)});
+
+  // reveals
+  var rv=d.querySelectorAll('.rv');
+  if('IntersectionObserver' in window){
+    var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}})},{rootMargin:'0px 0px -8% 0px',threshold:.08});
+    rv.forEach(function(el){io.observe(el)});
+  } else rv.forEach(function(el){el.classList.add('in')});
+
+  // dock
+  var dock=d.getElementById('dock');
+  function onScroll(){dock.classList.toggle('show',window.scrollY>window.innerHeight*.6)}
+  window.addEventListener('scroll',onScroll,{passive:true});onScroll();
+
+  // Transit
+  var G=[
+    {g:'Casa',items:[['heladera','Heladera',.8],['lavarropas','Lavarropas',.4],['cama2','Cama 2 plazas',1.2],['cama1','Cama 1 plaza',.7],['sillon3','Sillón 3 cuerpos',1.5],['sillon1','Sillón individual',.6],['mesa','Mesa con sillas',1.0],['ropero','Ropero',1.5],['comoda','Cómoda o cajonera',.5],['tele','Televisor',.1],['caja','Caja de mudanza',.06]]},
+    {g:'Banda',items:[['bateria','Batería con fundas',.9],['ampli','Amplificador',.2],['cabezal','Cabezal + caja',.4],['bafle','Bafle',.35],['consola','Consola o rack',.3],['teclado','Teclado con soporte',.15]]},
+    {g:'Rodados',items:[['moto','Moto',1.6],['cuatri','Cuatriciclo',2.4],['bici','Bicicleta',.4]]}
+  ];
+  var IDX={},q={},order=[];
+  G.forEach(function(gr){gr.items.forEach(function(it){IDX[it[0]]={n:it[1],v:it[2]};q[it[0]]=0})});
+  var groups=d.getElementById('groups');
+  function fmt(n,dec){return n.toFixed(dec).replace('.',',')}
+  G.forEach(function(gr){
+    var w=d.createElement('div');w.className='group';
+    w.innerHTML='<h3>'+gr.g+'</h3><div class="items"></div>';
+    var box=w.querySelector('.items');
+    gr.items.forEach(function(it){
+      var el=d.createElement('div');el.className='item';el.dataset.id=it[0];
+      el.innerHTML='<span class="top"><span class="nm">'+it[1]+'</span><span class="vol mono">≈ '+fmt(it[2],2)+' m³</span></span><span class="ctl"><button type="button" class="minus" aria-label="Quitar '+it[1]+'">−</button><span class="q mono" aria-live="polite">0</span><button type="button" class="plus" aria-label="Sumar '+it[1]+'">+</button></span>';
+      box.appendChild(el);
+    });
+    groups.appendChild(w);
+  });
+  groups.addEventListener('click',function(e){
+    var b=e.target.closest('button');if(!b)return;
+    var el=b.closest('.item'),id=el.dataset.id;
+    if(b.classList.contains('plus')){q[id]=Math.min(q[id]+1,id==='caja'?80:9);if(order.indexOf(id)<0)order.push(id)}
+    else{q[id]=Math.max(q[id]-1,0);if(!q[id])order.splice(order.indexOf(id),1)}
+    el.classList.remove('bump');void el.offsetWidth;el.classList.add('bump');
+    render();
+  });
+  var PAL=['#9CCB8A','#F1EDE2','#2E7A45','#FF8573','#cfe3c4','#5FA06A'];
+  var NS='http://www.w3.org/2000/svg';
+  function rect(p,x,y,w,h,f){var r=d.createElementNS(NS,'rect');r.setAttribute('x',x);r.setAttribute('y',y);r.setAttribute('width',Math.max(w,0));r.setAttribute('height',h);r.setAttribute('fill',f);r.setAttribute('class','blk');p.appendChild(r);return r}
+  function label(p,x,y,t,w,col){if(w<16)return;var tx=d.createElementNS(NS,'text');tx.setAttribute('x',x);tx.setAttribute('y',y);tx.setAttribute('transform','rotate(-90 '+x+' '+y+')');tx.setAttribute('text-anchor','middle');tx.setAttribute('dominant-baseline','middle');tx.setAttribute('font-family','JetBrains Mono, monospace');tx.setAttribute('font-size',w<26?'11':'13');tx.setAttribute('font-weight','700');tx.setAttribute('fill',col);tx.textContent=t.length>16?t.slice(0,15)+'…':t;p.appendChild(tx)}
+  var fill=d.getElementById('fill'),tfill=d.getElementById('trailerFill'),trailer=d.getElementById('trailer');
+  function render(){
+    fill.innerHTML='';tfill.innerHTML='';
+    var total=0,x=588,BW=360,tx=168,TW=146;
+    order.forEach(function(id,i){
+      var it=IDX[id],vol=it.v*q[id],col=PAL[i%PAL.length],txt=(q[id]>1?q[id]+' × ':'')+it.n;
+      var tcol=(col==='#2E7A45'||col==='#5FA06A')?'#F1EDE2':'#0C2B20';
+      var inside=Math.max(0,Math.min(vol,CAP-total));
+      var w=inside/CAP*BW;
+      if(w>0){x-=w;rect(fill,x+1,52,w-2,164,col);label(fill,x+w/2,134,txt,w,tcol)}
+      var out=vol-inside;
+      if(out>0){var w2=Math.min(out/CAP*BW,TW-(168-tx));tx-=w2;if(w2>0){rect(tfill,tx+1,121,w2-2,98,col);label(tfill,tx+w2/2,170,txt,w2,tcol)}}
+      total+=vol;
+    });
+    var pct=Math.round(total/CAP*100),over=total>CAP+1e-9;
+    d.getElementById('pct').textContent=pct;
+    d.getElementById('m3').textContent=fmt(total,2)+' m³';
+    d.getElementById('emptyTxt').style.display=total?'none':'';
+    trailer.style.opacity=over?1:0;
+    var bar=d.getElementById('tbar');bar.classList.toggle('over',over);bar.querySelector('i').style.transform='scaleX('+Math.min(total/CAP,1)+')';
+    var m=d.getElementById('msg');m.classList.toggle('over',over);
+    m.textContent=!total?'Empezá por lo más grande: heladera, cama, sillón o la batería.'
+      :over?'Se pasa de la caja por unos '+fmt(total-CAP,1)+' m³. Puede ir con el tráiler o en dos viajes: consultalo.'
+      :pct>85?'Viene justo. Con buena acomodada, en principio entra en un viaje.'
+      :'En principio entra en un viaje, y sobra lugar ('+fmt(CAP-total,1)+' m³ libres, aprox.).';
+    // whatsapp
+    var lines=order.map(function(id){return '- '+q[id]+' × '+IDX[id].n});
+    var txt='Hola! Vengo de la web. Quiero consultar por un flete.'+(lines.length?'\nLo que hay que llevar:\n'+lines.join('\n')+'\n\nSegún la calculadora de la web: aprox. '+fmt(total,1)+' m³ ('+pct+'% de la Transit). Es una estimación.':'')+'\nDesde: \nHasta: \nFecha: ';
+    var href='https://wa.me/'+WA+'?text='+encodeURIComponent(txt);
+    d.getElementById('waBtn').href=href;d.getElementById('waBtn2').href=href;
+    d.querySelectorAll('.item').forEach(function(el){var n=q[el.dataset.id];el.classList.toggle('on',n>0);el.querySelector('.q').textContent=n});
+    var c=d.getElementById('carga');if(c&&(!c.value||c.dataset.auto==='1')){c.value=lines.map(function(l){return l.slice(2)}).join(', ');c.dataset.auto='1'}
+  }
+  function reset(){order=[];Object.keys(q).forEach(function(k){q[k]=0});render()}
+  d.getElementById('resetBtn').onclick=reset;d.getElementById('resetBtn2').onclick=reset;
+  d.getElementById('carga').addEventListener('input',function(){this.dataset.auto='0'});
+  d.querySelectorAll('[data-preset="banda"]').forEach(function(a){a.addEventListener('click',function(){
+    if(order.length)return;[['bateria',1],['ampli',2],['bafle',2],['consola',1]].forEach(function(p){q[p[0]]=p[1];order.push(p[0])});render();
+  })});
+  render();
+
+  // form -> mailto
+  d.getElementById('quote').addEventListener('submit',function(e){
+    e.preventDefault();var f=e.target,v=function(n){return (f.elements[n].value||'').trim()};
+    var msg=d.getElementById('formMsg');
+    if(!v('nombre')){msg.textContent='Falta tu nombre para que sepan a quién responderle.';f.elements.nombre.focus();return}
+    var body='Hola, soy '+v('nombre')+'.\nQuiero pedir un presupuesto.\n\nServicio: '+v('servicio')+'\nDesde: '+(v('desde')||'-')+'\nHasta: '+(v('hasta')||'-')+'\nFecha aproximada: '+(v('fecha')||'-')+'\nQué hay que llevar: '+(v('carga')||'-')+'\nTeléfono: '+(v('tel')||'-')+'\n\nGracias.';
+    location.href='mailto:saavedrafletes@live.com?subject='+encodeURIComponent('Pedido de presupuesto: '+v('servicio'))+'&body='+encodeURIComponent(body);
+    msg.textContent='Listo: se abrió tu correo con el pedido. Apretá enviar ahí.';
+  });
+})();
+</script>
+</body>
+</html>
