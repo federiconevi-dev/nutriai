@@ -1,0 +1,751 @@
+<!doctype html>
+<html lang="es-AR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Sergio Techista | Techos y tejados en Mar del Plata</title>
+<meta name="description" content="Construcción, reparación e instalación de techos de chapa y tejas en Mar del Plata. Impermeabilización, sellos de aislamiento y paredes exteriores. Emergencias: (0223) 15-570-6725.">
+<meta name="theme-color" content="#262D33">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Zilla+Slab:wght@500;600;700&family=Archivo:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{
+  --storm:#262D33;      /* cielo de tormenta */
+  --storm-2:#2F383F;
+  --slate:#3D4850;      /* pizarra */
+  --slate-3:#56636C;
+  --fog:#C5CCD0;
+  --mist:#DDE2E4;       /* fondo claro, frío */
+  --mist-2:#D2D8DB;
+  --paper:#ECEFEF;
+  --teja:#B13F24;       /* rojo teja */
+  --teja-hi:#C9512F;
+  --teja-lo:#8E3019;
+  --on-dark:#F2F4F4;
+  --on-dark-2:#B9C2C7;
+  --ink:#1E2428;
+  --ink-2:#465259;
+  --m:20px;
+  --ease:cubic-bezier(.16,1,.3,1);
+  --slab:"Zilla Slab",Rockwell,"Roboto Slab",Georgia,serif;
+  --sans:"Archivo",system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;
+  /* chapa acanalada, hecha solo con CSS */
+  --chapa:repeating-linear-gradient(90deg,#6E7A82 0,#9AA5AB 5px,#D4DADD 9px,#A9B3B8 13px,#6E7A82 18px);
+  --chapa-dark:repeating-linear-gradient(90deg,rgba(255,255,255,.0) 0,rgba(255,255,255,.05) 6px,rgba(255,255,255,.11) 10px,rgba(255,255,255,.03) 14px,rgba(0,0,0,.08) 18px);
+}
+@media (min-width:900px){:root{--m:44px}}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%;scroll-behavior:smooth;scroll-padding-top:76px;scrollbar-color:var(--slate-3) var(--storm)}
+body{margin:0;background:var(--paper);color:var(--ink);font-family:var(--sans);font-size:18px;line-height:1.55;overflow-x:clip;-webkit-font-smoothing:antialiased}
+img{max-width:100%;display:block}
+a{color:inherit;text-underline-offset:.18em}
+button,input,select,textarea{font:inherit;color:inherit}
+:focus-visible{outline:3px solid var(--teja-hi);outline-offset:3px}
+::selection{background:var(--teja);color:#fff}
+.wrap{max-width:1380px;margin:0 auto;padding:0 var(--m)}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+.dark{background:var(--storm);color:var(--on-dark)}
+.slab{font-family:var(--slab)}
+.h2{font-family:var(--slab);font-weight:700;font-size:clamp(40px,9.6vw,92px);line-height:.95;letter-spacing:-.02em;margin:0;text-wrap:balance}
+.lead{font-size:clamp(19px,4.6vw,23px);line-height:1.45;max-width:38ch;margin:0}
+.ph{position:relative;overflow:hidden;background:var(--slate) var(--chapa-dark)}
+.ph img{width:100%;height:100%;object-fit:cover}
+.ph.noimg img{visibility:hidden}
+
+/* franja de ejemplo */
+.demo{background:var(--teja);color:#fff;font-size:14px;font-weight:600;text-align:center;padding:6px var(--m)}
+
+/* barra de datos */
+.info{background:#1C2227;color:var(--on-dark-2);font-size:15px}
+.info .wrap{display:flex;justify-content:space-between;align-items:center;gap:10px 18px;min-height:40px;flex-wrap:wrap;padding-top:6px;padding-bottom:6px}
+.info a{color:var(--on-dark);text-decoration:none;font-weight:600}
+.info a:hover{color:#fff;text-decoration:underline}
+.info .zone{display:flex;align-items:center;gap:8px}
+.info svg{width:15px;height:15px;color:var(--teja-hi);flex:none}
+.info .mail{display:none}
+@media (min-width:700px){.info .mail{display:inline}}
+
+/* navegación */
+.bar{position:sticky;top:0;z-index:40;background:var(--storm);color:var(--on-dark)}
+.bar::after{content:"";position:absolute;left:0;right:0;bottom:-6px;height:6px;background:var(--chapa);opacity:.9}
+.bar .wrap{display:flex;align-items:center;justify-content:space-between;gap:16px;height:64px}
+.logo{display:flex;align-items:center;gap:10px;text-decoration:none;font-family:var(--slab);font-weight:700;font-size:25px;line-height:1;letter-spacing:-.01em;white-space:nowrap}
+.logo svg{width:38px;height:28px;flex:none}
+.nav{display:none;gap:28px;font-size:16px;font-weight:600}
+.nav a{text-decoration:none;color:var(--on-dark-2);transition:color .2s}
+.nav a:hover{color:#fff}
+@media (min-width:1060px){.nav{display:flex}}
+
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:12px;text-decoration:none;border:0;cursor:pointer;font-weight:700;font-size:18px;padding:16px 22px;border-radius:3px;line-height:1.15;transition:transform .15s var(--ease),background-color .2s,color .2s}
+.btn:active{transform:scale(.97)}
+.btn svg{width:22px;height:22px;flex:none}
+.btn-teja{background:var(--teja);color:#fff}
+.btn-teja:hover{background:var(--teja-hi)}
+.btn-slate{background:var(--slate);color:var(--on-dark)}
+.btn-slate:hover{background:var(--slate-3)}
+.btn-ink{background:var(--storm);color:var(--on-dark)}
+.btn-ink:hover{background:var(--slate)}
+.bar .btn{padding:10px 14px;font-size:16px}
+.bar .btn span{display:none}
+@media (min-width:480px){.bar .btn span{display:inline}}
+
+/* HERO */
+.hero{position:relative;overflow:hidden;isolation:isolate;padding:0 0 72px}
+#rain{position:absolute;inset:0;width:100%;height:100%;pointer-events:none;z-index:3}
+.hero-grid{display:grid;gap:0}
+.hero-photo{height:min(34vh,260px);margin:0 calc(var(--m) * -1)}
+.hero-photo img{filter:saturate(.7) contrast(1.05) brightness(.82);transform:scale(1.08);animation:drift 22s var(--ease) forwards}
+@keyframes drift{to{transform:scale(1)}}
+.hero-text{padding-top:30px;position:relative;z-index:4}
+.hero h1{font-family:var(--slab);font-weight:700;font-size:clamp(38px,10.6vw,124px);line-height:.92;letter-spacing:-.025em;margin:0 0 22px}
+.hero h1 span{display:block}
+.hero h1 .z{color:#E9B7A6}
+.hero .lead{color:var(--on-dark);margin-bottom:28px}
+.sos{display:grid;grid-template-columns:auto 1fr;align-items:center;gap:4px 14px;width:100%;max-width:600px;text-decoration:none;background:var(--teja);color:#fff;padding:20px 22px;border-radius:3px;position:relative;transition:background-color .2s,transform .15s var(--ease)}
+.sos:hover{background:var(--teja-hi)}
+.sos:active{transform:scale(.985)}
+.sos .ic{grid-row:span 2;width:46px;height:46px;display:grid;place-items:center;background:rgba(0,0,0,.18);border-radius:50%;position:relative}
+.sos .ic svg{width:28px;height:28px}
+.sos .ic::after{content:"";position:absolute;inset:-6px;border-radius:50%;border:2px solid rgba(255,255,255,.55);animation:ring 2.4s var(--ease) infinite}
+@keyframes ring{0%{transform:scale(.85);opacity:1}80%,100%{transform:scale(1.25);opacity:0}}
+.sos .t{font-family:var(--slab);font-weight:700;font-size:clamp(20px,5.4vw,30px);line-height:1.05}
+.sos .s{font-size:16px;font-weight:500;color:#FBE3DA}
+.sos .s b{color:#fff;font-weight:700;white-space:nowrap}
+.hero-ctas{display:flex;flex-wrap:wrap;gap:12px;margin-top:14px}
+.hero-ctas .btn{flex:1 1 220px}
+.hero-note{margin:20px 0 0;font-size:16px;color:var(--on-dark-2)}
+.hero-note a{color:var(--on-dark);font-weight:600}
+@media (min-width:980px){
+  .hero{padding:0}
+  .hero-grid{grid-template-columns:minmax(0,7fr) minmax(0,5fr);align-items:stretch;min-height:min(820px,calc(100vh - 110px))}
+  .hero-photo{order:2;height:auto;margin:0 calc(var(--m) * -1) 0 0}
+  .hero-text{order:1;padding:72px 56px 88px 0;align-self:center}
+  .hero h1{margin-bottom:28px;font-size:min(5.9vw,92px)}
+}
+@media (min-width:1500px){.hero-photo{margin-right:calc((100vw - 1380px)/-2 - var(--m))}}
+.chapa-band{height:30px;background:var(--chapa);position:relative}
+.chapa-band::after{content:"";position:absolute;left:0;right:0;bottom:0;height:6px;background:rgba(30,36,40,.35)}
+
+/* SERVICIOS */
+.svc{padding:96px 0 110px}
+.svc-head{display:grid;gap:18px;margin-bottom:52px}
+.svc-head p{max-width:46ch;margin:0;font-size:20px}
+@media (min-width:980px){.svc{padding:150px 0 160px}.svc-head{grid-template-columns:minmax(0,7fr) minmax(0,5fr);align-items:end;margin-bottom:72px}}
+.svc-grid{display:grid;gap:40px}
+.svc-figs{display:grid;gap:12px;grid-template-columns:1fr 1fr}
+.svc-figs figure{margin:0}
+.svc-figs .ph{aspect-ratio:4/5}
+.svc-figs figure:first-child{grid-column:1/-1}
+.svc-figs figure:first-child .ph{aspect-ratio:16/10}
+.svc-figs figcaption{font-size:14px;color:var(--ink-2);margin-top:6px}
+@media (min-width:980px){
+  .svc-grid{grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:64px;align-items:start}
+  .svc-figs{position:sticky;top:100px}
+}
+.svc-list{list-style:none;margin:0;padding:0;display:grid;gap:6px}
+.svc-list li{background:var(--mist);padding:24px 22px 26px;display:grid;gap:6px;border-radius:3px;transition:background-color .25s}
+.svc-list li:hover{background:var(--mist-2)}
+.svc-list h3{font-family:var(--slab);font-weight:700;font-size:clamp(26px,6vw,34px);line-height:1;letter-spacing:-.015em;margin:0}
+.svc-list p{margin:0;max-width:52ch}
+.svc-list .mat{display:flex;gap:8px;flex-wrap:wrap;margin-top:6px}
+.mat span{font-size:14px;font-weight:600;padding:3px 10px;border-radius:3px;background:var(--paper);color:var(--ink)}
+.mat .c{background:var(--chapa);color:var(--ink)}
+.mat .tj{background:var(--teja);color:#fff}
+.svc-list li.big{background:var(--storm);color:var(--on-dark)}
+.svc-list li.big:hover{background:var(--storm-2)}
+.svc-list li.big p{color:var(--on-dark-2)}
+.svc-list li.big a{color:#fff;font-weight:700}
+@media (min-width:700px){.svc-list li{grid-template-columns:minmax(0,1.3fr) minmax(0,1fr);gap:24px;align-items:baseline;padding:30px 30px 32px}}
+
+/* INTERACTIVO */
+.leak{background:var(--mist);padding:96px 0 110px;position:relative}
+@media (min-width:980px){.leak{padding:150px 0 160px}}
+.leak-head{display:grid;gap:16px;margin-bottom:36px}
+.leak-head p{margin:0;max-width:52ch;font-size:20px}
+.leak-grid{display:grid;gap:22px}
+@media (min-width:1060px){.leak-grid{grid-template-columns:minmax(0,7fr) minmax(0,5fr);gap:32px;align-items:stretch}}
+.house{background:var(--paper);border-radius:3px;padding:8px;position:relative}
+.house svg{width:100%;height:auto;display:block;overflow:hidden}
+.spot{cursor:pointer;outline:none}
+.spot .hit{fill:transparent}
+.spot .drop{fill:var(--teja);stroke:#fff;stroke-width:3;transition:transform .3s var(--ease),fill .2s;transform-box:fill-box;transform-origin:50% 100%}
+.spot .halo{fill:none;stroke:var(--teja);stroke-width:3;opacity:0;transform-box:fill-box;transform-origin:center;animation:halo 2.6s var(--ease) infinite}
+.spot:nth-of-type(2) .halo{animation-delay:.4s}.spot:nth-of-type(3) .halo{animation-delay:.8s}.spot:nth-of-type(4) .halo{animation-delay:1.2s}.spot:nth-of-type(5) .halo{animation-delay:1.6s}.spot:nth-of-type(6) .halo{animation-delay:2s}
+@keyframes halo{0%{opacity:.9;transform:scale(.6)}70%,100%{opacity:0;transform:scale(1.5)}}
+.spot:hover .drop,.spot:focus-visible .drop{transform:scale(1.18)}
+.spot:focus-visible .hit{stroke:var(--teja-hi);stroke-width:4;stroke-dasharray:6 5}
+.spot.on .drop{fill:var(--storm);transform:scale(1.25)}
+.spot.on .halo{stroke:var(--storm)}
+.drip{fill:#6C93AE;opacity:0}
+.drip.go{animation:drip 1.3s cubic-bezier(.55,0,1,.45) infinite}
+@keyframes drip{0%{opacity:0;transform:translateY(0) scale(.6)}15%{opacity:1}100%{opacity:0;transform:translateY(46px) scale(1)}}
+.stain{transition:opacity .6s var(--ease)}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin-top:14px}
+.chip{border:0;background:var(--paper);color:var(--ink);font-weight:600;font-size:16px;padding:11px 14px;border-radius:3px;cursor:pointer;transition:background-color .2s,color .2s,transform .15s var(--ease)}
+.chip:hover{background:#fff}
+.chip:active{transform:scale(.96)}
+.chip[aria-pressed="true"]{background:var(--storm);color:#fff}
+.panel{background:var(--storm);color:var(--on-dark);border-radius:3px;padding:30px 26px 30px;display:flex;flex-direction:column;gap:18px;min-height:100%}
+.panel .where{font-family:var(--slab);font-weight:700;font-size:clamp(30px,7vw,46px);line-height:1;letter-spacing:-.015em;margin:0}
+.panel h3{font-size:16px;font-weight:700;color:#E9B7A6;margin:0 0 4px}
+.panel p{margin:0;color:var(--on-dark)}
+.panel ul{margin:0;padding-left:20px;color:var(--on-dark)}
+.panel li{margin:2px 0}
+.panel .svcname{font-family:var(--slab);font-weight:600;font-size:24px;line-height:1.15;color:#fff}
+.panel .note{font-size:15px;color:var(--on-dark-2)}
+.panel .btn{margin-top:auto;width:100%}
+.panel .swap{animation:swap .45s var(--ease)}
+@keyframes swap{from{opacity:0;transform:translateY(10px)}to{opacity:1;transform:none}}
+.panel .empty{color:var(--on-dark-2)}
+
+/* EMERGENCIA */
+.storm{position:relative;isolation:isolate;color:#fff;overflow:hidden}
+.storm .ph{position:absolute;inset:0;z-index:-2}
+.storm .ph img{filter:saturate(.6) brightness(.7)}
+.storm::before{content:"";position:absolute;inset:0;background:rgba(24,29,33,.55);z-index:-1}
+.storm .wrap{padding-top:120px;padding-bottom:120px;display:grid;gap:26px;justify-items:start}
+.storm p.big{font-family:var(--slab);font-weight:700;font-size:clamp(40px,9.5vw,104px);line-height:.95;letter-spacing:-.02em;margin:0;max-width:13ch}
+.storm .sub{font-size:21px;max-width:40ch;margin:0}
+@media (min-width:980px){.storm .wrap{padding-top:190px;padding-bottom:190px}}
+
+/* PROCESO */
+.how{padding:96px 0 110px}
+@media (min-width:980px){.how{padding:150px 0 160px}}
+.how-head{display:grid;gap:16px;margin-bottom:48px}
+.how-head p{margin:0;font-size:20px;max-width:46ch}
+.steps{list-style:none;margin:0;padding:0;display:grid;gap:0;counter-reset:s}
+.steps li{position:relative;padding:28px 24px 34px 86px;background:var(--teja);color:#fff;border-radius:0 0 46% 46% / 0 0 18px 18px;counter-increment:s;margin-top:-10px;box-shadow:0 6px 0 rgba(0,0,0,.0)}
+.steps li:nth-child(1){background:#8E3019;margin-top:0;z-index:4}
+.steps li:nth-child(2){background:#A03822;z-index:3}
+.steps li:nth-child(3){background:#B13F24;z-index:2}
+.steps li:nth-child(4){background:#C24B2D;z-index:1}
+.steps li::before{content:counter(s);position:absolute;left:24px;top:20px;font-family:var(--slab);font-weight:700;font-size:48px;line-height:1;color:rgba(255,255,255,.5)}
+.steps h3{font-family:var(--slab);font-weight:700;font-size:clamp(26px,6vw,34px);line-height:1.05;margin:0 0 6px}
+.steps p{margin:0;color:#FBE3DA;max-width:46ch}
+@media (min-width:980px){
+  .how-head{grid-template-columns:minmax(0,7fr) minmax(0,5fr);align-items:end}
+  .steps{grid-template-columns:repeat(4,minmax(0,1fr));align-items:end;gap:0}
+  .steps li{margin-top:0;margin-left:-14px;padding:34px 30px 44px 30px;border-radius:0 0 50% 50% / 0 0 26px 26px}
+  .steps li:first-child{margin-left:0}
+  .steps li::before{position:static;display:block;margin-bottom:22px;font-size:64px}
+  .steps li:nth-child(1){min-height:300px}
+  .steps li:nth-child(2){min-height:350px}
+  .steps li:nth-child(3){min-height:400px}
+  .steps li:nth-child(4){min-height:450px}
+}
+
+/* FAQ */
+.faq{background:var(--mist);padding:96px 0 110px}
+@media (min-width:980px){.faq{padding:150px 0 160px}}
+.faq-grid{display:grid;gap:36px}
+@media (min-width:980px){.faq-grid{grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:64px;align-items:start}}
+.faq-side{display:grid;gap:22px}
+.faq-side .ph{aspect-ratio:4/3}
+.faq-side figure{margin:0}
+.faq-side figcaption{font-size:14px;color:var(--ink-2);margin-top:6px}
+.qa{display:grid;gap:6px}
+.qa details{background:var(--paper);border-radius:3px}
+.qa summary{list-style:none;cursor:pointer;padding:22px 60px 22px 22px;position:relative;font-family:var(--slab);font-weight:700;font-size:clamp(21px,5vw,26px);line-height:1.15}
+.qa summary::-webkit-details-marker{display:none}
+.qa summary::after{content:"";position:absolute;right:22px;top:50%;width:18px;height:18px;margin-top:-9px;background:linear-gradient(var(--teja),var(--teja)) center/18px 3px no-repeat,linear-gradient(var(--teja),var(--teja)) center/3px 18px no-repeat;transition:transform .3s var(--ease)}
+.qa details[open] summary::after{transform:rotate(45deg)}
+.qa summary:hover{color:var(--teja-lo)}
+.qa .a{padding:0 22px 24px;max-width:60ch}
+.qa .a p{margin:0}
+.qa .a a{font-weight:700;color:var(--teja-lo)}
+
+/* CONTACTO */
+.contact{position:relative;isolation:isolate;padding:96px 0 120px;overflow:hidden}
+.contact::before{content:"";position:absolute;inset:0;background:var(--chapa-dark);z-index:-1}
+@media (min-width:980px){.contact{padding:150px 0 170px}}
+.contact-grid{display:grid;gap:44px}
+@media (min-width:980px){.contact-grid{grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:64px}}
+.contact .lead{color:var(--on-dark);margin-top:18px}
+.channels{display:grid;gap:8px;margin-top:30px}
+.ch{display:grid;grid-template-columns:auto 1fr;gap:2px 16px;align-items:center;text-decoration:none;background:var(--storm-2);padding:18px 20px;border-radius:3px;transition:background-color .2s,transform .15s var(--ease)}
+.ch:hover{background:var(--slate)}
+.ch:active{transform:scale(.985)}
+.ch svg{grid-row:span 2;width:28px;height:28px;color:#E9B7A6}
+.ch small{font-size:15px;color:var(--on-dark-2)}
+.ch b{font-size:20px;font-weight:700;overflow-wrap:anywhere}
+.mdp{margin:30px 0 0}
+.mdp .ph{aspect-ratio:16/9}
+.mdp figcaption{font-size:14px;color:var(--on-dark-2);margin-top:6px}
+form.f{background:var(--paper);color:var(--ink);border-radius:3px;padding:28px 22px;display:grid;gap:18px}
+@media (min-width:700px){form.f{padding:40px;grid-template-columns:1fr 1fr}.f .full{grid-column:1/-1}}
+.f h3{font-family:var(--slab);font-weight:700;font-size:clamp(28px,6vw,40px);line-height:1;margin:0}
+.f p.hint{margin:0;color:var(--ink-2);font-size:16px}
+.f label{display:grid;gap:6px;align-content:start;font-weight:600;font-size:16px}
+.f input,.f select,.f textarea{width:100%;border:2px solid #B4BEC3;background:#fff;border-radius:3px;padding:13px 14px;font-size:17px;font-weight:400;transition:border-color .2s}
+.f input:focus,.f select:focus,.f textarea:focus{outline:none;border-color:var(--teja)}
+.f textarea{min-height:130px;resize:vertical}
+.f .btn{width:100%}
+.f .err{color:var(--teja-lo);font-size:15px;font-weight:600;min-height:1em;margin:0}
+
+/* FOOTER */
+footer{background:#1C2227;color:var(--on-dark-2);padding:70px 0 120px;overflow:hidden}
+@media (min-width:980px){footer{padding:90px 0 60px}}
+.fname{font-family:var(--slab);font-weight:700;color:var(--on-dark);font-size:clamp(46px,12.4vw,196px);line-height:.9;letter-spacing:-.03em;margin:0 0 34px;white-space:nowrap}
+.fgrid{display:grid;gap:22px;font-size:16px}
+.fgrid a{color:var(--on-dark);font-weight:600}
+@media (min-width:900px){.fgrid{grid-template-columns:repeat(3,minmax(0,1fr))}}
+.credits{margin-top:34px;font-size:14px;line-height:1.5}
+
+/* DOCK MÓVIL */
+.dock{position:fixed;left:0;right:0;bottom:0;z-index:50;display:grid;grid-template-columns:1fr 1fr;gap:6px;padding:8px 8px calc(8px + env(safe-area-inset-bottom));background:var(--storm)}
+.dock a{display:flex;align-items:center;justify-content:center;gap:10px;min-height:54px;border-radius:3px;text-decoration:none;font-weight:700;font-size:18px}
+.dock svg{width:22px;height:22px}
+.dock .call{background:var(--teja);color:#fff}
+.dock .wa{background:var(--slate);color:#fff}
+@media (min-width:980px){.dock{display:none}}
+@media (max-width:979px){body{padding-bottom:72px}}
+
+/* entradas */
+.js .rv{opacity:0;transform:translateY(24px);transition:opacity .8s var(--ease),transform .8s var(--ease);transition-delay:calc(var(--i,0) * 80ms)}
+.js .rv.in{opacity:1;transform:none}
+@media (prefers-reduced-motion:reduce){
+  *,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}
+  .js .rv{opacity:1;transform:none}
+  #rain{display:none}
+}
+</style>
+</head>
+<body>
+<script>document.documentElement.classList.add('js')</script>
+
+<div class="demo">Rediseño de ejemplo, no oficial</div>
+
+<div class="info">
+  <div class="wrap">
+    <span class="zone"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a7 7 0 0 0-7 7c0 5.2 7 13 7 13s7-7.8 7-13a7 7 0 0 0-7-7zm0 9.5A2.5 2.5 0 1 1 12 6.5a2.5 2.5 0 0 1 0 5z"/></svg>Mar del Plata</span>
+    <a class="mail" href="mailto:sergiotechista@gmail.com">sergiotechista@gmail.com</a>
+    <a href="tel:+5492235706725">(0223) 15-570-6725</a>
+  </div>
+</div>
+
+<header class="bar">
+  <div class="wrap">
+    <a class="logo" href="#top" aria-label="Sergio Techista, inicio">
+      <svg viewBox="0 0 38 28" aria-hidden="true"><path d="M2 15 19 3l17 12" fill="none" stroke="#C9512F" stroke-width="4.5" stroke-linejoin="miter"/><path d="M8 15v11h22V15" fill="none" stroke="#F2F4F4" stroke-width="3"/></svg>
+      Sergio Techista
+    </a>
+    <nav class="nav" aria-label="Secciones">
+      <a href="#servicios">Servicios</a>
+      <a href="#donde">¿Dónde te llueve?</a>
+      <a href="#como">Cómo trabajamos</a>
+      <a href="#preguntas">Preguntas</a>
+      <a href="#contacto">Contacto</a>
+    </nav>
+    <a class="btn btn-teja" href="tel:+5492235706725"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25 11.4 11.4 0 0 0 3.6.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.57a1 1 0 0 1-.25 1z"/></svg><span>Llamar</span></a>
+  </div>
+</header>
+
+<main id="top">
+
+<section class="hero dark" aria-labelledby="h1">
+  <canvas id="rain" aria-hidden="true"></canvas>
+  <div class="wrap hero-grid">
+    <div class="hero-photo ph">
+      <img src="https://images.unsplash.com/photo-1795498505487-466e9d790c1c?w=1600&q=85&auto=format&fit=crop" alt="Agua de lluvia cayendo desde el borde de un techo de chapa acanalada" fetchpriority="high" onerror="this.parentNode.classList.add('noimg')">
+    </div>
+    <div class="hero-text">
+      <h1 id="h1"><span>Techos y tejados</span><span class="z">en Mar del Plata</span></h1>
+      <p class="lead">Construcción, reparación e instalación en chapa y tejas, para casas, edificios y oficinas.</p>
+      <a class="sos" href="tel:+5492235706725">
+        <span class="ic" aria-hidden="true"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25 11.4 11.4 0 0 0 3.6.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.57a1 1 0 0 1-.25 1z"/></svg></span>
+        <span class="t">Emergencia: solucionamos en el acto</span>
+        <span class="s">Llamá al <b>(0223) 15-570-6725</b></span>
+      </a>
+      <div class="hero-ctas">
+        <a class="btn btn-slate" href="https://wa.me/5492235706725?text=Hola%20Sergio%2C%20te%20escribo%20desde%20la%20web.%20Quiero%20consultar%20por%20un%20techo." target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm5.8 14.2c-.25.7-1.45 1.33-2 1.4-.52.07-1.17.1-1.9-.12a17 17 0 0 1-1.7-.63c-3-1.3-4.95-4.32-5.1-4.52-.15-.2-1.22-1.62-1.22-3.1s.77-2.2 1.05-2.5c.27-.3.6-.37.8-.37h.57c.18 0 .43-.07.67.5.25.6.85 2.07.92 2.22.07.15.12.32.02.52-.1.2-.15.32-.3.5l-.45.52c-.15.15-.3.31-.13.61.18.3.78 1.28 1.67 2.08 1.15 1.02 2.12 1.34 2.42 1.49.3.15.47.12.65-.08.17-.2.75-.87.95-1.17.2-.3.4-.25.67-.15.27.1 1.75.83 2.05.98.3.15.5.22.57.35.08.12.08.72-.17 1.42z"/></svg>Escribinos por WhatsApp</a>
+        <a class="btn btn-slate" href="#donde">Mostranos dónde te llueve</a>
+      </div>
+    </div>
+  </div>
+</section>
+<div class="chapa-band" aria-hidden="true"></div>
+
+<section class="svc" id="servicios" aria-labelledby="hsvc">
+  <div class="wrap">
+    <div class="svc-head">
+      <h2 class="h2 rv" id="hsvc">Del techo a la pared</h2>
+      <p class="rv" style="--i:1">Trabajamos techos de chapa y de tejas, y todo lo que hace que el agua no entre: impermeabilización, sellos y paredes exteriores.</p>
+    </div>
+    <div class="svc-grid">
+      <div class="svc-figs">
+        <figure class="rv">
+          <div class="ph"><img src="https://images.unsplash.com/photo-1763665814538-8ba04597286c?w=1600&q=85&auto=format&fit=crop" alt="Techistas colocando tejas sobre una cubierta nueva" loading="lazy" onerror="this.parentNode.classList.add('noimg')"></div>
+        </figure>
+        <figure class="rv" style="--i:1">
+          <div class="ph"><img src="https://images.unsplash.com/photo-1780445392484-5fb7d5610708?w=1600&q=85&auto=format&fit=crop" alt="Manos fijando una chapa de techo con una herramienta" loading="lazy" onerror="this.parentNode.classList.add('noimg')"></div>
+        </figure>
+        <figure class="rv" style="--i:2">
+          <div class="ph"><img src="https://images.unsplash.com/photo-1609098702236-e1adbea149dd?w=1600&q=85&auto=format&fit=crop" alt="Tejas rojas mojadas en un día de lluvia" loading="lazy" onerror="this.parentNode.classList.add('noimg')"></div>
+        </figure>
+        <figcaption style="grid-column:1/-1;font-size:14px;color:var(--ink-2)">Fotos ilustrativas</figcaption>
+      </div>
+      <ul class="svc-list">
+        <li class="rv">
+          <h3>Construcción de techos</h3>
+          <div><p>Techos nuevos para casas, edificios y oficinas.</p><div class="mat"><span class="c">Chapa</span><span class="tj">Tejas</span></div></div>
+        </li>
+        <li class="rv">
+          <h3>Reparación</h3>
+          <div><p>Arreglamos techos y tejados que gotean o se dañaron.</p><div class="mat"><span class="c">Chapa</span><span class="tj">Tejas</span></div></div>
+        </li>
+        <li class="rv">
+          <h3>Instalación</h3>
+          <div><p>Colocamos la cubierta completa, en chapa o en tejas.</p><div class="mat"><span class="c">Chapa</span><span class="tj">Tejas</span></div></div>
+        </li>
+        <li class="rv">
+          <h3>Impermeabilización</h3>
+          <div><p>Impermeabilizamos cubiertas para que el agua no pase.</p></div>
+        </li>
+        <li class="rv">
+          <h3>Sellos de aislamiento</h3>
+          <div><p>Sellamos techos y paredes donde se filtra la humedad.</p></div>
+        </li>
+        <li class="rv">
+          <h3>Paredes exteriores</h3>
+          <div><p>Trabajamos la cara de afuera de la casa, la que recibe la lluvia.</p></div>
+        </li>
+        <li class="rv">
+          <h3>Mantenimiento</h3>
+          <div><p>Para que el techo siga en condiciones y no te sorprenda la próxima tormenta.</p></div>
+        </li>
+        <li class="big rv">
+          <h3>Emergencias</h3>
+          <div><p>Solucionamos en el acto. Llamá al <a href="tel:+5492235706725">(0223) 15-570-6725</a>.</p></div>
+        </li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<section class="leak" id="donde" aria-labelledby="hleak">
+  <div class="wrap">
+    <div class="leak-head">
+      <h2 class="h2 rv" id="hleak">¿Dónde te llueve?</h2>
+      <p class="rv" style="--i:1">Tocá en la casa el lugar donde ves el agua o la mancha. Te contamos qué suele ser y qué trabajo corresponde, y nos mandás la consulta con un toque.</p>
+    </div>
+    <div class="leak-grid">
+      <div class="rv">
+        <div class="house">
+          <svg viewBox="50 46 720 474" role="group" aria-label="Corte de una casa con seis lugares donde puede entrar el agua">
+            <defs>
+              <pattern id="pChapa" width="14" height="40" patternUnits="userSpaceOnUse">
+                <rect width="14" height="40" fill="#9AA5AB"/>
+                <rect x="0" width="4" height="40" fill="#6E7A82"/>
+                <rect x="6" width="4" height="40" fill="#D4DADD"/>
+              </pattern>
+              <pattern id="pTeja" width="34" height="22" patternUnits="userSpaceOnUse">
+                <rect width="34" height="22" fill="#8E3019"/>
+                <path d="M0 0h34v12a17 10 0 0 1-34 0z" fill="#B13F24"/>
+                <path d="M4 2h26v6a13 6 0 0 1-26 0z" fill="#C24B2D"/>
+              </pattern>
+              <pattern id="pPared" width="40" height="20" patternUnits="userSpaceOnUse">
+                <rect width="40" height="20" fill="#CDD3D6"/>
+                <path d="M0 19.5h40M20 0v10M0 9.5h40M10 10v10M30 10v10" stroke="#B7C0C4" stroke-width="1"/>
+              </pattern>
+            </defs>
+            <!-- cielo y suelo -->
+            <rect x="0" y="470" width="800" height="50" fill="#3D4850"/>
+            <!-- lluvia de fondo -->
+            <g stroke="#9DB3C2" stroke-width="2" stroke-linecap="round" opacity=".55">
+              <path d="M40 20l-6 18M120 40l-6 18M210 10l-6 18M560 18l-6 18M640 46l-6 18M740 14l-6 18M330 30l-6 18M90 140l-6 18M760 120l-6 18M40 230l-6 18"/>
+            </g>
+            <!-- anexo con techo de chapa -->
+            <rect x="96" y="298" width="204" height="172" fill="url(#pPared)"/>
+            <rect x="96" y="298" width="14" height="172" fill="#56636C"/>
+            <rect x="140" y="350" width="70" height="60" fill="#DDE7EC" stroke="#56636C" stroke-width="6"/>
+            <path d="M66 300 300 252v22L66 322z" fill="url(#pChapa)"/>
+            <path d="M66 300 300 252" stroke="#56636C" stroke-width="3"/>
+            <!-- casa principal: corte -->
+            <rect x="300" y="250" width="380" height="220" fill="#F2F4F4"/>
+            <rect x="300" y="226" width="22" height="244" fill="#56636C"/>
+            <rect x="660" y="226" width="22" height="244" fill="url(#pPared)"/>
+            <rect x="676" y="226" width="6" height="244" fill="#8C979D"/>
+            <!-- losa / cielorraso -->
+            <rect x="300" y="236" width="382" height="16" fill="#C5CCD0"/>
+            <ellipse class="stain" id="stain" cx="452" cy="256" rx="44" ry="9" fill="#A4895F" opacity=".75"/>
+            <ellipse cx="452" cy="256" rx="26" ry="5" fill="#8A6E46" opacity=".7"/>
+            <!-- interior -->
+            <rect x="360" y="330" width="90" height="140" fill="#C5CCD0"/>
+            <rect x="520" y="310" width="100" height="80" fill="#DDE7EC" stroke="#8C979D" stroke-width="6"/>
+            <path d="M330 470h330" stroke="#8C979D" stroke-width="6"/>
+            <!-- techo de tejas -->
+            <path d="M270 240 491 84 712 240z" fill="url(#pTeja)"/>
+            <path d="M264 244 491 80 718 244" fill="none" stroke="#6E2512" stroke-width="8" stroke-linejoin="miter"/>
+            <rect x="482" y="70" width="18" height="16" fill="#6E2512"/>
+            <!-- canaleta y caño -->
+            <path d="M700 238h34v16a6 6 0 0 1-6 6h-22a6 6 0 0 1-6-6z" fill="#6E7A82"/>
+            <rect x="718" y="258" width="12" height="212" fill="#6E7A82"/>
+            <path d="M718 452h26v18h-26z" fill="#6E7A82"/>
+            <!-- unión techo-pared (babeta) -->
+            <path d="M286 248h28v14h-28z" fill="#B13F24" opacity=".0"/>
+
+            <!-- gotas de goteo (se activan al elegir) -->
+            <g id="drips">
+              <ellipse class="drip" data-for="chapa" cx="190" cy="324" rx="4" ry="6"/>
+              <ellipse class="drip" data-for="tejas" cx="470" cy="176" rx="4" ry="6"/>
+              <ellipse class="drip" data-for="canaleta" cx="712" cy="262" rx="4" ry="6"/>
+              <ellipse class="drip" data-for="pared" cx="652" cy="380" rx="4" ry="6"/>
+              <ellipse class="drip" data-for="union" cx="312" cy="276" rx="4" ry="6"/>
+              <ellipse class="drip" data-for="cielorraso" cx="452" cy="266" rx="4" ry="6"/>
+            </g>
+
+            <!-- puntos tocables -->
+            <g class="spot" data-k="chapa" tabindex="0" role="button" aria-label="Techo de chapa">
+              <circle class="hit" cx="180" cy="270" r="40"/>
+              <circle class="halo" cx="180" cy="270" r="22"/>
+              <path class="drop" d="M180 248c-9 13-15 21-15 28a15 15 0 0 0 30 0c0-7-6-15-15-28z"/>
+            </g>
+            <g class="spot" data-k="tejas" tabindex="0" role="button" aria-label="Tejas">
+              <circle class="hit" cx="560" cy="150" r="40"/>
+              <circle class="halo" cx="560" cy="150" r="22"/>
+              <path class="drop" d="M560 128c-9 13-15 21-15 28a15 15 0 0 0 30 0c0-7-6-15-15-28z"/>
+            </g>
+            <g class="spot" data-k="canaleta" tabindex="0" role="button" aria-label="Canaleta">
+              <circle class="hit" cx="748" cy="214" r="40"/>
+              <circle class="halo" cx="748" cy="214" r="22"/>
+              <path class="drop" d="M748 192c-9 13-15 21-15 28a15 15 0 0 0 30 0c0-7-6-15-15-28z"/>
+            </g>
+            <g class="spot" data-k="pared" tabindex="0" role="button" aria-label="Pared exterior">
+              <circle class="hit" cx="671" cy="350" r="40"/>
+              <circle class="halo" cx="671" cy="350" r="22"/>
+              <path class="drop" d="M671 328c-9 13-15 21-15 28a15 15 0 0 0 30 0c0-7-6-15-15-28z"/>
+            </g>
+            <g class="spot" data-k="union" tabindex="0" role="button" aria-label="Unión entre techo y pared">
+              <circle class="hit" cx="311" cy="226" r="40"/>
+              <circle class="halo" cx="311" cy="226" r="22"/>
+              <path class="drop" d="M311 204c-9 13-15 21-15 28a15 15 0 0 0 30 0c0-7-6-15-15-28z"/>
+            </g>
+            <g class="spot" data-k="cielorraso" tabindex="0" role="button" aria-label="Cielorraso con mancha">
+              <circle class="hit" cx="452" cy="300" r="40"/>
+              <circle class="halo" cx="452" cy="300" r="22"/>
+              <path class="drop" d="M452 278c-9 13-15 21-15 28a15 15 0 0 0 30 0c0-7-6-15-15-28z"/>
+            </g>
+          </svg>
+        </div>
+        <div class="chips" role="group" aria-label="Elegí el lugar">
+          <button class="chip" type="button" data-k="chapa" aria-pressed="false">Techo de chapa</button>
+          <button class="chip" type="button" data-k="tejas" aria-pressed="false">Tejas</button>
+          <button class="chip" type="button" data-k="canaleta" aria-pressed="false">Canaleta</button>
+          <button class="chip" type="button" data-k="pared" aria-pressed="false">Pared exterior</button>
+          <button class="chip" type="button" data-k="union" aria-pressed="false">Unión techo-pared</button>
+          <button class="chip" type="button" data-k="cielorraso" aria-pressed="false">Mancha en el cielorraso</button>
+        </div>
+      </div>
+      <aside class="panel rv" style="--i:1" aria-live="polite" id="panel">
+        <div id="panelBody">
+          <p class="where">Elegí un lugar</p>
+          <p class="empty" style="margin-top:14px">Tocá una gota en la casa o un botón de la lista. Acá vas a ver qué suele pasar en ese lugar y qué trabajo hacemos.</p>
+        </div>
+        <a class="btn btn-teja" id="leakWa" href="https://wa.me/5492235706725?text=Hola%20Sergio%2C%20me%20llueve%20en%20casa%20y%20quiero%20que%20lo%20veas." target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm5.8 14.2c-.25.7-1.45 1.33-2 1.4-.52.07-1.17.1-1.9-.12a17 17 0 0 1-1.7-.63c-3-1.3-4.95-4.32-5.1-4.52-.15-.2-1.22-1.62-1.22-3.1s.77-2.2 1.05-2.5c.27-.3.6-.37.8-.37h.57c.18 0 .43-.07.67.5.25.6.85 2.07.92 2.22.07.15.12.32.02.52-.1.2-.15.32-.3.5l-.45.52c-.15.15-.3.31-.13.61.18.3.78 1.28 1.67 2.08 1.15 1.02 2.12 1.34 2.42 1.49.3.15.47.12.65-.08.17-.2.75-.87.95-1.17.2-.3.4-.25.67-.15.27.1 1.75.83 2.05.98.3.15.5.22.57.35.08.12.08.72-.17 1.42z"/></svg><span id="leakWaTxt">Consultar por WhatsApp</span></a>
+      </aside>
+    </div>
+  </div>
+</section>
+
+<section class="storm" aria-labelledby="hstorm">
+  <div class="ph"><img src="https://images.unsplash.com/photo-1584820537082-8e19daff36bd?w=1600&q=85&auto=format&fit=crop" alt="" loading="lazy" onerror="this.parentNode.classList.add('noimg')"></div>
+  <div class="wrap">
+    <p class="big rv" id="hstorm">¿Se te llueve ahora?</p>
+    <p class="sub rv" style="--i:1">Para reparaciones de emergencia, llamá. Solucionamos en el acto.</p>
+    <a class="sos rv" style="--i:2" href="tel:+5492235706725">
+      <span class="ic" aria-hidden="true"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25 11.4 11.4 0 0 0 3.6.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.57a1 1 0 0 1-.25 1z"/></svg></span>
+      <span class="t">Emergencia: solucionamos en el acto</span>
+      <span class="s">Llamá al <b>(0223) 15-570-6725</b></span>
+    </a>
+  </div>
+</section>
+
+<section class="how" id="como" aria-labelledby="hhow">
+  <div class="wrap">
+    <div class="how-head">
+      <h2 class="h2 rv" id="hhow">Cómo trabajamos</h2>
+      <p class="rv" style="--i:1">Cuatro pasos, como tejas que se pisan una a la otra para que no pase el agua.</p>
+    </div>
+    <ol class="steps">
+      <li class="rv"><h3>Nos contás</h3><p>Por teléfono, WhatsApp o mail. Si podés, mandanos una foto del lugar.</p></li>
+      <li class="rv" style="--i:1"><h3>Lo vemos</h3><p>Revisamos el techo o la pared para encontrar por dónde entra el agua.</p></li>
+      <li class="rv" style="--i:2"><h3>Lo resolvemos</h3><p>Reparación, impermeabilización, sellado o instalación: lo que corresponda.</p></li>
+      <li class="rv" style="--i:3"><h3>Lo mantenemos</h3><p>Si querés, seguimos con el mantenimiento para que no vuelva a pasar.</p></li>
+    </ol>
+  </div>
+</section>
+
+<section class="faq" id="preguntas" aria-labelledby="hfaq">
+  <div class="wrap faq-grid">
+    <div class="faq-side">
+      <h2 class="h2 rv" id="hfaq">Preguntas</h2>
+      <figure class="rv" style="--i:1">
+        <div class="ph"><img src="https://images.unsplash.com/photo-1792512519713-2acdf8710996?w=1600&q=85&auto=format&fit=crop" alt="Agua cayendo de una canaleta de metal oscura bajo un cielo gris" loading="lazy" onerror="this.parentNode.classList.add('noimg')"></div>
+        <figcaption>Foto ilustrativa</figcaption>
+      </figure>
+    </div>
+    <div class="qa">
+      <details class="rv"><summary>¿Trabajan techos de chapa o de tejas?</summary><div class="a"><p>Los dos. Construimos, reparamos e instalamos techos de chapa y tejados.</p></div></details>
+      <details class="rv"><summary>¿Atienden emergencias?</summary><div class="a"><p>Sí. Para reparaciones de emergencia llamá al <a href="tel:+5492235706725">(0223) 15-570-6725</a>: solucionamos en el acto.</p></div></details>
+      <details class="rv"><summary>¿En qué zona trabajan?</summary><div class="a"><p>En Mar del Plata.</p></div></details>
+      <details class="rv"><summary>¿Hacen trabajos en edificios y oficinas?</summary><div class="a"><p>Sí. Trabajamos en casas, edificios y oficinas.</p></div></details>
+      <details class="rv"><summary>¿Impermeabilizan?</summary><div class="a"><p>Sí: impermeabilización de cubiertas, sellos de aislamiento de techos y paredes, y trabajos en paredes exteriores.</p></div></details>
+      <details class="rv"><summary>¿Hacen mantenimiento?</summary><div class="a"><p>Sí, también hacemos mantenimiento de techos.</p></div></details>
+      <details class="rv"><summary>¿Cómo pido un presupuesto?</summary><div class="a"><p>Escribinos por <a href="https://wa.me/5492235706725" target="_blank" rel="noopener">WhatsApp</a>, llamá al <a href="tel:+5492235706725">(0223) 15-570-6725</a> o mandá un mail a <a href="mailto:sergiotechista@gmail.com">sergiotechista@gmail.com</a>. También podés usar el formulario de abajo.</p></div></details>
+    </div>
+  </div>
+</section>
+
+<section class="contact dark" id="contacto" aria-labelledby="hcontact">
+  <div class="wrap contact-grid">
+    <div>
+      <h2 class="h2 rv" id="hcontact">Hablemos de tu techo</h2>
+      <p class="lead rv" style="--i:1">Contanos qué pasa y dónde. Te respondemos por el medio que elijas.</p>
+      <div class="channels">
+        <a class="ch rv" href="tel:+5492235706725"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25 11.4 11.4 0 0 0 3.6.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.57a1 1 0 0 1-.25 1z"/></svg><small>Teléfono y emergencias</small><b>(0223) 15-570-6725</b></a>
+        <a class="ch rv" style="--i:1" href="https://wa.me/5492235706725?text=Hola%20Sergio%2C%20te%20escribo%20desde%20la%20web." target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm5.8 14.2c-.25.7-1.45 1.33-2 1.4-.52.07-1.17.1-1.9-.12a17 17 0 0 1-1.7-.63c-3-1.3-4.95-4.32-5.1-4.52-.15-.2-1.22-1.62-1.22-3.1s.77-2.2 1.05-2.5c.27-.3.6-.37.8-.37h.57c.18 0 .43-.07.67.5.25.6.85 2.07.92 2.22.07.15.12.32.02.52-.1.2-.15.32-.3.5l-.45.52c-.15.15-.3.31-.13.61.18.3.78 1.28 1.67 2.08 1.15 1.02 2.12 1.34 2.42 1.49.3.15.47.12.65-.08.17-.2.75-.87.95-1.17.2-.3.4-.25.67-.15.27.1 1.75.83 2.05.98.3.15.5.22.57.35.08.12.08.72-.17 1.42z"/></svg><small>WhatsApp</small><b>Escribinos</b></a>
+        <a class="ch rv" style="--i:2" href="mailto:sergiotechista@gmail.com"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M3 5h18a1 1 0 0 1 1 1v12a1 1 0 0 1-1 1H3a1 1 0 0 1-1-1V6a1 1 0 0 1 1-1zm9 7.2L4.4 7H4v.6l8 5.5 8-5.5V7h-.4z"/></svg><small>Mail</small><b>sergiotechista@gmail.com</b></a>
+      </div>
+      <figure class="mdp rv">
+        <div class="ph"><img src="https://images.unsplash.com/photo-1724112761998-aca1531c2414?w=1600&q=85&auto=format&fit=crop" alt="Vista aérea de Mar del Plata junto al mar" loading="lazy" onerror="this.parentNode.classList.add('noimg')"></div>
+        <figcaption>Mar del Plata. Foto ilustrativa.</figcaption>
+      </figure>
+    </div>
+    <form class="f rv" id="form" novalidate style="--i:1">
+      <div class="full"><h3>Pedí tu presupuesto</h3><p class="hint" style="margin-top:10px">Se abre tu correo con el mensaje armado para sergiotechista@gmail.com.</p></div>
+      <label>Tu nombre<input name="nombre" autocomplete="name" required></label>
+      <label>Tu teléfono<input name="tel" type="tel" autocomplete="tel" inputmode="tel"></label>
+      <label>Tipo de obra
+        <select name="obra"><option>Casa</option><option>Edificio</option><option>Oficina</option></select>
+      </label>
+      <label>¿Dónde te llueve?
+        <select name="lugar" id="fLugar">
+          <option value="">Todavía no sé</option>
+          <option value="Techo de chapa">Techo de chapa</option>
+          <option value="Tejas">Tejas</option>
+          <option value="Canaleta">Canaleta</option>
+          <option value="Pared exterior">Pared exterior</option>
+          <option value="Unión techo-pared">Unión techo-pared</option>
+          <option value="Mancha en el cielorraso">Mancha en el cielorraso</option>
+          <option value="No me llueve: es una obra nueva">No me llueve: es una obra nueva</option>
+        </select>
+      </label>
+      <label class="full">Contanos qué pasa<textarea name="msg" placeholder="Por ejemplo: cuando llueve fuerte gotea cerca de la ventana del living."></textarea></label>
+      <p class="err full" id="fErr" role="alert"></p>
+      <div class="full"><button class="btn btn-teja" type="submit">Armar el mail</button></div>
+    </form>
+  </div>
+</section>
+
+</main>
+
+<footer>
+  <div class="wrap">
+    <p class="fname">Sergio Techista</p>
+    <div class="fgrid">
+      <div>Techos y tejados en Mar del Plata.<br>Construcción, reparación e instalación.</div>
+      <div><a href="tel:+5492235706725">(0223) 15-570-6725</a><br><a href="mailto:sergiotechista@gmail.com">sergiotechista@gmail.com</a></div>
+      <div>Solucionamos en el acto.</div>
+    </div>
+    <p class="credits">Rediseño de ejemplo, no oficial. Fotos ilustrativas de Unsplash; no muestran trabajos propios.</p>
+  </div>
+</footer>
+
+<nav class="dock" aria-label="Contacto rápido">
+  <a class="call" href="tel:+5492235706725"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25 11.4 11.4 0 0 0 3.6.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.57a1 1 0 0 1-.25 1z"/></svg>Llamar</a>
+  <a class="wa" href="https://wa.me/5492235706725?text=Hola%20Sergio%2C%20te%20escribo%20desde%20la%20web." target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm5.8 14.2c-.25.7-1.45 1.33-2 1.4-.52.07-1.17.1-1.9-.12a17 17 0 0 1-1.7-.63c-3-1.3-4.95-4.32-5.1-4.52-.15-.2-1.22-1.62-1.22-3.1s.77-2.2 1.05-2.5c.27-.3.6-.37.8-.37h.57c.18 0 .43-.07.67.5.25.6.85 2.07.92 2.22.07.15.12.32.02.52-.1.2-.15.32-.3.5l-.45.52c-.15.15-.3.31-.13.61.18.3.78 1.28 1.67 2.08 1.15 1.02 2.12 1.34 2.42 1.49.3.15.47.12.65-.08.17-.2.75-.87.95-1.17.2-.3.4-.25.67-.15.27.1 1.75.83 2.05.98.3.15.5.22.57.35.08.12.08.72-.17 1.42z"/></svg>WhatsApp</a>
+</nav>
+
+<script>
+(function(){
+  var reduce = matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+  /* entradas */
+  var els = document.querySelectorAll('.rv');
+  if ('IntersectionObserver' in window && !reduce){
+    var io = new IntersectionObserver(function(es){
+      es.forEach(function(e){ if(e.isIntersecting){ e.target.classList.add('in'); io.unobserve(e.target); } });
+    },{rootMargin:'0px 0px -8% 0px'});
+    els.forEach(function(el){ io.observe(el); });
+  } else { els.forEach(function(el){ el.classList.add('in'); }); }
+
+  /* lluvia, con mesura */
+  var cv = document.getElementById('rain');
+  if (cv && !reduce){
+    var ctx = cv.getContext('2d'), drops = [], W = 0, H = 0, dpr = Math.min(devicePixelRatio || 1, 2), run = true;
+    function size(){
+      W = cv.clientWidth; H = cv.clientHeight;
+      cv.width = W * dpr; cv.height = H * dpr; ctx.setTransform(dpr,0,0,dpr,0,0);
+      var n = Math.round(W * H / 16000); drops = [];
+      for (var i=0;i<n;i++) drops.push(mk(true));
+    }
+    function mk(any){ return {x:Math.random()*(W+120), y:any?Math.random()*H:-30, l:10+Math.random()*16, v:5+Math.random()*5, a:.12+Math.random()*.22}; }
+    function tick(){
+      if(!run) return;
+      ctx.clearRect(0,0,W,H);
+      ctx.lineCap='round'; ctx.lineWidth=1.3;
+      for (var i=0;i<drops.length;i++){
+        var d = drops[i];
+        ctx.strokeStyle='rgba(210,224,232,'+d.a+')';
+        ctx.beginPath(); ctx.moveTo(d.x,d.y); ctx.lineTo(d.x-d.l*.22,d.y+d.l); ctx.stroke();
+        d.y += d.v; d.x -= d.v*.22;
+        if (d.y > H) drops[i] = mk(false);
+      }
+      requestAnimationFrame(tick);
+    }
+    size(); addEventListener('resize', size);
+    new IntersectionObserver(function(es){ var v = es[0].isIntersecting; if(v && !run){ run=true; tick(); } else if(!v) run=false; }).observe(cv);
+    tick();
+  }
+
+  /* ¿Dónde te llueve? */
+  var DATA = {
+    chapa:{t:'Techo de chapa', q:['Tornillos flojos o sin su arandela de goma','Chapas corridas por el viento','Solapes entre chapas mal sellados','Chapa picada por el óxido'], s:'Reparación del techo de chapa', n:'Si la chapa ya no da más, también hacemos la instalación nueva.'},
+    tejas:{t:'Tejas', q:['Tejas rotas o fisuradas','Tejas corridas o desacomodadas','Cumbrera floja','Cubierta que perdió la impermeabilización'], s:'Reparación del tejado e impermeabilización de la cubierta', n:'Trabajamos tejados en casas, edificios y oficinas.'},
+    canaleta:{t:'Canaleta', q:['Canaleta tapada con hojas o tierra','Uniones abiertas que gotean','Desborde que termina mojando la pared'], s:'Reparación o instalación, según cómo esté', n:'Lo confirmamos cuando lo vemos.'},
+    pared:{t:'Pared exterior', q:['Fisuras en el revoque','Pared que absorbe el agua de la lluvia','Humedad que pasa hacia adentro'], s:'Paredes exteriores y sellos de aislamiento de paredes', n:'Si hace falta, se suma la impermeabilización.'},
+    union:{t:'Unión techo-pared', q:['El sellado entre el techo y la pared se abrió','La pieza de encuentro se despegó o se corrió','El agua corre por la pared y entra por la junta'], s:'Sellos de aislamiento de techos y paredes', n:'Es uno de los puntos donde más conviene sellar bien.'},
+    cielorraso:{t:'Mancha en el cielorraso', q:['La mancha es el síntoma: el agua entra más arriba','Puede venir del techo, de una unión o de la canaleta','Si crece cada vez que llueve, hay una filtración activa'], s:'Buscamos el origen y lo reparamos', n:'Después, impermeabilización o sellado según dónde estaba la entrada.'}
+  };
+  var body = document.getElementById('panelBody'), wa = document.getElementById('leakWa'), waTxt = document.getElementById('leakWaTxt');
+  var spots = document.querySelectorAll('.spot'), chips = document.querySelectorAll('.chip'), drips = document.querySelectorAll('.drip');
+  var fLugar = document.getElementById('fLugar');
+  function esc(s){ return s.replace(/[&<>]/g, function(c){ return {'&':'&amp;','<':'&lt;','>':'&gt;'}[c]; }); }
+  function pick(k, fromUser){
+    var d = DATA[k]; if(!d) return;
+    spots.forEach(function(s){ s.classList.toggle('on', s.dataset.k===k); s.setAttribute('aria-pressed', s.dataset.k===k); });
+    chips.forEach(function(c){ c.setAttribute('aria-pressed', c.dataset.k===k); });
+    drips.forEach(function(e){ e.classList.toggle('go', e.dataset.for===k && !reduce); });
+    body.innerHTML = '<div class="swap"><p class="where">'+esc(d.t)+'</p>'+
+      '<div style="margin-top:18px"><h3>Qué suele ser</h3><ul>'+d.q.map(function(x){return '<li>'+esc(x)+'</li>';}).join('')+'</ul></div>'+
+      '<div style="margin-top:18px"><h3>Qué trabajo corresponde</h3><p class="svcname">'+esc(d.s)+'</p><p class="note" style="margin-top:6px">'+esc(d.n)+'</p></div></div>';
+    var msg = 'Hola Sergio, te escribo desde la web. Me llueve en: '+d.t.toLowerCase()+'. ¿Lo podés ver?';
+    wa.href = 'https://wa.me/5492235706725?text='+encodeURIComponent(msg);
+    waTxt.textContent = 'Consultar por WhatsApp';
+    if (fLugar && fromUser) fLugar.value = d.t === 'Tejas' ? 'Tejas' : d.t;
+  }
+  spots.forEach(function(s){
+    s.addEventListener('click', function(){ pick(s.dataset.k, true); });
+    s.addEventListener('keydown', function(e){ if(e.key==='Enter'||e.key===' '){ e.preventDefault(); pick(s.dataset.k, true); } });
+  });
+  chips.forEach(function(c){ c.addEventListener('click', function(){ pick(c.dataset.k, true); }); });
+  pick('cielorraso', false);
+
+  /* formulario a mailto */
+  var f = document.getElementById('form'), err = document.getElementById('fErr');
+  f.addEventListener('submit', function(e){
+    e.preventDefault();
+    var v = function(n){ return (f.elements[n].value || '').trim(); };
+    if (!v('nombre')){ err.textContent = 'Escribí tu nombre para que sepamos a quién responder.'; f.elements.nombre.focus(); return; }
+    if (!v('msg') && !v('lugar')){ err.textContent = 'Contanos qué pasa o elegí dónde te llueve.'; f.elements.msg.focus(); return; }
+    err.textContent = '';
+    var subj = 'Consulta desde la web: ' + v('obra') + (v('lugar') ? ' – ' + v('lugar') : '');
+    var lines = ['Hola Sergio,','', v('msg') || '(sin detalle)', '', 'Tipo de obra: ' + v('obra'), 'Dónde: ' + (v('lugar') || 'Todavía no sé'), 'Nombre: ' + v('nombre')];
+    if (v('tel')) lines.push('Teléfono: ' + v('tel'));
+    location.href = 'mailto:sergiotechista@gmail.com?subject=' + encodeURIComponent(subj) + '&body=' + encodeURIComponent(lines.join('\n'));
+  });
+})();
+</script>
+</body>
+</html>
